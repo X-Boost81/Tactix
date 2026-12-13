@@ -1,0 +1,602 @@
+player_id,player,nation,pos,squad
+3253,Adil Rami,France,,Sevilla
+3497,Vicente Iborra De La Fuente,Spain,"Left Defensive Midfield, Center Attacking Midfield",Sevilla
+5737,Steven N''Kemboanza Mike Christopher Nzonzi,France,"Center Attacking Midfield, Left Defensive Midfield",Sevilla
+6356,Michael Krohn-Dehli,Denmark,Left Midfield,Sevilla
+6401,Kevin Gameiro,France,Left Center Forward,Sevilla
+6672,Jorge Andújar Moreno,Spain,Right Back,Sevilla
+6718,Sergio Escudero Palomo,Spain,Left Back,Sevilla
+6722,David Soria Solís,Spain,,Sevilla
+6823,Sergio Rico González,Spain,Goalkeeper,Sevilla
+6825,Daniel Filipe Martins Carriço,Portugal,Right Center Back,Sevilla
+6841,Víctor Machín Pérez,Spain,Right Center Forward,Sevilla
+7154,Sebastián Carlos Cristóforo Pepe,Uruguay,Right Defensive Midfield,Sevilla
+8523,Yevhen Konoplyanka,Ukraine,Left Wing,Sevilla
+10476,Timothée Kolodziejczak,France,Left Center Back,Sevilla
+10881,Diogo José Rosário Gomes Figueiras,Portugal,,Sevilla
+23802,Juan Muñoz Muñoz,Spain,Center Forward,Sevilla
+23816,José Antonio Reyes Calderón,Spain,Right Wing,Sevilla
+27483,Benoît Trémoulinas,France,Left Back,Sevilla
+4320,Neymar da Silva Santos Junior,Brazil,Left Wing,Barcelona
+4324,Daniel Alves da Silva,Brazil,Right Back,Barcelona
+4691,Claudio Andrés Bravo Muñoz,Chile,Goalkeeper,Barcelona
+5203,Sergio Busquets i Burgos,Spain,Center Defensive Midfield,Barcelona
+5211,Jordi Alba Ramos,Spain,Left Back,Barcelona
+5213,Gerard Piqué Bernabéu,Spain,Right Center Back,Barcelona
+5216,Andrés Iniesta Luján,Spain,Left Center Midfield,Barcelona
+5246,Luis Alberto Suárez Díaz,Uruguay,Center Forward,Barcelona
+5470,Ivan Rakitić,Croatia,"Left Center Midfield, Right Center Midfield, Left Center Midfield",Barcelona
+5503,Lionel Andrés Messi Cuccittini,Argentina,Right Wing,Barcelona
+5506,Javier Alejandro Mascherano,Argentina,Center Defensive Midfield,Barcelona
+6379,Sergi Roberto Carnicer,Spain,Right Center Midfield,Barcelona
+6400,Aleix Vidal Parreu,Spain,,Barcelona
+6616,Munir El Haddadi Mohamed,Morocco,Right Wing,Barcelona
+7068,Marc Bartra Aregall,Spain,Right Center Back,Barcelona
+10609,Jérémy Mathieu,France,Left Center Back,Barcelona
+11094,Arda Turan,Turkey,Right Center Midfield,Barcelona
+20055,Marc-André ter Stegen,Germany,,Barcelona
+3508,Sandro Ramírez Castillo,Spain,Right Wing,Barcelona
+6332,Thomas Vermaelen,Belgium,,Barcelona
+22102,Adriano Correia Claro,Brazil,,Barcelona
+5577,Francisco Guillermo Ochoa Magaña,Mexico,Goalkeeper,Málaga
+6563,Juan Pablo Añor Acosta,Venezuela (Bolivarian Republic),Right Midfield,Málaga
+6569,Roberto José Rosales Altuve,Venezuela (Bolivarian Republic),Right Back,Málaga
+6580,José Luis García del Pozo,Spain,"Right Defensive Midfield, Right Defensive Midfield",Málaga
+6707,Charles Días Barbosa de Oliveira,Brazil,Left Center Forward,Málaga
+6727,Raúl Albentosa Redal,Spain,Right Center Back,Málaga
+6740,Gonzalo Castro Irizábal,Uruguay,Left Midfield,Málaga
+6764,Pablo Fornals Malla,Spain,Right Center Forward,Málaga
+6878,Miguel Torres Gómez,Spain,Left Back,Málaga
+8234,Ignacio Camacho Barnola,Spain,Left Defensive Midfield,Málaga
+8419,Duje Čop,Croatia,Right Center Forward,Málaga
+10868,Ricardo Jorge Luz Horta,Portugal,,Málaga
+19431,Fernando Damián Tissone,Argentina,Left Defensive Midfield,Málaga
+25859,Sérgio Paulo Barbosa Valente,Portugal,,Málaga
+26103,Idriss Carlos Kameni,Cameroon,,Málaga
+26669,Weligton Róbson Pena de Oliveira,Brazil,Left Center Back,Málaga
+26783,Roque Luis Santa Cruz Cantero,Paraguay,Right Center Forward,Málaga
+27184,Marcos Alberto Angeleri,Argentina,,Málaga
+6998,Rafael Alcântara do Nascimento,Brazil,,Barcelona
+6561,Luis Hernández Rodríguez,Spain,"Right Center Back, Right Center Back",Sporting Gijón
+6602,Miguel Ángel Guerrero Martín,Spain,,Sporting Gijón
+6610,Iván Cuéllar Sacristán,Spain,Goalkeeper,Sporting Gijón
+6880,Arnaldo Antonio Sanabria Ayala,Paraguay,"Center Forward, Left Center Forward",Sporting Gijón
+6926,Alen Halilović,Croatia,Right Midfield,Sporting Gijón
+13107,Sergio Álvarez Díaz,Spain,"Right Center Midfield, Right Defensive Midfield",Sporting Gijón
+16332,Ognjen Vranješ,Bosnia and Herzegovina,,Sporting Gijón
+18398,Omar Mascarell González,Spain,Center Defensive Midfield,Sporting Gijón
+23838,Pablo Pérez Rodríguez,Spain,"Right Wing, Right Midfield",Sporting Gijón
+23848,Carlos Carmona Bonet,Spain,Right Midfield,Sporting Gijón
+23994,Alejandro Menéndez Díez,Spain,"Left Defensive Midfield, Left Midfield",Sporting Gijón
+24173,Carlos Castro García,Spain,"Center Defensive Midfield, Right Center Forward",Sporting Gijón
+24263,Ismael López Blanco,Spain,Left Back,Sporting Gijón
+24686,Roberto Canella Suárez,Spain,,Sporting Gijón
+26256,Igor Lichnovsky Osorio,Chile,,Sporting Gijón
+26633,Alberto Lora Ramos,Spain,Right Back,Sporting Gijón
+27526,Rachid Aït-Atmane,Algeria,Left Center Forward,Sporting Gijón
+197560,Dennis Díaz Fernánadez,Spain,,Sporting Gijón
+11302,Jordi Masip López,Spain,,Barcelona
+5719,Marco Asensio Willemsen,Spain,Left Wing,Espanyol
+6612,Rubén Duarte Sánchez,Spain,Left Back,Espanyol
+6701,Joan Jordán Moreno,Spain,,Espanyol
+6758,Víctor Sánchez Mata,Spain,Right Center Midfield,Espanyol
+6766,Gerard Moreno Balaguero,Spain,Center Forward,Espanyol
+6791,Javier López Rodríguez,Spain,Right Back,Espanyol
+6792,Pau López Sabata,Spain,Goalkeeper,Espanyol
+6838,Hernán Arsenio Pérez González,Paraguay,Right Wing,Espanyol
+6867,Papa Kouly Diop,Senegal,Left Center Midfield,Espanyol
+7781,Felipe Salvador Caicedo Corozo,Ecuador,Center Forward,Espanyol
+16456,Enzo Pablo Roco Roco,Chile,Left Center Back,Espanyol
+18407,José Alberto Cañas Ruiz Herrera,Spain,,Espanyol
+22919,Lluís López Mármol,Spain,,Espanyol
+23974,Roberto Antonio Correa Silva,Spain,Right Back,Espanyol
+24072,Salvador Sevilla López,Spain,Left Center Midfield,Espanyol
+24578,Francisco Montañés Claverías,Spain,,Espanyol
+27241,Víctor Guillermo Álvarez Delgado,Spain,,Espanyol
+31904,Giedrius Arlauskis,Lithuania,,Espanyol
+5687,Takashi Inui,Japan,Left Midfield,Eibar
+6557,Adrián González Morales,Spain,Left Defensive Midfield,Eibar
+6566,Borja González Tomás,Spain,Left Center Forward,Eibar
+6675,Antonio Manuel Luna Rodríguez,Spain,Left Midfield,Eibar
+6699,Ander Capa Rodríguez,Spain,Right Back,Eibar
+6700,Sergio Enrich Ametller,Spain,Right Center Forward,Eibar
+6712,Gonzalo Escalante,Argentina,Right Defensive Midfield,Eibar
+6775,Daniel García Carrillo,Spain,Right Defensive Midfield,Eibar
+6776,David Juncà Reñé,Spain,"Left Back, Left Back",Eibar
+6778,Iván Ramis Barrios,Spain,Left Center Back,Eibar
+6837,Mauro Javier Dos Santos,Argentina,Right Center Back,Eibar
+9403,Izet Hajrović,Bosnia and Herzegovina,,Eibar
+10763,Asier Riesgo Unamuno,Spain,,Eibar
+24070,Saúl Berjón Pérez,Spain,,Eibar
+24453,Josip Radošević,Croatia,Right Defensive Midfield,Eibar
+26764,Jon Ansotegi Gorostola,Spain,Left Center Back,Eibar
+27239,Aleksandar Pantić,Serbia,,Eibar
+27462,Xabier Iruretagoiena Aranzamendi,Spain,Goalkeeper,Eibar
+3324,Eric Bertrand Bailly,Côte d'Ivoire,Right Center Back,Villarreal
+5588,Antonio Rukavina,Serbia,Left Back,Villarreal
+6609,Denis Suárez Fernández,Spain,Left Midfield,Villarreal
+6622,Tomás Pina Isla,Spain,Left Defensive Midfield,Villarreal
+6735,Adrián López Álvarez,Spain,,Villarreal
+6737,Alfonso Pedraza Sag,Spain,Left Midfield,Villarreal
+6752,Víctor Ruíz Torre,Spain,Left Center Back,Villarreal
+6755,Sergio Asenjo Andrés,Spain,,Villarreal
+6761,Leonardo Carrilho Baptistão,Brazil,Left Center Forward,Villarreal
+6771,Manuel Trigueros Muñoz,Spain,Right Defensive Midfield,Villarreal
+6772,Mario Gaspar Pérez Martínez,Spain,Right Back,Villarreal
+6827,Daniele Bonera,Italy,"Left Center Back, Left Center Back",Villarreal
+6829,Samuel Castillejo Azuaga,Spain,"Left Midfield, Right Midfield",Villarreal
+6860,Mariano Damián Barbosa,Argentina,Goalkeeper,Villarreal
+6862,Cédric Bakambu,"Congo, (Kinshasa)",Left Center Forward,Villarreal
+6935,Adrián Marín Gómez,Spain,,Villarreal
+22819,Bruno Soriano Llido,Spain,,Villarreal
+26009,Roberto Soldado Rillo,Spain,,Villarreal
+4353,Aymeric Laporte,Spain,Left Center Back,Athletic Club
+6386,Eneko Bóveda Altube,Spain,,Athletic Club
+6388,Ander Iturraspe Derteano,Spain,,Athletic Club
+6389,Mikel San José Domínguez,Spain,"Right Defensive Midfield, Center Defensive Midfield, Left Center Back",Athletic Club
+6390,Markel Susaeta Laskurain,Spain,Right Wing,Athletic Club
+6392,Íñigo Lekue Martínez,Spain,Left Wing,Athletic Club
+6393,Iñaki Williams Arthuer,Ghana,"Left Center Back, Right Wing",Athletic Club
+6396,Beñat Etxebarria Urkiaga,Spain,"Left Defensive Midfield, Left Center Midfield, Left Defensive Midfield",Athletic Club
+6576,Gorka Iraizoz Moreno,Spain,Goalkeeper,Athletic Club
+6606,Javier Eraso Goñi,Spain,,Athletic Club
+6649,Óscar de Marcos Arana,Spain,Right Back,Athletic Club
+6656,Mikel Rico Moreno,Spain,"Right Wing, Right Center Midfield, Right Defensive Midfield",Athletic Club
+6662,Iago Herrerín Buisán,Spain,,Athletic Club
+6666,Sabin Merino Zuloaga,Spain,"Left Wing, Left Wing",Athletic Club
+6788,Xabier Etxeita Gorritxategi,Spain,Right Center Back,Athletic Club
+6789,Mikel Balenziaga Oruesagasti,Spain,Left Back,Athletic Club
+6842,Iker Muniain Goñi,Spain,Left Wing,Athletic Club
+26087,Carlos Gurpegi Nausia,Spain,Left Center Back,Athletic Club
+5678,Jefferson Andrés Lerma Solís,Colombia,Left Center Midfield,Levante UD
+6647,Zouhair Feddal,Morocco,,Levante UD
+6659,Víctor Camarasa Ferrando,Spain,"Right Center Forward, Left Center Back",Levante UD
+6668,José Luis Morales Nogales,Spain,"Left Midfield, Right Midfield",Levante UD
+6730,Rubén Iván Martínez Andrade,Spain,,Levante UD
+6784,Antonio García Aranda,Spain,Left Back,Levante UD
+7141,Giuseppe Rossi,Italy,,Levante UD
+8801,Iván López Mendoza,Spain,Right Back,Levante UD
+23843,Diego Mariño Villar,Spain,Goalkeeper,Levante UD
+24149,José Antonio García Rabasco,Spain,Right Center Midfield,Levante UD
+25134,Deyverson Brum Silva Acosta,Brazil,Center Forward,Levante UD
+26012,David Navarro Pedrós,Spain,Left Center Back,Levante UD
+27122,Simão Mate,Mozambique,Center Defensive Midfield,Levante UD
+27123,Jordi Xumetra Feliu,Spain,Right Midfield,Levante UD
+27250,Nabil Ghilas,Algeria,"Right Center Forward, Center Forward, Right Center Forward",Levante UD
+27463,Mauricio Andrés Cuero Castillo,Colombia,"Right Midfield, Left Center Forward",Levante UD
+27480,Lucas Alfonso Orbán Alegre,Argentina,Left Back,Levante UD
+27656,Carl Medjani,Algeria,Right Center Back,Levante UD
+4788,Jesús Gámez Duarte,Spain,Right Back,Atlético Madrid
+5199,Jorge Resurrección Merodio,Spain,"Right Center Midfield, Right Midfield, Left Midfield",Atlético Madrid
+5249,Diego Roberto Godín Leal,Uruguay,Left Center Back,Atlético Madrid
+5259,José María Giménez de Vargas,Uruguay,"Right Center Back, Right Center Forward",Atlético Madrid
+5487,Antoine Griezmann,France,"Left Midfield, Right Midfield",Atlético Madrid
+5633,Yannick Ferreira Carrasco,Belgium,"Left Midfield, Left Midfield",Atlético Madrid
+6320,Filipe Luís Kasmirski,Brazil,Left Back,Atlético Madrid
+6375,Juan Francisco Torres Belén,Spain,"Right Center Forward, Right Midfield",Atlético Madrid
+6376,Stefan Savić,Montenegro,,Atlético Madrid
+6378,Jan Oblak,Slovenia,Goalkeeper,Atlético Madrid
+6381,Saúl Ñíguez Esclapez,Spain,"Left Center Midfield, Left Center Midfield, Left Midfield, Right Center Forward, Right Center Back",Atlético Madrid
+6382,Fernando José Torres Sanz,Spain,"Right Midfield, Left Center Forward",Atlético Madrid
+6384,Gabriel Fernández Arenas,Spain,"Left Midfield, Right Defensive Midfield",Atlético Madrid
+6744,Luciano Vietto,Argentina,"Center Forward, Right Center Forward",Atlético Madrid
+7069,Miguel Ángel Moyà Rumbo,Spain,,Atlético Madrid
+12021,Óliver Torres Muñoz,Spain,Left Midfield,Atlético Madrid
+17622,Jackson Arley Martínez Valencia,Colombia,"Left Defensive Midfield, Left Center Forward",Atlético Madrid
+20669,Tiago Cardoso Mendes,Portugal,"Right Center Forward, Left Center Midfield",Atlético Madrid
+6834,Gerard Gumbau Garriga,Spain,,Barcelona
+19392,Juan del Cármen Cámara Mesa,Spain,,Barcelona
+6394,Aritz Aduriz Zubeldia,Spain,Center Forward,Athletic Club
+6617,Ibai Gómez Pérez,Spain,,Athletic Club
+6845,Ager Aketxe Barrutia,Spain,Left Wing,Athletic Club
+12191,Gorka Elustondo Urkola,Spain,,Athletic Club
+23833,Borja Viguera Manzanares,Spain,,Athletic Club
+4558,Pape Cheikh Diop Gueye,Senegal,,Celta Vigo
+6038,John Guidetti,Sweden,"Right Wing, Center Forward",Celta Vigo
+6600,Claudio Beauvue,Guadeloupe,,Celta Vigo
+6794,Gustavo Daniel Cabral Cáceres,Argentina,Right Center Back,Celta Vigo
+6795,Rubén Blanco Veiga,Spain,,Celta Vigo
+6796,Nemanja Radoja,Serbia,Right Defensive Midfield,Celta Vigo
+6797,Daniel Wass,Denmark,Left Defensive Midfield,Celta Vigo
+6801,Pedro Pablo Hernández,Chile,Left Defensive Midfield,Celta Vigo
+6802,Jonathan Castro Otto,Spain,Left Back,Celta Vigo
+6805,Hugo Mallo Novegil,Spain,Right Back,Celta Vigo
+6884,Sergio Álvarez Conde,Spain,Goalkeeper,Celta Vigo
+7577,Carles Planas Antolínez,Spain,,Celta Vigo
+11391,Borja Iglesias Quintas,Spain,,Celta Vigo
+13552,Borja Fernández Fernández,Spain,,Celta Vigo
+27340,Dejan Dražić,Serbia,,Celta Vigo
+27341,Marcelo Alfonso Díaz Rojas,Chile,Left Defensive Midfield,Celta Vigo
+27342,Josep Señé Escudero,Spain,,Celta Vigo
+75537,David Goldar Gómez,Spain,,Celta Vigo
+27318,Douglas Pereira dos Santos,Brazil,,Barcelona
+5582,Celso Borges Mora,Costa Rica,"Center Defensive Midfield, Right Center Midfield, Left Defensive Midfield",RC Deportivo La Coruña
+5724,Fayçal Fajr,Morocco,"Right Center Midfield, Left Center Midfield, Right Midfield, Left Midfield",RC Deportivo La Coruña
+6728,Federico Nicolás Cartabia,Argentina,"Right Wing, Right Midfield",RC Deportivo La Coruña
+6732,Lucas Pérez Martínez,Spain,Right Center Forward,RC Deportivo La Coruña
+6733,Pedro Mosquera Parada,Spain,"Left Center Midfield, Center Defensive Midfield, Right Defensive Midfield",RC Deportivo La Coruña
+6734,Luis Carlos Correia Pinto,Portugal,"Left Wing Back, Left Wing Back",RC Deportivo La Coruña
+6738,Juan Francisco Moreno Fuertes,Spain,"Right Wing Back, Right Back",RC Deportivo La Coruña
+6777,Sidnei Rechel da Silva Júnior,Brazil,"Center Back, Left Center Back",RC Deportivo La Coruña
+6913,Fernando Navarro i Corbacho,Spain,"Left Center Back, Left Back",RC Deportivo La Coruña
+20086,Stipe Pletikosa,Croatia,,RC Deportivo La Coruña
+23800,Laureano Sanabria Ruiz,Spain,,RC Deportivo La Coruña
+23806,Alejandro Bergantiños García,Spain,,RC Deportivo La Coruña
+25921,Rubén Gracia Calmache,Spain,"Left Wing Back, Left Midfield, Right Midfield",RC Deportivo La Coruña
+25997,Jonás Manuel Gutiérrez,Argentina,Left Back,RC Deportivo La Coruña
+26209,Manuel Pablo García Díaz,Spain,,RC Deportivo La Coruña
+26288,Jonathan Javier Rodríguez Portillo,Uruguay,,RC Deportivo La Coruña
+27243,Oriol Riera Magem,Spain,Left Center Forward,RC Deportivo La Coruña
+27457,Manuel Fernández Muñíz,Spain,Goalkeeper,RC Deportivo La Coruña
+3063,Danilo Luiz da Silva,Brazil,"Right Back, Right Wing",Real Madrid
+3990,Jesé Rodríguez Ruiz,Spain,"Right Wing, Left Wing, Center Forward",Real Madrid
+4926,Francisco Román Alarcón Suárez,Spain,,Real Madrid
+5201,Sergio Ramos García,Spain,Left Center Back,Real Madrid
+5207,Cristiano Ronaldo dos Santos Aveiro,Portugal,"Left Wing, Center Forward",Real Madrid
+5456,Mateo Kovačić,Croatia,"Center Forward, Left Center Midfield",Real Madrid
+5463,Luka Modrić,Croatia,Right Center Midfield,Real Madrid
+5485,Raphaël Varane,France,Right Center Back,Real Madrid
+5539,Carlos Henrique Casimiro,Brazil,Center Defensive Midfield,Real Madrid
+5552,Marcelo Vieira da Silva Júnior,Brazil,Left Back,Real Madrid
+5574,Toni Kroos,Germany,Right Center Midfield,Real Madrid
+5597,Keylor Navas Gamboa,Costa Rica,Goalkeeper,Real Madrid
+5695,James David Rodríguez Rubio,Colombia,"Left Center Midfield, Left Wing, Right Wing, Left Wing",Real Madrid
+5721,Daniel Carvajal Ramos,Spain,"Right Back, Right Wing Back",Real Madrid
+6399,Gareth Frank Bale,Wales,Right Wing,Real Madrid
+6706,Francisco Casilla Cortés,Spain,Goalkeeper,Real Madrid
+19677,Karim Benzema,France,Center Forward,Real Madrid
+20016,Kléper Laveran Lima Ferreira,Portugal,,Real Madrid
+5217,Iago Aspas Juncal,Spain,"Center Forward, Right Wing",Celta Vigo
+6724,Manuel Agudo Durán,Spain,Left Wing,Celta Vigo
+6804,Sergi Gómez Solà,Spain,Left Center Back,Celta Vigo
+6890,Andreu Fontàs Prat,Spain,Left Center Back,Celta Vigo
+7105,Fabián Ariel Orellana Valenzuela,Chile,Center Attacking Midfield,Celta Vigo
+19668,Augusto Matías Fernández,Argentina,,Atlético Madrid
+23785,Théo Bongonda Mbul''Ofeko Batombo,"Congo, (Kinshasa)",Right Wing,Celta Vigo
+27052,Lévy Clément Madinda,Gabon,,Celta Vigo
+79615,Néstor Díaz García,Spain,,Celta Vigo
+6684,Roger Martí Salvador,Spain,,Levante UD
+23791,Víctor Casadesús Castaño,Spain,Center Forward,Levante UD
+23943,Rubén García Santos,Spain,"Left Midfield, Right Midfield",Levante UD
+23970,José María Martín-Bejarano Serrano,Spain,Left Defensive Midfield,Levante UD
+25824,Ángel Trujillo Canorea,Spain,Right Center Back,Levante UD
+26023,Juan Francisco García García,Spain,"Left Back, Left Back, Left Back",Levante UD
+27154,Nikolaos Karabelas,Greece,,Levante UD
+21229,Sergi Samper Montaña,Spain,,Barcelona
+6625,Vicente Guaita Panadero,Spain,Goalkeeper,Getafe
+6736,Álvaro Medrán Just,Spain,Left Center Midfield,Getafe
+6907,Pedro León Sánchez Gil,Spain,Right Midfield,Getafe
+11675,Moisés Gómez Bordonado,Spain,Right Center Midfield,Getafe
+11813,Emiliano Buendía,Argentina,"Right Center Forward, Center Attacking Midfield",Getafe
+15893,Víctor Rodríguez Romero,Spain,Right Midfield,Getafe
+16426,Wanderson Maciel Sousa Campos,Brazil,,Getafe
+17054,Emiliano Daniel Velázquez Maldonado,Uruguay,,Getafe
+23416,Stefan Šćepović,Serbia,Center Forward,Getafe
+24391,Borja Galán González,Spain,,Getafe
+25881,Juan Antonio Rodríguez Villamuela,Spain,Left Center Midfield,Getafe
+27092,Abdoul Karim Yoda,France,"Right Back, Left Back",Getafe
+27401,Bernard Mensah,Ghana,,Getafe
+27402,Álvaro Daniel Pereira Barragán,Uruguay,,Getafe
+27403,Santiago Vergini,Argentina,Right Center Back,Getafe
+31478,Balázs Megyeri,Hungary,,Getafe
+46465,José Carrillo Mancilla,Spain,,Getafe
+220761,Miguel Ángel Muñoz Alonso,Spain,Right Back,Getafe
+3240,Mathew Ryan,Australia,,Valencia
+3638,Shkodran Mustafi,Germany,Right Center Back,Valencia
+4406,Aymen Abdennour,Tunisia,"Left Center Back, Left Center Back",Valencia
+5718,Rodrigo Moreno Machado,Spain,"Left Wing, Right Wing, Center Defensive Midfield",Valencia
+5741,Enzo Nicolás Pérez,Argentina,"Center Defensive Midfield, Left Center Back",Valencia
+6402,Francisco Alcácer García,Spain,Center Forward,Valencia
+6594,Santiago Mina Lorenzo,Spain,"Left Center Back, Left Wing, Right Wing",Valencia
+6595,Daniel Parejo Muñoz,Spain,"Right Center Midfield, Left Center Midfield",Valencia
+6596,José Luis Gayà Peña,Spain,Left Back,Valencia
+6663,Antonio Barragán Fernández,Spain,Right Back,Valencia
+6751,Javier Fuego Martínez,Spain,"Left Center Midfield, Center Defensive Midfield, Left Center Back",Valencia
+7005,João Pedro Cavaco Cancelo,Portugal,Right Wing,Valencia
+10037,Danilo Barbosa da Silva,Brazil,,Valencia
+10802,André Filipe Tavares Gomes,Portugal,"Right Wing, Right Center Midfield",Valencia
+20542,Álvaro Negredo Sánchez,Spain,,Valencia
+25144,Diego Alves Carreira,Brazil,Goalkeeper,Valencia
+26780,Guilherme Magdalena Siqueira,Brazil,Left Back,Valencia
+27482,Aderllan Leandro de Jesus Santos,Brazil,,Valencia
+3160,Rene Krhin,Slovenia,Right Defensive Midfield,Granada
+4418,Matheus Dória Macedo,Brazil,,Granada
+6599,Rubén Salvador Pérez Del Mármol,Spain,Right Defensive Midfield,Granada
+6680,Rubén Rochina Naixes,Spain,Center Attacking Midfield,Granada
+6702,David Rodríguez Lombán,Spain,Right Back,Granada
+6847,Adalberto Peñaranda Maestre,Venezuela (Bolivarian Republic),Center Attacking Midfield,Granada
+6918,Isaac Ajayi Success,Nigeria,"Right Wing, Right Wing",Granada
+7158,Cristiano Biraghi,Italy,Left Back,Granada
+8697,Andrés Eduardo Fernández Moreno,Spain,Goalkeeper,Granada
+16338,Uche Henry Agbo,Nigeria,Left Center Midfield,Granada
+18721,Robert Ibáñez Castro,Spain,,Granada
+20064,Hugo Miguel Almeida Costa Lopes,Portugal,Right Back,Granada
+24783,Javier Márquez Moreno,Spain,Left Defensive Midfield,Granada
+25707,Francisco Manuel Rico Castro,Spain,Right Wing,Granada
+26387,Edgar Antonio Méndez Ortega,Spain,Left Wing,Granada
+26781,Diego Mainz García,Spain,Right Center Back,Granada
+27109,Youssef El-Arabi,Morocco,"Center Forward, Center Forward",Granada
+158769,Ivan Kelava,Croatia,,Granada
+6713,Diego Javier Llorente Ríos,Spain,Left Defensive Midfield,Rayo Vallecano
+6743,Manuel Rolando Iturra Urrutia,Chile,Left Defensive Midfield,Rayo Vallecano
+6914,Roberto Román Triguero,Spain,Left Center Back,Rayo Vallecano
+7900,Tiago Manuel Dias Correia,Cape Verde,Left Midfield,Rayo Vallecano
+10612,Yoel Rodríguez Oterino,Spain,Goalkeeper,Rayo Vallecano
+11298,José Ignacio Martínez García,Spain,Left Back,Rayo Vallecano
+11539,Adrián Embarba Blázquez,Spain,"Left Wing, Left Midfield",Rayo Vallecano
+11542,Javier Guerra Rodríguez,Spain,Center Forward,Rayo Vallecano
+16073,Aras Özbiliz,Armenia,"Right Back, Right Center Midfield",Rayo Vallecano
+18404,José Ángel Crespo Rincón,Spain,,Rayo Vallecano
+24138,Joaquín José Marín Ruiz,Spain,Right Back,Rayo Vallecano
+24255,Juan Carlos Martín Corral,Spain,,Rayo Vallecano
+24782,Jonhatan Montiel Caballero,Spain,,Rayo Vallecano
+26607,José Raúl Baena Urdiales,Spain,,Rayo Vallecano
+26690,Alberto Mateus Contreiras Gonçalves,Angola,,Rayo Vallecano
+26797,Francisco Medina Luna,Spain,"Center Attacking Midfield, Center Attacking Midfield",Rayo Vallecano
+26848,Roberto Trashorras Gayoso,Spain,"Right Defensive Midfield, Center Defensive Midfield",Rayo Vallecano
+27144,Antonio Amaya Carazo,Spain,Right Center Back,Rayo Vallecano
+5560,Carlos Alberto Vela Garrido,Mexico,"Center Forward, Right Wing",Real Sociedad
+6605,Joseba Zaldúa Bengoetxea,Spain,Right Back,Real Sociedad
+6669,David Zurutuza Veillet,Spain,"Left Wing, Center Attacking Midfield",Real Sociedad
+6671,Asier Illarramendi Andonegi,Spain,Left Defensive Midfield,Real Sociedad
+6674,Alberto De La Bella Madureño,Spain,,Real Sociedad
+6676,Igor Zubeldia Elorza,Spain,,Real Sociedad
+6679,Aritz Elustondo Irribaria,Spain,Right Back,Real Sociedad
+6685,Mikel Oyarzabal Ugarte,Spain,"Right Wing, Left Wing, Center Attacking Midfield",Real Sociedad
+6690,Xabier Prieto Argarate,Spain,Center Attacking Midfield,Real Sociedad
+6694,Gerónimo Rulli,Argentina,Goalkeeper,Real Sociedad
+6770,Esteban Félix Granero Molina,Spain,Right Defensive Midfield,Real Sociedad
+6899,Rubén Pardo Gutiérrez,Spain,,Real Sociedad
+8522,Armindo Tué Na Bangna,Portugal,"Center Attacking Midfield, Left Wing",Real Sociedad
+8584,Jonathas Cristian de Jesus,Brazil,"Center Attacking Midfield, Center Forward",Real Sociedad
+10754,Héctor Hernández Ortega,Spain,"Center Forward, Left Wing",Real Sociedad
+16539,Diego Antonio Reyes Rosales,Mexico,Right Center Back,Real Sociedad
+16622,Mikel González de Martín Martínez,Spain,,Real Sociedad
+40864,Ander Bardaji Maiza Lasgar,Spain,,Real Sociedad
+6624,Jorge Franco Alviz,Spain,,Espanyol
+6762,Álvaro González Soberón,Spain,Right Center Back,Espanyol
+13614,Francesco Bardi,Italy,,Espanyol
+24086,Antonio José Raillo Arenas,Spain,,Espanyol
+27148,Abraham González Casanova,Spain,Left Midfield,Espanyol
+6581,Jonathan Rodríguez Menéndez,Spain,"Left Wing, Left Midfield",Sporting Gijón
+8818,Jorge Meré Pérez,Spain,Left Center Back,Sporting Gijón
+11537,Alberto García Cabrera,Spain,,Sporting Gijón
+18925,Ignacio Cases Mora,Spain,"Left Center Midfield, Left Defensive Midfield",Sporting Gijón
+25057,Alejandro Barrera García,Spain,"Right Center Forward, Left Midfield",Sporting Gijón
+3023,Yuri Berchiche Izeta,Spain,Left Back,Real Sociedad
+6665,Íñigo Martínez Berridi,Spain,Left Center Back,Real Sociedad
+6673,Sergio Canales Madrazo,Spain,Left Wing,Real Sociedad
+6677,Imanol Agirretxe Arruti,Spain,Center Forward,Real Sociedad
+8724,Carlos Martínez Díez,Spain,"Right Back, Right Back",Real Sociedad
+6869,Alejandro Arribas Garrido,Spain,"Right Center Back, Left Center Forward",RC Deportivo La Coruña
+7782,Luis Alberto Romero Alconchel,Spain,Left Center Forward,RC Deportivo La Coruña
+10852,Miguel Filipe Nunes Cardoso,Portugal,Right Wing,RC Deportivo La Coruña
+12358,Haris Medunjanin,Bosnia and Herzegovina,,RC Deportivo La Coruña
+24234,Juan Domínguez Lamas,Spain,,RC Deportivo La Coruña
+26107,Alberto Lopo García,Spain,Right Center Back,RC Deportivo La Coruña
+27305,Germán Darío Lux,Argentina,Goalkeeper,RC Deportivo La Coruña
+3601,Charly Musonda Junior,Belgium,"Right Wing, Left Wing",Real Betis
+5671,Alfred John Momar N''Diaye,Senegal,Left Center Back,Real Betis
+6593,Martín Montoya Torralbo,Spain,Left Back,Real Betis
+6651,Joaquín Sánchez Rodríguez,Spain,"Center Attacking Midfield, Center Attacking Midfield",Real Betis
+6654,Antonio Adán Garrido,Spain,Goalkeeper,Real Betis
+6697,Daniel Ceballos Fernández,Spain,Left Defensive Midfield,Real Betis
+6832,Rubén Castro Martín,Spain,Center Forward,Real Betis
+6872,Bruno González Cabrera,Spain,,Real Betis
+6873,Francisco Portillo Soler,Spain,"Left Wing, Right Wing, Center Attacking Midfield",Real Betis
+7161,Germán Alejandro Pezzella,Argentina,Right Center Back,Real Betis
+8803,Daniel Giménez Hernández,Spain,,Real Betis
+24132,Francisco Miguel Varela Martín,Spain,Left Wing,Real Betis
+24162,Xavier Torres Buigues,Spain,Left Defensive Midfield,Real Betis
+26723,Álvaro Cejudo Carmona,Spain,"Right Back, Right Wing",Real Betis
+27346,Petros Matheus dos Santos Araújo,Brazil,Right Defensive Midfield,Real Betis
+27348,Ricky van Wolfswinkel,Netherlands,"Center Attacking Midfield, Center Attacking Midfield",Real Betis
+27349,Heiko Westermann,Germany,Left Center Back,Real Betis
+186264,Foued Kadir,Algeria,Right Midfield,Real Betis
+3610,Roque Mesa Quevedo,Spain,Right Center Midfield,Las Palmas
+6608,Nabil El Zhar,Morocco,"Right Center Midfield, Right Center Forward",Las Palmas
+6721,Willian José da Silva,Brazil,,Las Palmas
+6927,David García Santana,Spain,,Las Palmas
+6928,Pedro Taunausú Domínguez Placeres,Spain,Center Attacking Midfield,Las Palmas
+6934,Jerónimo Figueroa Cabrera,Spain,"Right Wing, Left Midfield",Las Palmas
+7692,Mauricio Lemos Merladet,Uruguay,Right Center Back,Las Palmas
+7905,Raúl Lizoáin Cruz,Spain,,Las Palmas
+7907,Pedro Bigas Rigo,Spain,Left Center Back,Las Palmas
+8167,Sergio Ezequiel Araújo,Argentina,Left Center Forward,Las Palmas
+8440,Aythami Artiles Oliva,Spain,Center Back,Las Palmas
+10755,Jonathan Viera Ramos,Spain,Right Center Forward,Las Palmas
+15602,Juan Carlos Valerón Santana,Spain,,Las Palmas
+25984,Ángel Domingo López Ruano,Spain,,Las Palmas
+26448,Javier Garrido Behovide,Spain,,Las Palmas
+26689,Nauzet Alemán Viera,Spain,Left Wing,Las Palmas
+26753,Javier Varas Herrera,Spain,Goalkeeper,Las Palmas
+27251,Francisco José Perdomo Borges,Spain,Right Midfield,Las Palmas
+6586,Ignacio Gil de Pareja Vicent,Spain,,Valencia
+6592,Rúben Miguel Nunes Vezo,Portugal,,Valencia
+6725,Zakaria Bakkali,Belgium,"Right Wing, Left Wing",Valencia
+6763,Pablo Daniel Piatti,Argentina,"Left Center Back, Left Wing",Valencia
+6898,Jaume Doménech Sánchez,Spain,Goalkeeper,Valencia
+7797,Rodrigo Javier De Paul,Argentina,,Valencia
+23849,Francisco José Villalba Rodrigo,Spain,Center Defensive Midfield,Valencia
+27481,Carlos Carbonell Gil,Spain,,Valencia
+197491,Ibrahim Diallo,Mali,,Valencia
+6865,Francisco José Molinero Calderón,Spain,"Right Back, Center Attacking Midfield",Real Betis
+11634,Cristiano Piccini,Italy,"Right Back, Right Back, Right Back",Real Betis
+19724,Rafael van der Vaart,Netherlands,,Real Betis
+27345,Didier Digard,France,,Real Betis
+27347,Juan Manuel Vargas Risco,Peru,Left Back,Real Betis
+3302,Nordin Amrabat,Morocco,Right Midfield,Málaga
+6559,Juan Carlos Pérez López,Spain,Left Midfield,Málaga
+11212,Fábio Ricardo Gomes Fonseca,Portugal,,Málaga
+27335,Arthur Etienne Boka,Côte d'Ivoire,,Málaga
+3292,Abdoulaye Doucouré,Mali,Left Defensive Midfield,Granada
+4498,Jean-Sylvain Claude Babin,Martinique,Right Center Back,Granada
+19454,Ricardo Miguel Moreira da Costa,Portugal,Left Center Back,Granada
+26248,David Barral Torres,Spain,,Granada
+26776,Juan Isaac Cuenca López,Spain,Left Wing,Granada
+27240,Jesús Fernández Collado,Spain,,Granada
+5200,Lucas Vázquez Iglesias,Spain,"Right Wing, Right Wing",Real Madrid
+5202,José Ignacio Fernández Iglesias,Spain,,Real Madrid
+6383,Thomas Teye Partey,Ghana,,Atlético Madrid
+6626,Mubarak Wakaso,Ghana,Left Center Midfield,Las Palmas
+6932,Dani Castellano Betancor,Spain,Left Wing Back,Las Palmas
+7906,David Simón Rodríguez Santana,Spain,Right Wing Back,Las Palmas
+15805,Hernán Daniel Santana Trujillo,Spain,"Center Defensive Midfield, Right Center Midfield",Las Palmas
+27521,Juan Emmanuel Culio,Argentina,"Right Center Forward, Left Center Forward",Las Palmas
+27522,Antolín Alcáraz Viveros,Paraguay,Right Center Back,Las Palmas
+3236,Sergi Darder Moll,Spain,Left Defensive Midfield,Málaga
+8264,Adnane Tighadouini,Morocco,Right Center Forward,Málaga
+16723,Egor Filipenko,Belarus,,Málaga
+3637,Grzegorz Krychowiak,Poland,Right Defensive Midfield,Sevilla
+5504,Éver Maximiliano David Banega,Argentina,"Center Attacking Midfield, Left Defensive Midfield, Center Attacking Midfield",Sevilla
+7788,Ciro Immobile,Italy,Left Center Forward,Sevilla
+21210,Mariano Ferreira Filho,Brazil,Right Back,Sevilla
+27111,António Alberto Bastos Pimparel,Portugal,,Sevilla
+6929,José Vicente Gómez Umpiérrez,Spain,"Left Center Forward, Center Defensive Midfield",Las Palmas
+7904,Javi Castellano Betancor,Spain,"Left Center Midfield, Right Defensive Midfield",Las Palmas
+6377,Ángel Martín Correa,Argentina,"Right Midfield, Left Midfield",Atlético Madrid
+6391,Raúl García Escudero,Spain,"Center Attacking Midfield, Right Wing, Center Attacking Midfield",Athletic Club
+6633,Markel Bergara Larrañaga,Spain,Right Defensive Midfield,Real Sociedad
+197490,David Gómez Vázquez,Spain,,RC Deportivo La Coruña
+6709,Anaitz Arbilla Zabala,Spain,,Espanyol
+23924,Mamadou Sylla Diallo,Senegal,Center Forward,Espanyol
+6614,Alexis Ruano Delgado,Spain,Left Center Back,Getafe
+6627,Damián Nicolás Suárez Suárez,Uruguay,"Left Back, Right Back",Getafe
+6720,Pablo Sarabia García,Spain,Left Midfield,Getafe
+6745,Mehdi Lacen,Algeria,Center Defensive Midfield,Getafe
+6856,Carlos Martín Vigaray,Spain,Left Center Back,Getafe
+24035,Álvaro Vázquez García,Spain,Center Forward,Getafe
+26941,Francisco Javier García Noblejas Hernanz,Spain,Left Back,Getafe
+27970,Ian González Nieto,Spain,Right Wing,Getafe
+6852,Jozabed Sánchez Ruiz,Spain,"Center Attacking Midfield, Left Center Midfield",Rayo Vallecano
+9246,Patrick Ebert,Germany,Center Attacking Midfield,Rayo Vallecano
+10727,Răzvan Dincă Raț,Romania,Left Back,Rayo Vallecano
+11146,Luis Carlos Fariña Olivera,Argentina,,Rayo Vallecano
+23761,Alhassane Bangoura,Guinea,Right Wing,Rayo Vallecano
+26070,Antonio Rodríguez Martínez,Spain,Goalkeeper,Rayo Vallecano
+26222,José Eduardo Rosa Vale de Castro,Portugal,Right Center Back,Rayo Vallecano
+26438,David Cobeño Iglesias,Spain,,Rayo Vallecano
+26685,Nicolás Ladislao Fedor Flores,Venezuela (Bolivarian Republic),"Left Defensive Midfield, Right Center Midfield",Rayo Vallecano
+6573,Bernardo José Espinosa Zúñiga,Colombia,"Left Center Back, Left Center Back",Sporting Gijón
+24249,Juan Muñiz Gallego,Spain,Left Wing,Sporting Gijón
+3379,Alphonse Areola,France,,Villarreal
+6783,Samuel García Sánchez,Spain,Right Center Forward,Villarreal
+6828,Jaume Vicent Costa Jordá,Spain,Left Back,Villarreal
+18867,Matías Nahuel Leiva Esquivel,Spain,"Right Midfield, Left Midfield",Villarreal
+27155,Bojan Jokić,Slovenia,,Villarreal
+197492,Pablo Íñiguez de Heredia Larraz,Spain,,Villarreal
+6630,Jorge Molina Vidal,Spain,,Real Betis
+6655,Fabián Ruiz Peña,Spain,Right Back,Real Betis
+24277,Vincenzo Renato Rennella,Italy,Right Center Forward,Real Betis
+4546,Dimitri Foulquier,Guadeloupe,"Right Back, Right Back",Granada
+8817,Jhon Andrés Córdoba Copete,Colombia,,Granada
+21397,Stole Dimitrievski,"Macedonia, Republic of",,Granada
+24577,Salvador Ruiz Rodríguez,Spain,,Granada
+6742,Sergio Gontán Gallardo,Spain,Right Midfield,Eibar
+7170,Simone Verdi,Italy,,Eibar
+27343,Jon Errasti Zabalete,Spain,,Eibar
+76375,Jorge Gómez Mediavilla,Spain,,Eibar
+197493,Mikel Arruabarrena Aranbide,Spain,,Eibar
+6357,Jonathan dos Santos Ramírez,Mexico,Left Defensive Midfield,Villarreal
+6692,Oier Olazábal Paredes,Spain,Goalkeeper,Real Sociedad
+11543,José Antonio Dorado Ramírez,Spain,,Rayo Vallecano
+18724,Sofiane Feghouli,Algeria,Right Wing,Valencia
+26775,Thievy Guivane Bifouma Koulossa,Congo (Brazzaville),Left Wing,Granada
+6861,Juan Torres Ruiz,Spain,"Right Back, Left Center Back",Getafe
+26020,Ángel Lafita Castillo,Spain,Left Wing,Getafe
+26518,Enrique Sola Clemente,Spain,Left Center Forward,Athletic Club
+23799,Eddy Silvestre Pascual İsrafilov,Azerbaijan,,Eibar
+3130,Gaël Kakuta,"Congo, (Kinshasa)",Right Wing,Sevilla
+3486,Fernando Llorente Torres,Spain,Center Forward,Sevilla
+7948,Marco Andreolli,Italy,Right Center Back,Sevilla
+20215,Álvaro Arbeloa Coca,Spain,"Center Forward, Right Back",Real Madrid
+4741,Juan Rafael Fuentes Hernández,Spain,Left Back,Espanyol
+15297,Mickaël Ciani,France,,Espanyol
+26801,Jordi Figueras Montel,Spain,Left Center Back,Real Betis
+25126,Nicolás Federico López Alonso,Uruguay,Center Attacking Midfield,Granada
+27054,Roberto Lago Soto,Spain,Left Back,Getafe
+4711,Pablo Hernández Domínguez,Spain,"Right Wing, Right Midfield",Rayo Vallecano
+197526,Alejandro Campos Tablado,Spain,,Rayo Vallecano
+5186,Denis Cheryshev,Russia,"Left Wing, Left Wing Back, Center Attacking Midfield, Center Attacking Midfield",Valencia
+34323,Luis Miguel Sánchez Benítez,Spain,,Sevilla
+197559,Daniel Lorenzo Lorenzo,Spain,,Las Palmas
+43354,Chengdong Zhang,China,Left Center Back,Rayo Vallecano
+6840,Marcos Llorente Moreno,Spain,,Real Madrid
+197561,Julen López Salas,Spain,,Eibar
+197562,Iñigo Barrenetxea García,Spain,Right Midfield,Eibar
+24318,Alberto Guitián Ceballos,Spain,,Sporting Gijón
+30429,Hugo Fraile Martín,Spain,Right Wing,Sporting Gijón
+26736,Borja Ekiza Imaz,Spain,Right Back,Eibar
+8931,Philipp Lienhart,Austria,,Real Madrid
+21147,Borja Mayoral Moya,Spain,,Real Madrid
+6787,Pedro López Muñoz,Spain,,Levante UD
+6848,Andrés Tomás Prieto Albert,Spain,,Espanyol
+24508,Manuel Castellano Castro,Spain,,Eibar
+197595,Sergio Mendigutxia Iglesias,Spain,,Sporting Gijón
+31615,Orlando Rubén Yáñez Alabart,Spain,,Real Madrid
+49433,Hachim Mastour,Morocco,Center Attacking Midfield,Málaga
+5484,Lucas Hernández Pi,France,Left Center Back,Atlético Madrid
+20063,Javier Ontiveros Parra,Spain,Right Center Forward,Málaga
+34728,Diego Alende López,Spain,,Celta Vigo
+40822,Daniel Arnaud N''Di	,Cameroon,,Sporting Gijón
+40915,Félix Asdrúbal Padrón Hernández,Spain,,Las Palmas
+10277,Fabricio Martín Agosto Ramírez,Spain,,RC Deportivo La Coruña
+23812,Rafael Mir Vicente,Spain,,Valencia
+24252,José Carlos Lazo Romero,Spain,,Real Madrid
+24143,Álvaro Vadillo Cifuentes,Spain,,Real Betis
+169765,Ángel de la Calzada Ramos,Spain,,Real Betis
+7034,Mateo Pablo Musacchio,Argentina,Right Center Back,Villarreal
+16337,Miguel Juan Llambrich,Spain,,Villarreal
+24175,Daniel Pedro Calvo San Román,Spain,,Levante UD
+3863,Ousseynou Cissé,Mali,,Rayo Vallecano
+12349,Wilfried Aimeric Zahibo,Central African Republic,,Valencia
+6807,Roberto Suárez Pier,Spain,,RC Deportivo La Coruña
+20734,Sergio Akieme Rodríguez,Spain,,Rayo Vallecano
+23837,Álvaro Traver Navarrete,Spain,,Levante UD
+30427,Pablo Clavería Herráiz,Spain,,Rayo Vallecano
+25826,Juan David Victoria López,Colombia,,Rayo Vallecano
+32185,Alejandro Remiro Gargallo,Spain,,Athletic Club
+9462,José Ignacio Peleteiro Ramallo,Spain,,Eibar
+31467,Eneko Capilla González,Spain,Left Wing,Real Sociedad
+3084,Christian Atsu Twasam,Ghana,Right Midfield,Málaga
+11775,Jefté Betancor Sánchez,Spain,,Las Palmas
+24144,Ángel Montoro Sánchez,Spain,,Las Palmas
+30054,José Luis García Vayá,Spain,,Levante UD
+5598,Óscar Esau Duarte Gaitán,Costa Rica,Center Defensive Midfield,Espanyol
+6844,Federico Ricca Rostagnol,Uruguay,Left Back,Málaga
+6704,Theo Bernard François Hernández,France,,Atlético Madrid
+18904,Claudio Matías Kranevitter,Argentina,"Center Defensive Midfield, Left Defensive Midfield",Atlético Madrid
+21877,Ignacio Monsalve Vicente,Spain,,Atlético Madrid
+6765,Rodrigo Hernández Cascante,Spain,Right Defensive Midfield,Villarreal
+6349,Federico Julián Fazio,Argentina,,Sevilla
+23930,Ikechukwu Uche,Nigeria,,Málaga
+206604,Imanol Corral Matellán,Spain,Left Wing,Eibar
+26211,Joan Verdú Fernández,Spain,,Levante UD
+219317,Samuel Villa Rodríguez,Spain,,Atlético Madrid
+6906,Jon Bautista Orgilles,Spain,Center Forward,Real Sociedad
+37212,Leandro Damião da Silva dos Santos,Brazil,Right Center Forward,Real Betis
+8252,Martin Ødegaard,Norway,,Real Madrid
+23981,Álvaro Tejero Sacristán,Spain,,Real Madrid
+133637,Asier Etxaburu Diz,Spain,,Eibar
+40117,Francisco Carlos González Cabrera,Spain,,Las Palmas
+25704,Aarón Escandell Banacloche,Spain,,Málaga
+23936,Antonio Jesús Cotán Pérez,Spain,Right Defensive Midfield,Sevilla
+26647,Henok Goitom,,"Left Center Midfield, Left Center Forward, Center Forward",Getafe
+23805,Diego Caballo Alonso,Spain,,Valencia
+7897,Miguel Ángel Garrido Cifuentes,Spain,,Málaga
+30454,Francisco José Sánchez Rodríguez,Spain,Right Wing,Sevilla
+6749,Diego González Polanco,Spain,"Left Center Back, Right Center Back",Sevilla
+7909,Nicolás Martín Pareja,Argentina,Right Center Back,Sevilla
+23972,José Joaquín Matos García,Spain,Left Back,Sevilla
+30433,Óscar Francisco García Quintela,Spain,,RC Deportivo La Coruña
+6689,Álvaro Odriozola Arzallus,Spain,,Real Sociedad
+6583,Carlos Soler Barragán,Spain,,Valencia
+6587,Antonio Latorre Grueso,Spain,,Valencia
+31469,Andrés Pascual Santoja,Spain,"Left Wing, Right Wing, Left Wing",Valencia
+8866,Carlos Fernández Luna,Spain,,Sevilla
+23218,Francisco Borja Lasso de la Vega Gayán,Spain,,Sevilla
+166764,Ander Gayoso Reina,Spain,Left Back,Eibar
+24711,David Carmona Sierra,Spain,Right Back,Sevilla
+6621,Amath Ndiaye,Senegal,,Atlético Madrid
+8567,Pedro López Galisteo,Spain,,Real Betis
+6780,Iván López Álvarez,Spain,,Sevilla

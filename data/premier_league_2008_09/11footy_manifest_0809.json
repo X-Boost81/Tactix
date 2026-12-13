@@ -1,0 +1,39 @@
+{
+  "source": "11footy football dataset plus optional historical player archive",
+  "source_url": "https://github.com/fm-devlab/11footy-dataset",
+  "credit": "11footy",
+  "license": "CC BY-NC 4.0 (non-commercial use; attribution required)",
+  "release_tag": "11footy-2026-11-10",
+  "league_database_asset": "england.premier-league.db.xz",
+  "player_reference_asset": "players.db.xz",
+  "season": "2008/09",
+  "matches": 380,
+  "player_season_rows": 661,
+  "all_shot_rows": 9332,
+  "tracked_shots": 0,
+  "commentary_shots": 9332,
+  "shots_with_coordinates": 0,
+  "player_match_rows": 13463,
+  "team_match_rows": 1508,
+  "optional_detailed_player_archive": {
+    "source_repository": "https://github.com/imadeddine-belkat/Premier-League-Stats",
+    "files_found": 0,
+    "files_downloaded": 0,
+    "rows": 0,
+    "columns": 0
+  },
+  "tables": [
+    "matches",
+    "player_season_totals",
+    "players",
+    "teams",
+    "shots (tracked and commentary layers; coordinates only where published)",
+    "player_match_statistics",
+    "match_team_statistics",
+    "match_players"
+  ],
+  "limitations": [
+    "The published schema contains team-level passing totals and player key-pass counts, not individual pass start/end coordinates.",
+    "Unknown source values remain blank; no metrics are inferred."
+  ]
+}

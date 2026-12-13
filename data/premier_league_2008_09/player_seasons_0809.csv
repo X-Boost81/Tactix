@@ -1,0 +1,564 @@
+season,player_id,player,position,nationality,birth_date,club,appearances,goals,assists,clean_sheets,yellow_cards,red_cards,minutes
+2008–09,28440,Denilson,Midfielder,Brazil,1988-02-16,Arsenal,37,3,7,14,3,0,3149
+2008–09,37748,Bacary Sagna,Defender,France,1983-02-14,Arsenal,35,0,1,13,4,0,2939
+2008–09,14422,Manuel Almunia,Goalkeeper,Spain,1977-05-19,Arsenal,32,0,0,14,0,0,2868
+2008–09,21091,Alexandre Song,Midfielder,Cameroon,1987-09-09,Arsenal,31,1,0,7,7,0,2061
+2008–09,17336,Gaël Clichy,Defender,France,1985-07-26,Arsenal,31,1,0,11,7,0,2655
+2008–09,27697,Nicklas Bendtner,Forward,Denmark,1988-01-16,Arsenal,31,9,2,4,1,0,1759
+2008–09,12450,Kolo Touré,Defender,Cote D’Ivoire,1981-03-19,Arsenal,29,1,1,12,3,0,2278
+2008–09,28554,Samir Nasri,Midfielder,France,1987-06-26,Arsenal,29,6,2,9,4,0,2402
+2008–09,19701,Emmanuel Eboué,Defender,Cote D’Ivoire,1983-06-04,Arsenal,28,3,3,4,0,1,1485
+2008–09,12297,Robin van Persie,Forward,Netherlands,1983-08-06,Arsenal,28,11,10,6,5,1,2198
+2008–09,17500,Emmanuel Adebayor,Forward,Togo,1984-02-26,Arsenal,26,10,4,6,3,1,1879
+2008–09,28566,Abou Diaby,Midfielder,France,1986-05-11,Arsenal,24,3,2,2,5,0,1468
+2008–09,6254,William Gallas,Defender,France,1977-08-17,Arsenal,23,2,0,10,3,0,2070
+2008–09,17878,Cesc Fàbregas,Midfielder,Spain,1987-05-04,Arsenal,22,3,8,5,7,0,1902
+2008–09,20467,Theo Walcott,Forward,England,1989-03-16,Arsenal,22,2,2,0,0,0,1276
+2008–09,19160,Johan Djourou,Defender,Switzerland,1987-01-18,Arsenal,15,0,0,5,1,0,1205
+2008–09,38401,Carlos Vela,Forward,Mexico,1989-03-01,Arsenal,14,1,0,1,1,0,414
+2008–09,1851,Mikaël Silvestre,Defender,France,1977-08-09,Arsenal,14,2,1,2,0,0,1091
+2008–09,13227,Andrey Arshavin,Midfielder,Russia,1981-05-29,Arsenal,12,6,5,5,2,0,998
+2008–09,41792,Aaron Ramsey,Midfielder,Wales,1990-12-26,Arsenal,9,0,1,0,1,0,222
+2008–09,42427,Kieran Gibbs,Defender,England,1989-09-26,Arsenal,8,0,0,1,1,0,535
+2008–09,37096,Lukasz Fabianski,Goalkeeper,Poland,1985-04-18,Arsenal,6,0,0,2,0,0,462
+2008–09,38519,Fran Mérida,Midfielder,Spain,1990-03-04,Arsenal,2,0,0,0,0,0,20
+2008–09,37796,Amaury Bischoff,Midfielder,Portugal,1987-03-31,Arsenal,1,0,0,0,0,0,25
+2008–09,41243,Gavin Hoyte,Defender,Trinidad & Tobago,1990-06-06,Arsenal,1,0,0,0,0,0,60
+2008–09,54102,Jack Wilshere,Midfielder,England,1992-01-01,Arsenal,1,0,0,0,0,0,6
+2008–09,39975,Mark Randall,Midfielder,England,1989-09-28,Arsenal,1,0,0,0,0,0,8
+2008–09,20487,Vito Mannone,Goalkeeper,Italy,1988-03-02,Arsenal,1,0,0,0,0,0,90
+2008–09,1803,Brad Friedel,Goalkeeper,United States,1971-05-18,Aston Villa,38,0,0,13,1,1,3394
+2008–09,1632,Gareth Barry,Midfielder,England,1981-02-23,Aston Villa,38,5,7,12,9,0,3384
+2008–09,18892,Ashley Young,Defender,England,1985-07-09,Aston Villa,36,7,7,10,7,1,3194
+2008–09,27450,Gabriel Agbonlahor,Forward,England,1986-10-13,Aston Villa,36,12,5,13,4,0,3126
+2008–09,15157,James Milner,Midfielder,England,1986-01-04,Aston Villa,36,3,8,12,6,0,2878
+2008–09,2160,Stiliyan Petrov,Midfielder,Bulgaria,1979-07-05,Aston Villa,36,1,2,10,6,0,3177
+2008–09,19115,Curtis Davies,Defender,Sierra Leone,1985-03-15,Aston Villa,35,1,1,12,2,0,2961
+2008–09,1930,Luke Young,Defender,England,1979-07-19,Aston Villa,34,1,0,9,6,0,2865
+2008–09,17468,Carlos Cuellar,Defender,Spain,1981-08-23,Aston Villa,28,0,0,7,2,0,2132
+2008–09,4101,John Carew,Forward,Norway,1979-09-05,Aston Villa,27,11,3,2,2,0,1814
+2008–09,14668,Nigel Reo-Coker,Midfielder,England,1984-05-14,Aston Villa,26,1,0,5,3,0,1791
+2008–09,5750,Nicky Shorey,Defender,England,1981-02-19,Aston Villa,21,0,0,3,2,0,1592
+2008–09,3979,Martin Laursen,Defender,Denmark,1977-07-26,Aston Villa,19,1,2,6,1,0,1708
+2008–09,11735,Steve Sidwell,Midfielder,England,1982-12-14,Aston Villa,16,3,0,3,2,0,1013
+2008–09,28468,Craig Gardner,Midfielder,England,1986-11-25,Aston Villa,14,0,0,0,1,0,308
+2008–09,1765,Emile Heskey,Forward,England,1978-01-11,Aston Villa,14,2,1,1,0,0,919
+2008–09,1587,Zat Knight,Defender,England,1980-05-02,Aston Villa,13,1,0,5,0,0,1141
+2008–09,1343,Marlon Harewood,Forward,England,1979-08-25,Aston Villa,6,0,0,0,0,0,57
+2008–09,51484,Nathan Delfouneso,Forward,England,1991-02-02,Aston Villa,4,0,0,0,0,0,80
+2008–09,41705,Brad Guzan,Goalkeeper,United States,1984-09-09,Aston Villa,1,0,0,0,0,0,25
+2008–09,11829,Wayne Routledge,Midfielder,England,1985-01-07,Aston Villa,1,0,0,0,0,0,17
+2008–09,13310,Stephen Warnock,Defender,England,1981-12-12,Blackburn Rovers,37,3,3,10,8,0,3274
+2008–09,20359,Christopher Samba,Defender,Congo,1984-03-28,Blackburn Rovers,35,2,3,8,4,0,3049
+2008–09,1801,Paul Robinson,Goalkeeper,England,1979-10-15,Blackburn Rovers,35,0,0,9,0,0,3105
+2008–09,19718,Ryan Nelsen,Defender,New Zealand,1977-10-18,Blackburn Rovers,35,1,0,8,7,0,3103
+2008–09,7670,Keith Andrews,Midfielder,Ireland,1980-09-13,Blackburn Rovers,33,4,0,7,6,0,2384
+2008–09,16058,Morten Pedersen,Midfielder,Norway,1981-09-08,Blackburn Rovers,33,1,7,7,2,1,2554
+2008–09,4060,André Ooijer,Defender,Netherlands,1974-07-11,Blackburn Rovers,32,2,2,8,8,0,2673
+2008–09,3742,Tugay Kerimoglu,Midfielder,Turkiye,1970-08-24,Blackburn Rovers,29,1,0,2,3,0,1554
+2008–09,8055,Benni McCarthy,Forward,South Africa,1977-11-12,Blackburn Rovers,28,10,3,1,4,1,1520
+2008–09,3118,Jason Roberts,Forward,Grenada,1978-01-25,Blackburn Rovers,26,7,2,4,4,1,1730
+2008–09,4740,Brett Emerton,Midfielder,Australia,1979-02-22,Blackburn Rovers,20,1,2,4,4,0,1679
+2008–09,5053,Roque Santa Cruz,Forward,Paraguay,1981-08-16,Blackburn Rovers,20,4,2,3,0,0,1489
+2008–09,12864,Aaron Mokoena,Midfielder,South Africa,1980-11-25,Blackburn Rovers,18,0,0,0,3,0,836
+2008–09,17744,Matt Derbyshire,Forward,England,1986-04-14,Blackburn Rovers,17,2,0,0,2,0,689
+2008–09,13524,Vince Grella,Midfielder,Australia,1979-10-05,Blackburn Rovers,17,0,1,2,5,0,1225
+2008–09,1274,David Dunn,Midfielder,England,1979-12-27,Blackburn Rovers,15,1,0,0,0,0,754
+2008–09,6557,El Hadji Diouf,Midfielder,Senegal,1981-01-15,Blackburn Rovers,14,1,0,3,3,0,1199
+2008–09,8371,Gaël Givet,Defender,France,1981-10-09,Blackburn Rovers,14,0,0,3,2,0,1113
+2008–09,42783,Carlos Villanueva,Midfielder,Chile,1986-02-05,Blackburn Rovers,13,0,1,0,1,0,645
+2008–09,40725,Danny Simpson,Defender,England,1987-01-04,Blackburn Rovers,12,0,0,2,2,0,889
+2008–09,40348,Keith Treacy,Midfielder,Ireland,1988-09-13,Blackburn Rovers,12,0,0,0,0,0,296
+2008–09,28654,Martin Olsson,Defender,Sweden,1988-05-17,Blackburn Rovers,9,0,0,0,1,1,502
+2008–09,9013,Zurab Khizanishvili,Defender,Georgia,1981-10-06,Blackburn Rovers,5,0,0,0,4,0,303
+2008–09,8893,Jason Brown,Goalkeeper,Wales,1982-05-18,Blackburn Rovers,4,0,0,1,0,0,315
+2008–09,3332,Steven Reid,Defender,Ireland,1981-03-10,Blackburn Rovers,4,0,1,0,0,0,360
+2008–09,59142,Aaron Doran,Forward,Ireland,1991-05-13,Blackburn Rovers,3,0,0,0,1,0,117
+2008–09,1794,Robbie Fowler,Forward,England,1975-04-09,Blackburn Rovers,3,0,0,0,0,0,114
+2008–09,4858,Johann Vogel,Midfielder,Switzerland,1977-03-08,Blackburn Rovers,1,0,0,0,0,0,5
+2008–09,27696,Fabrice Muamba,Midfielder,England,1988-04-06,Bolton Wanderers,38,0,0,5,5,0,2841
+2008–09,3754,Jlloyd Samuel,Defender,Trinidad & Tobago,1981-03-29,Bolton Wanderers,38,0,1,7,3,0,3325
+2008–09,1344,Jussi Jääskeläinen,Goalkeeper,Finland,1975-04-19,Bolton Wanderers,38,0,1,7,3,0,3420
+2008–09,3630,Kevin Davies,Forward,England,1977-03-26,Bolton Wanderers,38,12,4,7,4,0,3375
+2008–09,28183,Grétar Steinsson,Defender,Iceland,1982-01-09,Bolton Wanderers,37,2,5,6,7,0,3284
+2008–09,1629,Andy O'Brien,Defender,Ireland,1979-06-29,Bolton Wanderers,34,1,1,7,5,0,2768
+2008–09,3289,Matthew Taylor,Midfielder,England,1981-11-27,Bolton Wanderers,34,10,4,5,3,0,2845
+2008–09,19419,Gary Cahill,Defender,England,1985-12-19,Bolton Wanderers,33,3,4,6,1,0,2970
+2008–09,1999,Gavin McCann,Midfielder,England,1978-01-10,Bolton Wanderers,33,0,0,7,8,1,2738
+2008–09,4739,Johan Elmander,Forward,Sweden,1981-05-27,Bolton Wanderers,30,5,2,2,2,0,2373
+2008–09,1307,Ricardo Gardner,Midfielder,Jamaica,1978-09-25,Bolton Wanderers,29,4,1,2,1,0,1847
+2008–09,5306,Kevin Nolan,Midfielder,England,1982-06-24,Bolton Wanderers,20,0,2,3,9,0,1774
+2008–09,38157,Mustapha Riga,Forward,Netherlands,1981-10-10,Bolton Wanderers,17,0,0,0,1,0,454
+2008–09,7522,Ebi Smolarek,Midfielder,Poland,1981-01-09,Bolton Wanderers,12,0,0,0,1,0,213
+2008–09,40386,Chris Basham,Defender,England,1988-07-20,Bolton Wanderers,11,1,0,0,0,0,460
+2008–09,5539,Danny Shittu,Defender,Nigeria,1980-09-02,Bolton Wanderers,10,0,0,1,1,0,789
+2008–09,19930,Mark Davies,Midfielder,England,1988-02-18,Bolton Wanderers,10,0,2,1,3,0,758
+2008–09,19575,Joseph O'Brien,Defender,Ireland,1986-02-17,Bolton Wanderers,7,0,2,0,1,0,363
+2008–09,12844,Sébastien Puygrenier,Defender,France,1982-01-28,Bolton Wanderers,7,1,0,0,1,0,380
+2008–09,13235,Ariza Makukula,Forward,Portugal,1981-03-04,Bolton Wanderers,6,0,1,0,1,0,293
+2008–09,18621,Tamir Cohen,Midfielder,Israel,1984-03-04,Bolton Wanderers,4,1,0,0,1,0,219
+2008–09,51929,Temitope Obadeyi,Midfielder,England,1989-10-29,Bolton Wanderers,3,0,0,0,0,0,41
+2008–09,17353,Ricardo Vaz Tê,Forward,Portugal,1986-10-01,Bolton Wanderers,2,0,0,0,0,0,31
+2008–09,3731,Heidar Helguson,Forward,Iceland,1977-08-22,Bolton Wanderers,1,0,0,0,0,0,25
+2008–09,2051,Frank Lampard,Midfielder,England,1978-06-20,Chelsea,37,12,10,21,3,1,3259
+2008–09,3897,Nicolas Anelka,Forward,France,1979-03-14,Chelsea,37,19,2,11,0,0,2927
+2008–09,1718,John Terry,Defender,England,1980-12-07,Chelsea,35,1,0,19,7,2,3078
+2008–09,11334,Petr Cech,Goalkeeper,Czech Republic,1982-05-20,Chelsea,35,0,0,19,0,0,3150
+2008–09,3785,Ashley Cole,Defender,England,1980-12-20,Chelsea,34,1,0,15,5,0,2941
+2008–09,28495,John Obi Mikel,Midfielder,Nigeria,1987-04-22,Chelsea,34,0,2,17,6,0,2885
+2008–09,11278,José Bosingwa,Defender,Portugal,1982-08-24,Chelsea,34,2,3,16,6,0,2917
+2008–09,10425,Florent Malouda,Midfielder,France,1980-06-13,Chelsea,31,6,5,10,3,0,2024
+2008–09,4113,Michael Ballack,Midfielder,Germany,1976-09-26,Chelsea,29,1,4,10,6,0,2026
+2008–09,37352,Salomon Kalou,Midfielder,Cote D’Ivoire,1985-08-05,Chelsea,27,6,4,3,0,0,1499
+2008–09,18658,Alex,Defender,Brazil,1982-06-17,Chelsea,24,2,1,14,1,0,1970
+2008–09,10920,Deco,Midfielder,Portugal,1977-08-27,Chelsea,24,3,2,6,3,0,1545
+2008–09,12303,Didier Drogba,Forward,Cote D’Ivoire,1978-03-11,Chelsea,24,5,4,3,1,0,1549
+2008–09,13174,Juliano Belletti,Defender,Brazil,1976-06-20,Chelsea,20,3,0,2,2,0,707
+2008–09,41135,Branislav Ivanovic,Defender,Serbia,1984-02-22,Chelsea,16,0,1,7,2,0,1098
+2008–09,2060,Joe Cole,Midfielder,England,1981-11-08,Chelsea,14,2,4,0,2,0,975
+2008–09,10917,Ricardo Carvalho,Defender,Portugal,1978-05-18,Chelsea,12,1,1,3,2,0,965
+2008–09,8442,Michael Essien,Midfielder,Ghana,1982-12-03,Chelsea,11,1,0,3,0,0,772
+2008–09,49724,Franco Di Santo,Forward,Argentina,1989-04-07,Chelsea,8,0,1,0,0,0,152
+2008–09,16734,Paulo Ferreira,Defender,Portugal,1979-01-18,Chelsea,7,0,0,1,0,0,132
+2008–09,1940,Wayne Bridge,Defender,England,1980-08-05,Chelsea,6,0,0,2,0,0,308
+2008–09,28565,Michael Mancienne,Defender,Seychelles,1988-01-08,Chelsea,4,0,0,0,1,0,177
+2008–09,56915,Miroslav Stoch,Midfielder,Slovakia,1989-10-19,Chelsea,4,0,0,0,0,0,22
+2008–09,14938,Ricardo Quaresma,Midfielder,Portugal,1983-09-26,Chelsea,4,0,0,0,0,0,130
+2008–09,1708,Carlo Cudicini,Goalkeeper,Italy,1973-09-06,Chelsea,2,0,0,2,0,0,180
+2008–09,19688,Scott Sinclair,Midfielder,England,1989-03-25,Chelsea,2,0,0,0,0,0,16
+2008–09,37634,Henrique Hilário,Goalkeeper,Portugal,1975-10-21,Chelsea,1,0,0,1,0,0,90
+2008–09,28435,Mineiro,Midfielder,Brazil,1975-08-02,Chelsea,1,0,0,0,0,0,15
+2008–09,1212,Shaun Wright-Phillips,Midfielder,England,1981-10-25,Chelsea,1,0,1,0,0,0,12
+2008–09,15337,Tim Howard,Goalkeeper,United States,1979-03-06,Everton,38,0,0,17,0,0,3420
+2008–09,1821,Phil Neville,Midfielder,England,1977-01-21,Everton,37,0,3,16,5,0,3227
+2008–09,7551,Joleon Lescott,Defender,England,1982-08-16,Everton,36,4,2,16,5,0,3195
+2008–09,8378,Leon Osman,Midfielder,England,1981-05-17,Everton,34,6,4,10,3,0,2907
+2008–09,7645,Phil Jagielka,Defender,England,1982-08-17,Everton,34,0,0,13,2,0,2947
+2008–09,12745,Leighton Baines,Defender,England,1984-12-11,Everton,31,1,6,11,2,0,2328
+2008–09,41184,Marouane Fellaini,Midfielder,Belgium,1987-11-22,Everton,30,8,1,8,12,0,2399
+2008–09,3273,Tim Cahill,Forward,Australia,1979-12-06,Everton,30,8,3,11,3,1,2437
+2008–09,7525,Steven Pienaar,Midfielder,South Africa,1982-03-17,Everton,28,2,7,12,5,0,2405
+2008–09,10594,Joseph Yobo,Defender,Nigeria,1980-09-06,Everton,27,1,0,11,1,0,2319
+2008–09,8758,Mikel Arteta,Midfielder,Spain,1982-03-26,Everton,26,5,6,6,3,0,2251
+2008–09,4396,Louis Saha,Forward,France,1978-08-08,Everton,24,6,1,0,1,0,1141
+2008–09,49384,Jack Rodwell,Midfielder,England,1991-03-11,Everton,19,0,0,3,0,0,861
+2008–09,9007,Tony Hibbert,Defender,England,1981-02-20,Everton,17,0,1,7,4,0,1315
+2008–09,28593,Victor Anichebe,Forward,Nigeria,1988-04-23,Everton,17,1,1,0,0,0,571
+2008–09,13239,Yakubu,Forward,Nigeria,1982-11-22,Everton,14,4,1,0,2,0,1131
+2008–09,19916,James Vaughan,Forward,England,1988-07-14,Everton,13,0,1,0,0,0,186
+2008–09,39461,Jô,Forward,Brazil,1987-03-20,Everton,12,5,1,3,0,0,927
+2008–09,40387,Dan Gosling,Midfielder,England,1990-02-01,Everton,11,2,0,3,1,0,586
+2008–09,33008,Segundo Castillo,Midfielder,Ecuador,1982-05-15,Everton,9,0,0,2,0,0,487
+2008–09,12207,Lars Jacobsen,Defender,Denmark,1979-09-20,Everton,5,0,0,0,0,0,363
+2008–09,55586,Jose Baxter,Forward,England,1992-02-07,Everton,3,0,0,0,0,0,89
+2008–09,4610,Andy van der Meijde,Midfielder,Netherlands,1979-09-30,Everton,2,0,0,0,0,0,9
+2008–09,16735,Nuno Valente,Defender,Portugal,1974-09-12,Everton,2,0,0,0,0,0,81
+2008–09,34654,Lukas Jutkiewicz,Forward,England,1989-03-28,Everton,1,0,0,0,0,0,3
+2008–09,1869,Aaron Hughes,Defender,Northern Ireland,1979-11-08,Fulham,38,0,0,15,0,0,3395
+2008–09,1812,Danny Murphy,Midfielder,England,1977-03-18,Fulham,38,5,4,11,8,0,3341
+2008–09,1827,Mark Schwarzer,Goalkeeper,Australia,1972-10-06,Fulham,38,0,0,15,0,0,3420
+2008–09,15284,Brede Hangeland,Defender,Norway,1981-06-20,Fulham,37,1,1,14,3,0,3330
+2008–09,18613,John Pantsil,Defender,Ghana,1981-06-15,Fulham,37,0,1,14,7,0,3293
+2008–09,1413,Paul Konchesky,Defender,England,1981-05-15,Fulham,36,1,2,13,5,0,3232
+2008–09,4570,Bobby Zamora,Forward,England,1981-01-16,Fulham,35,2,2,7,1,0,2725
+2008–09,20226,Clint Dempsey,Forward,United States,1983-03-09,Fulham,35,7,2,8,5,0,2596
+2008–09,2559,Simon Davies,Midfielder,Wales,1979-10-23,Fulham,33,2,5,11,2,0,2906
+2008–09,18430,Zoltán Gera,Midfielder,Hungary,1979-04-22,Fulham,32,2,0,4,2,0,1718
+2008–09,1195,Andrew Johnson,Forward,England,1981-02-10,Fulham,31,7,3,9,0,1,2582
+2008–09,10454,Dickson Etuhu,Midfielder,Nigeria,1982-06-08,Fulham,21,1,0,6,1,0,1703
+2008–09,1836,Erik Nevland,Forward,Norway,1977-11-10,Fulham,21,4,2,0,2,0,460
+2008–09,8876,Jimmy Bullard,Midfielder,England,1978-10-23,Fulham,18,2,3,4,1,0,1554
+2008–09,11529,Diomansy Kamara,Forward,Senegal,1980-11-08,Fulham,12,4,0,1,0,0,425
+2008–09,15968,Chris Baird,Defender,Northern Ireland,1982-02-25,Fulham,10,0,0,1,0,0,259
+2008–09,4199,Olivier Dacourt,Midfielder,France,1974-09-25,Fulham,9,0,0,0,0,0,142
+2008–09,13906,Leon Andreasen,Midfielder,Denmark,1983-04-23,Fulham,6,0,0,0,1,0,29
+2008–09,11217,Seol Ki-Hyeon,Midfielder,South Korea,1979-01-08,Fulham,4,1,0,0,1,0,197
+2008–09,6383,Toni Kallio,Defender,Finland,1978-08-09,Fulham,3,0,0,0,0,0,176
+2008–09,47485,Fredrik Stoor,Defender,Sweden,1984-02-28,Fulham,2,0,0,0,0,0,53
+2008–09,37036,Andranik Teymourian,Midfielder,Iran,1983-03-06,Fulham,1,0,0,0,1,0,8
+2008–09,55909,Chris Smalling,Defender,England,1989-11-22,Fulham,1,0,0,0,0,0,13
+2008–09,4395,Julian Gray,Midfielder,England,1979-09-21,Fulham,1,0,0,0,0,0,4
+2008–09,27447,Robert Milsom,Midfielder,England,1987-01-02,Fulham,1,0,0,0,0,0,10
+2008–09,49711,Wayne Brown,Midfielder,England,1988-08-06,Fulham,1,0,0,0,0,0,4
+2008–09,15864,Michael Turner,Defender,England,1983-11-09,Hull City,38,4,0,6,3,0,3420
+2008–09,10143,Geovanni,Midfielder,Brazil,1980-01-11,Hull City,34,8,0,1,2,0,2539
+2008–09,42056,Kamil Zayatte,Defender,Guinea,1985-03-07,Hull City,32,1,1,6,7,0,2741
+2008–09,15982,Dean Marney,Midfielder,England,1984-01-31,Hull City,31,0,4,4,5,1,2395
+2008–09,3284,Ian Ashbee,Midfielder,England,1976-09-06,Hull City,31,1,1,5,10,0,2696
+2008–09,7712,Sam Ricketts,Defender,Wales,1981-10-11,Hull City,29,0,1,2,5,1,2522
+2008–09,6224,Bernard Mendy,Midfielder,France,1981-08-20,Hull City,28,2,2,1,5,0,1584
+2008–09,12086,Boaz Myhill,Goalkeeper,Wales,1982-11-09,Hull City,28,0,0,3,1,0,2520
+2008–09,28137,Daniel Cousin,Forward,Gabon,1977-02-07,Hull City,27,4,1,1,1,0,1584
+2008–09,2730,Andy Dawson,Defender,England,1978-10-20,Hull City,25,1,3,4,7,0,2043
+2008–09,1600,George Boateng,Midfielder,Netherlands,1975-09-05,Hull City,23,0,1,2,6,0,1692
+2008–09,4594,Richard García,Forward,Australia,1981-09-04,Hull City,23,1,1,1,2,0,1162
+2008–09,14913,Craig Fagan,Forward,England,1982-12-11,Hull City,22,3,3,2,7,0,1421
+2008–09,1745,Nick Barmby,Midfielder,England,1974-02-11,Hull City,21,1,1,0,2,0,1100
+2008–09,2444,Marlon King,Forward,Jamaica,1980-04-26,Hull City,20,5,2,2,1,0,1637
+2008–09,21030,Péter Halmosi,Midfielder,Hungary,1979-09-25,Hull City,18,0,0,0,1,0,545
+2008–09,17506,Paul McShane,Defender,Ireland,1986-01-06,Hull City,17,1,0,3,2,0,1457
+2008–09,1019,Kevin Kilbane,Midfielder,Ireland,1977-02-01,Hull City,16,0,0,2,1,0,1315
+2008–09,11607,Caleb Folan,Forward,Ireland,1982-10-26,Hull City,15,1,0,0,1,1,388
+2008–09,49410,Manucho,Forward,Angola,1983-03-07,Hull City,13,2,0,1,0,0,650
+2008–09,5719,Matt Duke,Goalkeeper,England,1977-07-16,Hull City,10,0,0,3,0,0,900
+2008–09,1433,Anthony Gardner,Defender,England,1980-09-19,Hull City,6,0,0,1,0,0,540
+2008–09,1135,Bryan Hughes,Midfielder,England,1976-06-19,Hull City,6,0,0,0,0,0,124
+2008–09,1631,Dean Windass,Forward,England,1969-04-01,Hull City,5,1,0,0,2,0,115
+2008–09,15110,Nathan Doyle,Midfielder,England,1987-01-12,Hull City,3,0,0,0,0,0,213
+2008–09,19112,Ryan France,Midfielder,England,1980-12-13,Hull City,2,0,0,0,0,0,93
+2008–09,6930,Stelios Giannakopoulos,Midfielder,Greece,1974-07-12,Hull City,2,0,0,0,0,0,29
+2008–09,8876,Jimmy Bullard,Midfielder,England,1978-10-23,Hull City,1,0,0,0,0,0,37
+2008–09,1129,Wayne Brown,Defender,England,1977-08-20,Hull City,1,0,0,0,0,0,90
+2008–09,4719,Dirk Kuijt,Midfielder,Netherlands,1980-07-22,Liverpool,38,12,8,13,0,0,3181
+2008–09,1809,Jamie Carragher,Defender,England,1978-01-28,Liverpool,38,0,1,20,4,0,3401
+2008–09,8432,Pepe Reina,Goalkeeper,Spain,1982-08-31,Liverpool,38,0,2,20,0,0,3420
+2008–09,3508,Xabi Alonso,Midfielder,Spain,1981-11-25,Liverpool,33,3,4,10,5,0,2561
+2008–09,13594,Yossi Benayoun,Midfielder,Israel,1980-05-05,Liverpool,32,8,5,6,0,0,1890
+2008–09,1814,Steven Gerrard,Midfielder,England,1980-05-30,Liverpool,31,16,9,11,5,0,2630
+2008–09,18759,Álvaro Arbeloa,Defender,Spain,1983-01-17,Liverpool,29,1,1,15,8,0,2579
+2008–09,9562,Albert Riera,Midfielder,Spain,1982-04-15,Liverpool,28,3,3,4,1,0,1898
+2008–09,32644,Javier Mascherano,Defender,Argentina,1984-06-08,Liverpool,27,0,1,9,6,0,2314
+2008–09,19520,Ryan Babel,Forward,Netherlands,1986-12-19,Liverpool,27,3,1,0,2,0,833
+2008–09,43191,Lucas Leiva,Midfielder,Brazil,1987-01-09,Liverpool,25,1,2,7,2,0,1282
+2008–09,14402,Fernando Torres,Forward,Spain,1984-03-20,Liverpool,24,14,3,6,1,0,1733
+2008–09,3665,Fábio Aurélio,Defender,Brazil,1979-09-24,Liverpool,24,2,4,9,1,0,1735
+2008–09,26793,Martin Skrtel,Defender,Slovakia,1984-12-15,Liverpool,21,0,2,9,4,0,1810
+2008–09,1710,Robbie Keane,Forward,Ireland,1980-07-08,Liverpool,19,5,4,2,2,0,1263
+2008–09,21094,Daniel Agger,Defender,Denmark,1984-12-12,Liverpool,18,1,2,8,2,0,1366
+2008–09,11958,Andrea Dossena,Defender,Italy,1981-09-11,Liverpool,16,1,0,5,2,0,1041
+2008–09,1797,Sami Hyypiä,Defender,Finland,1973-10-07,Liverpool,16,1,0,6,1,0,1091
+2008–09,40380,Nabil El Zhar,Midfielder,Morocco,1986-08-27,Liverpool,15,0,1,0,3,0,233
+2008–09,38328,David N'Gog,Forward,France,1989-04-01,Liverpool,14,2,0,0,1,0,311
+2008–09,40615,Emiliano Insúa,Defender,Argentina,1989-01-07,Liverpool,10,0,0,5,0,0,846
+2008–09,3658,Jermaine Pennant,Midfielder,England,1983-01-15,Liverpool,3,0,1,0,0,0,156
+2008–09,40831,Damien Plessis,Midfielder,France,1988-03-05,Liverpool,1,0,0,0,0,0,45
+2008–09,20481,Stephen Ireland,Midfielder,Ireland,1986-08-22,Manchester City,35,9,9,6,8,0,3033
+2008–09,20492,Micah Richards,Defender,England,1988-06-24,Manchester City,34,1,1,6,2,0,2709
+2008–09,17476,Vincent Kompany,Defender,Belgium,1986-04-10,Manchester City,34,1,3,8,8,0,2994
+2008–09,1764,Richard Dunne,Defender,Ireland,1979-09-21,Manchester City,31,1,0,6,4,2,2733
+2008–09,15107,Robinho,Forward,Brazil,1984-01-25,Manchester City,31,14,5,4,3,0,2635
+2008–09,20658,Pablo Zabaleta,Defender,Argentina,1985-01-16,Manchester City,29,1,2,6,3,1,2376
+2008–09,27792,Elano,Midfielder,Brazil,1981-06-14,Manchester City,28,6,3,4,3,0,1878
+2008–09,1212,Shaun Wright-Phillips,Midfielder,England,1981-10-25,Manchester City,27,5,3,8,3,0,2424
+2008–09,15749,Joe Hart,Goalkeeper,England,1987-04-19,Manchester City,23,0,0,6,0,0,1999
+2008–09,19053,Nedum Onuoha,Defender,England,1986-11-12,Manchester City,23,1,1,5,1,0,1872
+2008–09,42173,Felipe Caicedo,Forward,Ecuador,1988-09-05,Manchester City,17,5,0,1,2,0,820
+2008–09,39680,Gelson Fernandes,Midfielder,Switzerland,1986-09-02,Manchester City,17,1,0,0,2,1,484
+2008–09,48613,Ched Evans,Forward,Wales,1988-12-28,Manchester City,16,1,1,0,1,0,400
+2008–09,40755,Daniel Sturridge,Forward,England,1989-09-01,Manchester City,16,4,3,1,0,0,434
+2008–09,15076,Nigel de Jong,Midfielder,Netherlands,1984-11-30,Manchester City,16,0,1,3,3,0,1350
+2008–09,1940,Wayne Bridge,Defender,England,1980-08-05,Manchester City,16,0,0,3,0,0,1362
+2008–09,1822,Shay Given,Goalkeeper,Ireland,1976-04-20,Manchester City,15,0,0,4,0,0,1350
+2008–09,17271,Javier Garrido,Defender,Spain,1985-03-15,Manchester City,13,1,1,2,1,0,998
+2008–09,1800,Dietmar Hamann,Midfielder,Germany,1973-08-27,Manchester City,9,0,0,1,0,0,473
+2008–09,39461,Jô,Forward,Brazil,1987-03-20,Manchester City,9,1,2,1,0,0,591
+2008–09,10089,Martin Petrov,Midfielder,Bulgaria,1979-01-15,Manchester City,9,0,0,0,0,0,337
+2008–09,16037,Tal Ben Haim,Defender,Israel,1982-03-31,Manchester City,9,0,0,2,2,0,765
+2008–09,11991,Benjani,Forward,Zimbabwe,1978-08-13,Manchester City,8,1,1,0,0,0,553
+2008–09,1231,Craig Bellamy,Forward,Wales,1979-07-13,Manchester City,8,3,0,1,1,0,631
+2008–09,1650,Darius Vassell,Forward,England,1980-06-13,Manchester City,8,0,0,0,1,0,446
+2008–09,1739,Michael Ball,Defender,England,1979-10-02,Manchester City,8,0,1,2,0,0,715
+2008–09,12295,Valeri Emilov Bozhinov,Forward,Bulgaria,1986-02-15,Manchester City,8,1,1,0,1,0,221
+2008–09,40541,Kelvin Etuhu,Midfielder,Nigeria,1988-05-30,Manchester City,4,0,0,0,0,0,191
+2008–09,39888,Michael Johnson,Midfielder,England,1988-02-24,Manchester City,3,0,0,1,0,0,261
+2008–09,38462,Vedran Corluka,Defender,Croatia,1986-02-05,Manchester City,3,1,0,2,0,0,270
+2008–09,28575,Gláuber,Defender,Brazil,1983-08-05,Manchester City,1,0,0,0,0,0,5
+2008–09,17745,Kasper Schmeichel,Goalkeeper,Denmark,1986-11-05,Manchester City,1,0,0,0,0,0,71
+2008–09,47419,Shay Logan,Defender,England,1988-01-29,Manchester City,1,0,0,0,0,0,90
+2008–09,59306,Vladimír Weiss,Midfielder,Slovakia,1989-11-30,Manchester City,1,0,0,0,0,0,18
+2008–09,14965,Nemanja Vidic,Defender,Serbia,1981-10-21,Manchester United,34,4,1,23,4,2,2984
+2008–09,14937,Cristiano Ronaldo,Forward,Portugal,1985-02-05,Manchester United,33,18,6,15,5,1,2749
+2008–09,4058,Edwin van der Sar,Goalkeeper,Netherlands,1970-10-29,Manchester United,33,0,0,21,1,0,2913
+2008–09,8595,Dimitar Berbatov,Forward,Bulgaria,1981-01-30,Manchester United,31,9,9,15,2,0,2542
+2008–09,3736,John O'Shea,Defender,Ireland,1981-04-30,Manchester United,30,0,3,12,1,0,1986
+2008–09,13017,Wayne Rooney,Forward,England,1985-10-24,Manchester United,30,12,7,10,7,1,2264
+2008–09,20312,Carlos Tevez,Forward,Argentina,1984-02-05,Manchester United,29,5,3,8,3,0,1859
+2008–09,2404,Michael Carrick,Midfielder,England,1981-07-28,Manchester United,28,4,5,12,3,0,2041
+2008–09,14075,Patrice Evra,Defender,France,1981-05-15,Manchester United,28,0,2,11,6,0,2411
+2008–09,3,Ryan Giggs,Midfielder,Wales,1973-11-29,Manchester United,28,2,7,9,0,0,1500
+2008–09,14295,Darren Fletcher,Midfielder,Scotland,1984-02-01,Manchester United,26,3,0,11,4,0,2060
+2008–09,12882,Park Ji-Sung,Midfielder,South Korea,1981-02-25,Manchester United,25,2,2,8,4,0,1728
+2008–09,2034,Rio Ferdinand,Defender,England,1978-11-07,Manchester United,24,0,0,12,3,0,2140
+2008–09,363,Paul Scholes,Midfielder,England,1974-11-16,Manchester United,21,2,2,5,3,1,1263
+2008–09,27258,Anderson,Midfielder,Brazil,1988-04-13,Manchester United,17,0,0,2,0,0,936
+2008–09,37642,Jonny Evans,Defender,Northern Ireland,1988-01-03,Manchester United,17,0,0,9,2,0,1419
+2008–09,1807,Gary Neville,Defender,England,1975-02-18,Manchester United,16,0,0,5,3,0,1073
+2008–09,54772,Rafael,Defender,Brazil,1990-07-09,Manchester United,16,1,0,6,2,0,1056
+2008–09,38530,Nani,Forward,Portugal,1986-11-17,Manchester United,13,1,2,1,1,0,545
+2008–09,1841,Wes Brown,Defender,England,1979-10-13,Manchester United,8,1,0,3,3,0,594
+2008–09,59970,Federico Macheda,Forward,Italy,1991-08-22,Manchester United,4,2,1,1,2,0,190
+2008–09,10135,Tomasz Kuszczak,Goalkeeper,Poland,1982-03-20,Manchester United,4,0,0,2,0,0,327
+2008–09,50175,Danny Welbeck,Forward,England,1990-11-26,Manchester United,3,1,0,0,0,0,117
+2008–09,27707,Darron Gibson,Midfielder,Ireland,1987-10-25,Manchester United,3,1,0,1,1,0,138
+2008–09,53373,Rodrigo Possebon,Midfielder,Italy,1989-02-13,Manchester United,3,0,0,0,0,0,51
+2008–09,9089,Ben Foster,Goalkeeper,England,1983-04-03,Manchester United,2,0,0,1,0,0,180
+2008–09,5043,Owen Hargreaves,Midfielder,England,1981-01-20,Manchester United,2,0,0,0,0,0,114
+2008–09,43248,Richard Eckersley,Defender,England,1989-03-12,Manchester United,2,0,0,0,0,0,49
+2008–09,42600,Zoran Tosic,Midfielder,Serbia,1987-04-28,Manchester United,2,0,0,0,0,0,15
+2008–09,28541,Fraizer Campbell,Forward,England,1987-09-13,Manchester United,1,0,0,0,1,0,80
+2008–09,27471,Lee Martin,Midfielder,England,1987-02-09,Manchester United,1,0,0,1,0,0,90
+2008–09,49410,Manucho,Forward,Angola,1983-03-07,Manchester United,1,0,1,0,0,0,15
+2008–09,46695,Ritchie De Laet,Defender,Belgium,1988-11-28,Manchester United,1,0,0,0,0,0,79
+2008–09,12002,Stewart Downing,Midfielder,England,1984-07-22,Middlesbrough,37,0,3,6,0,0,3259
+2008–09,15395,Tuncay Sanli,Forward,Turkiye,1982-01-16,Middlesbrough,33,7,4,3,4,0,2674
+2008–09,19958,David Wheater,Defender,England,1987-02-14,Middlesbrough,32,1,1,7,2,1,2777
+2008–09,39234,Afonso Alves,Forward,Brazil,1981-01-30,Middlesbrough,31,4,1,3,2,0,2171
+2008–09,5716,Gary O'Neil,Midfielder,England,1983-05-18,Middlesbrough,29,4,1,4,8,0,2474
+2008–09,11839,Jérémie Aliadière,Forward,France,1983-03-30,Middlesbrough,29,2,2,3,1,0,2273
+2008–09,10709,Emanuel Pogatetz,Defender,Austria,1983-01-16,Middlesbrough,27,1,0,5,5,0,2331
+2008–09,19959,Adam Johnson,Midfielder,England,1987-07-14,Middlesbrough,26,0,0,1,1,0,1090
+2008–09,18145,Andrew Taylor,Defender,England,1986-08-01,Middlesbrough,26,0,0,3,3,0,1942
+2008–09,12413,Robert Huth,Defender,Germany,1984-08-18,Middlesbrough,24,0,0,4,6,0,2074
+2008–09,43551,Didier Digard,Midfielder,France,1986-07-12,Middlesbrough,23,0,2,1,3,1,1296
+2008–09,16248,Justin Hoyte,Defender,,1984-11-20,Middlesbrough,22,0,1,4,0,0,1604
+2008–09,17694,Ross Turnbull,Goalkeeper,England,1985-01-04,Middlesbrough,22,0,0,3,0,0,1980
+2008–09,4332,Julio Arca,Midfielder,Argentina,1981-01-31,Middlesbrough,18,0,0,1,5,0,1159
+2008–09,3672,Chris Riggott,Defender,England,1980-09-01,Middlesbrough,17,0,0,3,3,0,1416
+2008–09,17982,Matthew Bates,Defender,England,1986-12-10,Middlesbrough,17,1,0,3,3,1,1381
+2008–09,9631,Bradley Jones,Goalkeeper,Australia,1982-03-19,Middlesbrough,16,0,0,4,0,0,1440
+2008–09,39270,Marvin Emnes,Forward,Netherlands,1988-05-27,Middlesbrough,15,0,0,0,0,0,380
+2008–09,2444,Marlon King,Forward,Jamaica,1980-04-26,Middlesbrough,13,2,0,1,1,0,840
+2008–09,9677,Mido,Forward,Egypt,1983-02-23,Middlesbrough,13,4,0,1,3,0,611
+2008–09,33736,Mohamed Shawky,Midfielder,Egypt,1981-10-05,Middlesbrough,13,0,0,0,3,0,853
+2008–09,18767,Tony McMahon,Defender,England,1986-03-24,Middlesbrough,13,0,1,1,2,0,1044
+2008–09,37023,Josh Walker,Midfielder,England,1989-01-21,Middlesbrough,6,0,0,1,0,0,267
+2008–09,45420,Jonathan Grounds,Defender,England,1988-02-02,Middlesbrough,2,0,0,1,0,0,144
+2008–09,56981,Joe Bennett,Defender,England,1990-03-28,Middlesbrough,1,0,0,0,0,0,45
+2008–09,57125,John Johnson,Defender,England,1988-09-16,Middlesbrough,1,0,0,0,0,0,36
+2008–09,58633,Jonathan Franks,Midfielder,England,1990-04-08,Middlesbrough,1,0,0,0,0,0,9
+2008–09,37644,Seb Hines,Defender,England,1988-05-29,Middlesbrough,1,0,0,0,0,0,3
+2008–09,7933,Fabricio Coloccini,Defender,Argentina,1982-01-22,Newcastle United,34,0,0,7,4,0,3059
+2008–09,1819,Nicky Butt,Midfielder,England,1975-01-21,Newcastle United,33,0,1,6,6,1,2883
+2008–09,1256,Damien Duff,Midfielder,Ireland,1979-03-02,Newcastle United,30,3,1,3,4,0,2467
+2008–09,21060,Jonás Gutiérrez,Midfielder,Argentina,1983-07-05,Newcastle United,30,0,3,4,6,0,2191
+2008–09,42744,Sebastien Bassong,Defender,Cameroon,1986-07-09,Newcastle United,30,0,0,5,3,2,2384
+2008–09,1795,Michael Owen,Forward,England,1979-12-14,Newcastle United,28,8,0,4,0,0,1894
+2008–09,17974,Steven Taylor,Defender,England,1986-01-23,Newcastle United,27,4,1,3,6,0,2278
+2008–09,26725,José Enrique,Defender,Spain,1986-01-23,Newcastle United,26,0,2,5,1,0,1971
+2008–09,37639,Danny Guthrie,Midfielder,England,1987-04-18,Newcastle United,24,2,3,4,3,1,1946
+2008–09,14934,Obafemi Martins,Forward,Nigeria,1984-10-28,Newcastle United,24,8,2,1,1,0,1792
+2008–09,6808,Habib Beye,Defender,Senegal,1977-10-19,Newcastle United,23,0,1,6,3,1,1901
+2008–09,1822,Shay Given,Goalkeeper,Ireland,1976-04-20,Newcastle United,22,0,0,5,2,0,1980
+2008–09,6240,Shola Ameobi,Forward,Nigeria,1981-10-12,Newcastle United,22,4,1,0,1,0,1257
+2008–09,18737,Charles N'Zogbia,Midfielder,France,1986-05-28,Newcastle United,18,1,1,3,2,0,1316
+2008–09,1881,Steve Harper,Goalkeeper,England,1975-03-14,Newcastle United,16,0,0,2,0,0,1440
+2008–09,6081,Geremi Sorele Nijtap Fotso,Midfielder,Cameroon,1978-12-20,Newcastle United,15,0,3,0,2,0,1025
+2008–09,40142,Andy Carroll,Forward,England,1989-01-06,Newcastle United,14,3,0,0,2,0,529
+2008–09,2183,Mark Viduka,Forward,Australia,1975-10-09,Newcastle United,12,0,2,0,0,0,607
+2008–09,4454,Peter Løvenkrands,Forward,Denmark,1980-01-29,Newcastle United,12,3,0,0,0,0,643
+2008–09,40345,David Edgar,Defender,Canada,1987-05-19,Newcastle United,11,1,1,0,1,1,599
+2008–09,5306,Kevin Nolan,Midfielder,England,1982-06-24,Newcastle United,11,0,2,0,2,1,790
+2008–09,14775,Ryan Taylor,Defender,England,1984-08-19,Newcastle United,10,0,1,1,4,0,750
+2008–09,15276,Joey Barton,Midfielder,England,1982-09-02,Newcastle United,9,1,1,1,2,1,449
+2008–09,999,Alan Smith,Midfielder,England,1980-10-28,Newcastle United,6,0,0,1,2,0,395
+2008–09,8748,Caçapa,Defender,Brazil,1976-05-29,Newcastle United,6,0,1,0,0,0,361
+2008–09,20085,Xisco,Forward,Spain,1986-06-26,Newcastle United,5,1,0,0,0,0,283
+2008–09,40545,Kazenga LuaLua,Forward,DR Congo,1990-12-10,Newcastle United,3,0,0,0,0,0,20
+2008–09,32285,Ignacio González,Midfielder,Uruguay,1982-05-14,Newcastle United,2,0,0,0,0,0,36
+2008–09,15157,James Milner,Midfielder,England,1986-01-04,Newcastle United,2,0,0,1,0,0,180
+2008–09,3773,Peter Crouch,Forward,England,1981-01-30,Portsmouth,38,11,5,7,3,0,3361
+2008–09,6219,Sylvain Distin,Defender,France,1977-12-16,Portsmouth,38,0,0,8,2,0,3420
+2008–09,1590,David James,Goalkeeper,England,1970-08-01,Portsmouth,36,0,0,8,2,0,3240
+2008–09,1589,Sean Davis,Midfielder,England,1979-09-20,Portsmouth,32,1,2,4,5,1,2714
+2008–09,1886,Sol Campbell,Defender,England,1974-09-18,Portsmouth,32,0,0,7,1,0,2835
+2008–09,9047,Glen Johnson,Defender,England,1984-08-23,Portsmouth,29,3,3,7,8,1,2592
+2008–09,34569,Nadir Belhadj,Midfielder,Algeria,1982-06-18,Portsmouth,29,2,3,3,2,1,1925
+2008–09,3642,Hermann Hreidarsson,Defender,Iceland,1974-07-11,Portsmouth,23,2,0,4,7,0,1684
+2008–09,28097,Niko Kranjcar,Midfielder,Croatia,1984-08-13,Portsmouth,21,3,3,1,2,0,1545
+2008–09,3046,Richard Hughes,Midfielder,Scotland,1979-06-25,Portsmouth,20,0,0,3,3,0,1360
+2008–09,37742,Younes Kaboul,Defender,France,1986-01-04,Portsmouth,20,1,1,3,3,0,1472
+2008–09,20488,Armand Traore,Defender,Senegal,1989-10-08,Portsmouth,19,1,0,1,0,0,1280
+2008–09,7958,Jermain Defoe,Forward,England,1982-10-07,Portsmouth,19,7,3,2,4,0,1496
+2008–09,13000,John Utaka,Forward,Nigeria,1982-01-08,Portsmouth,18,1,1,0,1,0,703
+2008–09,1532,Hayden Mullins,Midfielder,England,1979-03-27,Portsmouth,17,0,0,3,1,0,1346
+2008–09,1648,Kanu,Forward,Nigeria,1976-08-01,Portsmouth,17,1,1,0,1,0,436
+2008–09,12744,David Nugent,Forward,England,1985-05-02,Portsmouth,16,3,1,1,1,0,1068
+2008–09,11980,Papa Bouba Diop,Midfielder,Senegal,1978-01-28,Portsmouth,16,0,0,3,6,0,1328
+2008–09,13927,Noé Pamarot,Defender,France,1979-04-14,Portsmouth,15,0,0,2,1,1,1001
+2008–09,3658,Jermaine Pennant,Midfielder,England,1983-01-15,Portsmouth,13,0,3,0,0,0,765
+2008–09,20468,Lassana Diarra,Midfielder,France,1985-03-10,Portsmouth,12,0,0,1,3,1,905
+2008–09,27674,Arnold Mvuemba,Midfielder,France,1985-01-28,Portsmouth,6,0,0,0,0,0,137
+2008–09,2968,Glen Little,Midfielder,England,1975-10-15,Portsmouth,5,0,0,0,0,0,294
+2008–09,6991,Angelos Basinas,Midfielder,Greece,1976-01-03,Portsmouth,3,0,0,0,0,0,229
+2008–09,12765,Jerome Thomas,Midfielder,England,1983-03-23,Portsmouth,3,0,0,0,1,0,68
+2008–09,32318,Marc Wilson,Midfielder,Ireland,1987-08-17,Portsmouth,3,0,0,0,1,0,182
+2008–09,40349,Asmir Begovic,Goalkeeper,Bosnia & Herzegovina,1987-06-20,Portsmouth,2,0,0,0,0,0,180
+2008–09,3411,Linvoy Primus,Defender,England,1973-09-14,Portsmouth,1,0,0,0,0,0,1
+2008–09,20319,Theofanis Gekas,Forward,Greece,1980-05-23,Portsmouth,1,0,0,0,0,0,1
+2008–09,14055,Abdoulaye Diagne-Faye,Defender,Senegal,1978-02-26,Stoke City,35,3,0,12,6,0,3186
+2008–09,1945,Thomas Sørensen,Goalkeeper,Denmark,1976-06-12,Stoke City,35,0,0,12,0,0,3149
+2008–09,11721,Ricardo Fuller,Forward,Jamaica,1979-10-31,Stoke City,33,11,2,5,10,1,2329
+2008–09,1679,Rory Delap,Midfielder,Ireland,1976-07-06,Stoke City,33,2,4,10,3,1,2860
+2008–09,1967,Richard Cresswell,Forward,England,1977-09-20,Stoke City,29,0,0,1,6,0,1408
+2008–09,37869,Ryan Shawcross,Defender,England,1987-10-04,Stoke City,28,3,1,9,4,0,2453
+2008–09,2399,Danny Higginbotham,Defender,Gibraltar,1978-12-29,Stoke City,27,1,3,10,3,0,2464
+2008–09,12150,Glenn Whelan,Midfielder,Ireland,1984-01-13,Stoke City,25,1,1,8,4,0,1981
+2008–09,19714,Andy Wilkinson,Defender,England,1984-08-06,Stoke City,22,0,0,5,6,1,1577
+2008–09,10370,Mamady Sidibe,Forward,Mali,1979-12-18,Stoke City,22,3,2,3,1,0,1341
+2008–09,6285,Amdy Faye,Midfielder,Senegal,1977-03-12,Stoke City,21,0,0,3,3,1,1408
+2008–09,10578,Liam Lawrence,Midfielder,Ireland,1981-12-14,Stoke City,20,3,3,3,8,0,1558
+2008–09,6769,Salif Diao,Midfielder,Senegal,1977-02-10,Stoke City,20,0,0,4,4,0,1468
+2008–09,1852,Andy Griffin,Defender,England,1979-03-17,Stoke City,19,0,0,4,4,0,1600
+2008–09,18439,Seyi Olofinjana,Midfielder,Nigeria,1980-06-30,Stoke City,17,2,0,1,3,0,1231
+2008–09,14489,Danny Pugh,Defender,England,1982-10-19,Stoke City,16,0,2,1,0,0,931
+2008–09,10549,Dave Kitson,Forward,England,1980-01-21,Stoke City,16,0,1,0,2,0,774
+2008–09,1938,James Beattie,Forward,England,1978-02-27,Stoke City,16,7,3,3,1,0,1374
+2008–09,14158,Ibrahima Sonko,Defender,Senegal,1981-01-22,Stoke City,14,0,0,1,0,0,697
+2008–09,2570,Matthew Etherington,Midfielder,England,1981-08-14,Stoke City,14,0,3,1,3,1,1063
+2008–09,3390,Leon Cort,Defender,Guyana,1979-09-11,Stoke City,11,0,0,0,0,0,842
+2008–09,11535,Michael Tonge,Midfielder,England,1983-04-07,Stoke City,10,0,0,0,1,0,267
+2008–09,18074,Tom Soares,Midfielder,England,1986-07-10,Stoke City,7,0,0,0,0,0,413
+2008–09,9493,Stephen Kelly,Defender,Ireland,1983-09-06,Stoke City,6,0,0,0,0,0,261
+2008–09,18876,Carl Dickinson,Defender,England,1987-03-31,Stoke City,5,0,1,0,0,0,266
+2008–09,3719,Steve Simonsen,Goalkeeper,England,1979-04-03,Stoke City,5,0,0,0,1,0,271
+2008–09,10449,Henri Camara,Forward,Senegal,1977-05-10,Stoke City,4,0,0,0,0,0,93
+2008–09,4095,Vincent Pericard,Forward,France,1982-10-03,Stoke City,3,0,0,0,0,0,119
+2008–09,14909,Andrew Davies,Defender,England,1984-12-17,Stoke City,1,0,0,0,0,0,48
+2008–09,6596,Steed Malbranque,Midfielder,France,1980-01-06,Sunderland,36,1,8,6,5,0,2689
+2008–09,19393,Danny Collins,Defender,Wales,1980-08-06,Sunderland,35,1,2,8,3,0,3121
+2008–09,6286,Djibril Cissé,Forward,France,1981-08-12,Sunderland,35,10,0,2,3,0,2518
+2008–09,5589,Dean Whitehead,Midfielder,England,1982-01-12,Sunderland,34,0,0,6,5,0,2800
+2008–09,8411,Andy Reid,Midfielder,Ireland,1982-07-29,Sunderland,32,1,4,1,2,0,1813
+2008–09,15073,Kieran Richardson,Defender,England,1984-10-21,Sunderland,32,4,2,6,11,0,2695
+2008–09,13898,Anton Ferdinand,Defender,England,1985-02-18,Sunderland,31,0,0,9,5,0,2790
+2008–09,18215,Kenwyne Jones,Forward,Trinidad & Tobago,1984-10-05,Sunderland,29,10,2,5,2,0,2294
+2008–09,17997,Phil Bardsley,Defender,Scotland,1985-06-28,Sunderland,28,0,0,6,11,0,2459
+2008–09,18151,Marton Fülöp,Goalkeeper,Hungary,1983-05-03,Sunderland,26,0,0,6,1,0,2340
+2008–09,11854,Daryl Murphy,Forward,Ireland,1983-03-15,Sunderland,23,0,1,0,0,0,616
+2008–09,10460,Grant Leadbitter,Midfielder,England,1986-01-07,Sunderland,23,2,0,2,2,0,1120
+2008–09,5627,Carlos Edwards,Midfielder,Trinidad & Tobago,1978-10-24,Sunderland,22,0,1,0,0,0,776
+2008–09,6278,Teemu Tainio,Midfielder,Finland,1979-11-27,Sunderland,21,0,0,2,4,0,1435
+2008–09,5609,George McCartney,Defender,Northern Ireland,1981-04-29,Sunderland,16,0,0,4,4,1,1346
+2008–09,3353,Nyron Nosworthy,Defender,Jamaica,1980-10-11,Sunderland,16,0,0,3,3,0,1411
+2008–09,6557,El Hadji Diouf,Midfielder,Senegal,1981-01-15,Sunderland,14,0,0,0,1,0,966
+2008–09,13396,Pascal Chimbonda,Defender,France,1979-02-21,Sunderland,13,0,0,2,2,0,1170
+2008–09,5207,Craig Gordon,Goalkeeper,Scotland,1982-12-31,Sunderland,12,0,0,3,0,0,1080
+2008–09,5222,David Healy,Forward,Northern Ireland,1979-08-05,Sunderland,10,1,1,0,1,0,144
+2008–09,9540,Calum Davenport,Defender,England,1983-01-01,Sunderland,8,0,1,2,2,0,686
+2008–09,1829,Dwight Yorke,Midfielder,Trinidad & Tobago,1971-11-03,Sunderland,7,0,0,0,1,0,273
+2008–09,15112,Michael Chopra,Forward,England,1983-12-28,Sunderland,6,2,0,0,1,0,190
+2008–09,16037,Tal Ben Haim,Defender,Israel,1982-03-31,Sunderland,5,0,0,1,0,0,437
+2008–09,12142,Liam Miller,Midfielder,Ireland,1981-02-13,Sunderland,3,0,0,0,0,0,90
+2008–09,17506,Paul McShane,Defender,Ireland,1986-01-06,Sunderland,3,0,0,0,0,0,65
+2008–09,27422,Anthony Stokes,Forward,Ireland,1988-07-25,Sunderland,2,0,0,0,0,0,41
+2008–09,2399,Danny Higginbotham,Defender,Gibraltar,1978-12-29,Sunderland,1,0,0,0,0,0,90
+2008–09,56979,Jordan Henderson,Midfielder,England,1990-06-17,Sunderland,1,0,0,0,0,0,45
+2008–09,49401,Martyn Waghorn,Forward,England,1990-01-23,Sunderland,1,0,0,0,0,0,45
+2008–09,17349,Aaron Lennon,Midfielder,England,1987-04-16,Tottenham Hotspur,35,5,4,8,2,0,2518
+2008–09,18656,Heurelho Gomes,Goalkeeper,Brazil,1981-02-15,Tottenham Hotspur,34,0,0,12,1,0,3060
+2008–09,973,Jonathan Woodgate,Defender,England,1980-01-22,Tottenham Hotspur,34,1,0,10,6,0,2935
+2008–09,37055,Luka Modric,Midfielder,Croatia,1985-09-09,Tottenham Hotspur,34,3,6,8,5,0,2789
+2008–09,38462,Vedran Corluka,Defender,Croatia,1986-02-05,Tottenham Hotspur,34,0,3,11,3,0,2967
+2008–09,10738,Darren Bent,Forward,England,1984-02-06,Tottenham Hotspur,33,12,2,3,1,0,2165
+2008–09,10451,Jermaine Jenas,Midfielder,England,1983-02-18,Tottenham Hotspur,32,4,3,8,7,0,2506
+2008–09,28146,Benoit Assou-Ekotto,Defender,Cameroon,1984-03-24,Tottenham Hotspur,29,0,1,12,3,2,2440
+2008–09,14516,Didier Zokora,Midfielder,Cote D’Ivoire,1980-12-14,Tottenham Hotspur,29,0,0,5,3,0,2060
+2008–09,20298,Roman Pavlyuchenko,Forward,Russia,1981-12-15,Tottenham Hotspur,28,5,1,0,1,0,1459
+2008–09,15440,David Bentley,Midfielder,England,1984-08-27,Tottenham Hotspur,25,1,2,2,4,0,1831
+2008–09,1934,Ledley King,Defender,England,1980-10-12,Tottenham Hotspur,24,1,0,8,2,0,2114
+2008–09,15109,Tom Huddlestone,Midfielder,England,1986-12-28,Tottenham Hotspur,22,0,1,5,3,0,1338
+2008–09,36903,Gareth Bale,Forward,Wales,1989-07-16,Tottenham Hotspur,16,0,0,1,2,1,993
+2008–09,12679,Michael Dawson,Defender,England,1983-11-18,Tottenham Hotspur,16,1,2,4,3,1,1134
+2008–09,28568,Jamie O'Hara,Midfielder,England,1986-09-25,Tottenham Hotspur,15,1,0,1,2,0,596
+2008–09,1710,Robbie Keane,Forward,Ireland,1980-07-08,Tottenham Hotspur,14,5,3,7,1,0,1257
+2008–09,34296,Wilson Palacios,Midfielder,Honduras,1984-07-29,Tottenham Hotspur,11,0,0,5,2,1,962
+2008–09,28541,Fraizer Campbell,Forward,England,1987-09-13,Tottenham Hotspur,10,1,0,0,1,0,273
+2008–09,15405,Alan Hutton,Defender,Scotland,1984-11-30,Tottenham Hotspur,8,0,0,2,2,0,586
+2008–09,7958,Jermain Defoe,Forward,England,1982-10-07,Tottenham Hotspur,8,3,1,1,0,0,560
+2008–09,40275,Giovani dos Santos,Midfielder,Mexico,1989-05-11,Tottenham Hotspur,6,0,0,0,0,0,233
+2008–09,1708,Carlo Cudicini,Goalkeeper,Italy,1973-09-06,Tottenham Hotspur,4,0,0,1,0,0,360
+2008–09,39262,Chris Gunter,Defender,Wales,1989-07-21,Tottenham Hotspur,3,0,0,0,0,0,128
+2008–09,13396,Pascal Chimbonda,Defender,France,1979-02-21,Tottenham Hotspur,3,0,1,0,0,0,128
+2008–09,39765,Adel Taarabt,Midfielder,Morocco,1989-05-24,Tottenham Hotspur,1,0,0,0,0,0,4
+2008–09,8595,Dimitar Berbatov,Forward,Bulgaria,1981-01-30,Tottenham Hotspur,1,0,0,0,0,0,25
+2008–09,18180,Gilberto,Defender,Brazil,1976-04-25,Tottenham Hotspur,1,0,0,0,0,0,45
+2008–09,20360,Kevin-Prince Boateng,Midfielder,Ghana,1987-03-06,Tottenham Hotspur,1,0,0,0,0,0,14
+2008–09,2004,Paul Robinson,Defender,England,1978-12-14,West Bromwich Albion,35,0,1,7,7,1,3024
+2008–09,27522,Robert Koren,Midfielder,Slovenia,1980-09-20,West Bromwich Albion,35,1,2,6,3,0,2995
+2008–09,17601,Scott Carson,Goalkeeper,England,1985-09-03,West Bromwich Albion,35,0,0,7,3,0,3150
+2008–09,19151,Chris Brunt,Midfielder,Northern Ireland,1984-12-14,West Bromwich Albion,34,8,2,3,3,0,2374
+2008–09,1863,Jonathan Greening,Midfielder,England,1979-01-02,West Bromwich Albion,34,2,1,8,7,0,2970
+2008–09,39233,Gianni Zuiverloon,Defender,Netherlands,1986-12-30,West Bromwich Albion,33,0,1,6,5,0,2899
+2008–09,27794,Borja Valero,Midfielder,Spain,1985-01-12,West Bromwich Albion,30,0,3,3,5,0,2302
+2008–09,18008,James Morrison,Midfielder,Scotland,1986-05-25,West Bromwich Albion,30,3,3,2,5,0,2366
+2008–09,39253,Jonas Olsson,Defender,Sweden,1983-03-10,West Bromwich Albion,28,2,0,6,7,0,2520
+2008–09,20673,Roman Bednár,Forward,Czech Republic,1983-03-26,West Bromwich Albion,25,6,1,3,6,0,1235
+2008–09,15428,Luke Moore,Forward,England,1986-02-13,West Bromwich Albion,21,1,0,1,1,0,672
+2008–09,6251,Abdoulaye Méité,Defender,Cote D’Ivoire,1980-10-06,West Bromwich Albion,18,0,1,0,3,0,1446
+2008–09,14279,Marc-Antoine Fortuné,Forward,France,1981-07-02,West Bromwich Albion,17,5,2,2,0,0,1429
+2008–09,36378,Kim Do-Heon,Midfielder,South Korea,1982-07-14,West Bromwich Albion,16,0,0,1,1,0,767
+2008–09,39206,Ryan Donk,Defender,Suriname,1986-03-30,West Bromwich Albion,16,0,0,4,4,0,1252
+2008–09,20493,Ishmael Miller,Forward,England,1987-03-05,West Bromwich Albion,15,3,1,1,2,0,1038
+2008–09,39976,Jay Simpson,Forward,England,1988-12-01,West Bromwich Albion,13,1,0,0,0,0,706
+2008–09,15201,Leon Barnett,Defender,England,1985-11-30,West Bromwich Albion,11,0,0,2,1,0,912
+2008–09,20640,Carl Hoefkens,Defender,Belgium,1978-10-06,West Bromwich Albion,10,0,0,1,0,0,659
+2008–09,14788,Filipe Andrade Teixeira,Midfielder,Portugal,1980-10-02,West Bromwich Albion,10,0,1,0,0,0,257
+2008–09,20141,Graham Dorrans,Midfielder,Scotland,1987-05-05,West Bromwich Albion,8,0,0,1,1,0,427
+2008–09,18639,Marek Cech,Defender,Slovakia,1983-01-26,West Bromwich Albion,8,0,1,1,0,0,337
+2008–09,17485,Craig Beattie,Forward,Scotland,1984-01-16,West Bromwich Albion,7,1,0,0,0,0,148
+2008–09,17597,Juan Carlos Menseguéz,Forward,Argentina,1984-02-18,West Bromwich Albion,7,1,0,1,0,0,345
+2008–09,14234,Shelton Martis,Defender,Curacao,1982-11-29,West Bromwich Albion,7,0,0,1,0,0,552
+2008–09,39895,Youssouf Mulumbu,Midfielder,DR Congo,1987-01-25,West Bromwich Albion,6,0,0,0,1,0,249
+2008–09,17482,Sherjill MacDonald,Forward,Netherlands,1984-11-20,West Bromwich Albion,5,0,0,0,2,0,110
+2008–09,1369,Dean Kiely,Goalkeeper,Ireland,1970-10-10,West Bromwich Albion,3,0,0,1,0,0,270
+2008–09,38234,Pelé,Defender,Cape Verde,1978-05-02,West Bromwich Albion,3,0,0,0,0,0,143
+2008–09,60689,Chris Wood,Forward,New Zealand,1991-12-07,West Bromwich Albion,2,0,0,0,0,0,16
+2008–09,1243,Robert Green,Goalkeeper,England,1980-01-18,West Ham United,37,0,0,10,0,0,3420
+2008–09,1640,Matt Upson,Defender,England,1979-04-18,West Ham United,36,0,2,9,2,0,3197
+2008–09,33305,Herita Ilunga,Defender,DR Congo,1982-02-25,West Ham United,34,0,2,9,2,0,3121
+2008–09,3310,Lucas Neill,Defender,Australia,1978-03-09,West Ham United,34,1,1,10,8,0,3015
+2008–09,10450,David Di Michele,Forward,Italy,1976-01-06,West Ham United,29,4,3,1,4,0,1901
+2008–09,18073,Mark Noble,Midfielder,England,1987-05-08,West Ham United,29,3,3,2,7,1,2357
+2008–09,1411,Scott Parker,Midfielder,England,1980-10-13,West Ham United,27,1,3,6,8,0,2388
+2008–09,12799,Carlton Cole,Forward,England,1983-10-12,West Ham United,26,10,3,6,2,2,2240
+2008–09,2400,Luís Boa Morte,Midfielder,Portugal,1977-08-04,West Ham United,26,0,3,1,7,0,1223
+2008–09,21123,Valon Behrami,Midfielder,Switzerland,1985-04-19,West Ham United,23,1,0,5,4,0,2008
+2008–09,49414,Jack Collison,Midfielder,Wales,1988-10-02,West Ham United,19,3,1,3,2,0,1477
+2008–09,37753,Julien Faubert,Defender,Martinique,1983-08-01,West Ham United,19,0,2,0,2,0,1375
+2008–09,49997,Freddie Sears,Forward,England,1989-11-27,West Ham United,17,0,0,1,0,0,442
+2008–09,8380,James Collins,Defender,Wales,1983-08-23,West Ham United,17,0,0,5,3,0,1416
+2008–09,1231,Craig Bellamy,Forward,Wales,1979-07-13,West Ham United,16,5,0,2,5,0,1233
+2008–09,1532,Hayden Mullins,Midfielder,England,1979-03-27,West Ham United,16,1,0,1,1,0,662
+2008–09,5854,Diego Tristán,Forward,Spain,1976-01-05,West Ham United,13,3,1,2,0,0,727
+2008–09,2570,Matthew Etherington,Midfielder,England,1981-08-14,West Ham United,13,2,0,0,1,0,731
+2008–09,49413,James Tomkins,Defender,England,1989-03-29,West Ham United,12,1,0,5,0,1,1002
+2008–09,38589,Savio Nsereko,Forward,Germany,1989-07-27,West Ham United,10,0,0,0,2,0,235
+2008–09,56872,Junior Stanislas,Midfielder,England,1989-11-26,West Ham United,9,2,0,1,1,0,626
+2008–09,17526,Radoslav Kovác,Midfielder,Czech Republic,1979-11-27,West Ham United,9,1,0,3,2,0,719
+2008–09,18005,Jonathan Spector,Defender,United States,1986-03-01,West Ham United,8,0,1,0,1,0,464
+2008–09,9540,Calum Davenport,Defender,England,1983-01-01,West Ham United,7,1,1,0,1,0,630
+2008–09,1840,Kieron Dyer,Midfielder,England,1978-12-29,West Ham United,7,0,1,0,0,0,192
+2008–09,153,Lee Bowyer,Midfielder,England,1977-01-03,West Ham United,6,0,0,0,1,0,348
+2008–09,37503,Wálter López,Defender,Uruguay,1985-10-15,West Ham United,5,0,0,0,0,0,19
+2008–09,8227,Dean Ashton,Forward,England,1983-11-24,West Ham United,4,2,0,0,0,0,251
+2008–09,56968,Josh Payne,Midfielder,England,1990-11-25,West Ham United,2,0,0,0,0,0,11
+2008–09,5609,George McCartney,Defender,Northern Ireland,1981-04-29,West Ham United,1,0,0,0,0,0,30
+2008–09,34285,Maynor Figueroa,Defender,Honduras,1983-05-02,Wigan Athletic,38,1,2,13,4,0,3347
+2008–09,1131,Titus Bramble,Defender,England,1981-07-31,Wigan Athletic,35,1,0,13,8,0,3136
+2008–09,1688,Mario Melchiot,Defender,Netherlands,1976-11-04,Wigan Athletic,34,0,1,10,2,0,2922
+2008–09,28448,Lee Cattermole,Midfielder,England,1988-03-21,Wigan Athletic,33,1,2,10,10,2,2823
+2008–09,5543,Chris Kirkland,Goalkeeper,England,1981-05-02,Wigan Athletic,32,0,0,11,2,0,2799
+2008–09,20695,Antonio Valencia,Defender,Ecuador,1985-08-04,Wigan Athletic,31,3,4,8,3,1,2681
+2008–09,33749,Amr Zaki,Forward,Egypt,1983-04-01,Wigan Athletic,29,10,1,4,3,0,2057
+2008–09,16210,Paul Scharner,Defender,Austria,1980-03-11,Wigan Athletic,29,0,2,6,3,0,2388
+2008–09,3296,Emmerson Boyce,Defender,Barbados,1979-09-24,Wigan Athletic,27,1,0,7,2,1,2323
+2008–09,1188,Michael Brown,Midfielder,England,1977-01-25,Wigan Athletic,25,0,1,7,7,0,1528
+2008–09,34296,Wilson Palacios,Midfielder,Honduras,1984-07-29,Wigan Athletic,21,0,0,6,9,0,1837
+2008–09,1765,Emile Heskey,Forward,England,1978-01-11,Wigan Athletic,20,3,1,3,0,0,1694
+2008–09,6290,Olivier Kapo,Midfielder,France,1980-09-27,Wigan Athletic,19,1,1,0,1,0,889
+2008–09,18276,Daniel de Ridder,Midfielder,Netherlands,1984-03-06,Wigan Athletic,18,0,1,0,0,0,572
+2008–09,10449,Henri Camara,Forward,Senegal,1977-05-10,Wigan Athletic,17,2,0,0,0,0,457
+2008–09,1235,Jason Koumas,Midfielder,Wales,1979-09-25,Wigan Athletic,16,0,1,2,0,0,669
+2008–09,37334,Hugo Rodallega,Forward,Colombia,1985-07-25,Wigan Athletic,15,3,0,4,0,0,987
+2008–09,18737,Charles N'Zogbia,Midfielder,France,1986-05-28,Wigan Athletic,13,1,1,3,1,0,1087
+2008–09,9677,Mido,Forward,Egypt,1983-02-23,Wigan Athletic,12,2,0,1,1,0,761
+2008–09,14775,Ryan Taylor,Defender,England,1984-08-19,Wigan Athletic,12,2,1,3,1,0,899
+2008–09,16045,Ben Watson,Midfielder,England,1985-07-09,Wigan Athletic,10,2,0,2,1,0,648
+2008–09,1019,Kevin Kilbane,Midfielder,Ireland,1977-02-01,Wigan Athletic,10,0,0,0,1,0,265
+2008–09,33268,Richard Kingson,Goalkeeper,Ghana,1978-06-13,Wigan Athletic,4,0,0,1,0,0,351
+2008–09,6559,Antoine Sibierski,Forward,France,1974-08-05,Wigan Athletic,3,0,0,0,0,0,19
+2008–09,2521,Mike Pollitt,Goalkeeper,England,1972-02-29,Wigan Athletic,3,0,0,1,0,0,270
+2008–09,10366,Erik Edman,Defender,Sweden,1978-11-11,Wigan Athletic,2,0,0,0,0,0,46
+2008–09,61538,Callum McManaman,Midfielder,England,1991-04-25,Wigan Athletic,1,0,0,0,0,0,11
+2008–09,37105,Cho Won-Hee,Midfielder,South Korea,1983-04-17,Wigan Athletic,1,0,0,0,0,0,59
+2008–09,58619,Jon Routledge,Defender,England,1989-11-23,Wigan Athletic,1,0,0,0,0,0,1

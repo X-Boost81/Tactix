@@ -1,0 +1,6 @@
+Data source: 11footy football dataset
+Project: https://github.com/fm-devlab/11footy-dataset
+Required credit: 11footy
+License: CC BY-NC 4.0 (non-commercial use; attribution required)
+TACTIX uses the 2008/09 England Premier League subset.
+Optional detailed player-season statistics: https://github.com/imadeddine-belkat/Premier-League-Stats (MIT-licensed repository).

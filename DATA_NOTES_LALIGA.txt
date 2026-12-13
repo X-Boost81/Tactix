@@ -1,0 +1,40 @@
+TACTIX — LA LIGA 2015/16 ADVANCED DATA NOTES
+
+Source
+------
+The advanced La Liga files were processed from the StatsBomb Open Data event and lineup JSON files already included in this TACTIX project.
+
+Newly populated player statistics
+---------------------------------
+- Appearances and minutes: calculated from the lineup position intervals.
+- Assists: pass events marked as goal assists.
+- Key passes: passes linked to a shot.
+- Expected assists (xA): sum of StatsBomb shot xG for shots linked to the player's key pass.
+- Non-penalty goals and non-penalty xG: exclude penalty shots.
+- xG Chain: shot xG from possessions in which the player participated.
+- xG Buildup: xG Chain contribution excluding the shooter and key passer for that shot.
+- Cards: lineup card records; a second yellow contributes to the yellow-card and dismissal totals.
+- Goalkeeper clean sheets: credited when the goalkeeper played at least 60 minutes in a match in which the team conceded zero.
+- Goalkeeper goals conceded: assigned from the match goal timeline to the goalkeeper whose lineup interval covered the goal.
+- Penalty saves: goalkeeper events marked as penalty saves.
+
+Newly populated match statistics
+--------------------------------
+- Deep completions: completed non-cross passes ending within 20 metres of the centre of the opponent's goal.
+- PPDA: opponent passes in their own half divided by the team's defensive actions (duels, interceptions and fouls committed) in the pressing zone.
+- Corners: pass events marked as corners.
+- Fouls: foul-committed events.
+- Yellow/red cards: lineup card records.
+- Match timeline: goals (including own goals), cards and substitutions.
+
+Important limitations
+---------------------
+- Individual player goals exclude own goals; own goals are included in match scores and the match timeline.
+- xG and xA are StatsBomb values and may differ from Understat or other providers.
+- xPTS is not supplied by these event exports and is intentionally left unavailable rather than estimated.
+- The La Liga PPDA and deep-completion figures are event-derived using the definitions above; they are not copied from Understat.
+- The historical Premier League 2008/09 dataset is unchanged and remains match-level only.
+
+Data attribution
+----------------
+StatsBomb Open Data. If TACTIX outputs or analysis based on this data are published or shared, retain the StatsBomb source attribution and follow the StatsBomb Open Data terms.

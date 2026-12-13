@@ -1,0 +1,381 @@
+match_id,match_date,kick_off,home_team,away_team,home_score,away_score,competition,season,stadium,referee
+3825739,2016-01-17,17:00:00.000,Real Madrid,Sporting Gijón,5,1,La Liga,2015/2016,Bernabéu,Alberto Undiano Mallenco
+3825848,2015-09-23,20:00:00.000,Levante UD,Eibar,2,2,La Liga,2015/2016,Estadio Ciudad de Valencia,
+3825895,2015-09-23,22:00:00.000,Las Palmas,Sevilla,2,0,La Liga,2015/2016,Estadio de Gran Canaria,Carlos del Cerro Grande
+3825894,2016-05-01,18:15:00.000,RC Deportivo La Coruña,Getafe,0,2,La Liga,2015/2016,Estadio Abanca-Riazor,Carlos Clos Gómez
+3825855,2016-05-02,20:30:00.000,Málaga,Levante UD,3,1,La Liga,2015/2016,Estadio La Rosaleda,Iñaki Bikandi Garrido
+3825908,2016-05-15,19:00:00.000,Espanyol,Eibar,4,2,La Liga,2015/2016,Stage Front Stadium,Mario Melero López
+3825883,2016-05-15,12:00:00.000,Málaga,Las Palmas,4,1,La Liga,2015/2016,Estadio La Rosaleda,Ricardo De Burgos Bengoetxea
+3825900,2016-05-15,19:30:00.000,Sporting Gijón,Villarreal,2,0,La Liga,2015/2016,Estadio Municipal El Molinón,Alberto Undiano Mallenco
+3825902,2016-05-15,19:30:00.000,Rayo Vallecano,Levante UD,3,1,La Liga,2015/2016,Estadio de Vallecas,Carlos Clos Gómez
+3825876,2016-05-15,19:30:00.000,Real Betis,Getafe,2,1,La Liga,2015/2016,Estadio Benito Villamarín,Jesús Gil Manzano
+3825846,2016-05-14,17:00:00.000,RC Deportivo La Coruña,Real Madrid,0,2,La Liga,2015/2016,Estadio Abanca-Riazor,Antonio Miguel Mateu Lahoz
+3825869,2016-05-14,19:30:00.000,Athletic Club,Sevilla,3,1,La Liga,2015/2016,San Mamés Barria,Alfonso Álvarez Izquierdo
+3825882,2016-05-14,19:30:00.000,Atlético Madrid,Celta Vigo,2,0,La Liga,2015/2016,Estadio Vicente Calderón,David Fernández Borbalan
+3825849,2016-05-13,20:30:00.000,Valencia,Real Sociedad,0,1,La Liga,2015/2016,Estadio de Mestalla,Carlos Velasco Carballo
+3825860,2016-05-08,17:00:00.000,Levante UD,Atlético Madrid,2,1,La Liga,2015/2016,Estadio Ciudad de Valencia,José Luis González González
+3825847,2016-04-23,22:05:00.000,Eibar,RC Deportivo La Coruña,1,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,Eduardo Prieto Iglesias
+3825817,2016-03-18,21:30:00.000,Getafe,Eibar,1,1,La Liga,2015/2016,Coliseum Alfonso Pérez,Ignacio Iglesias Villanueva
+3825778,2016-02-20,21:30:00.000,Real Betis,Sporting Gijón,1,1,La Liga,2015/2016,Estadio Benito Villamarín,Alfonso Álvarez Izquierdo
+3825777,2016-02-19,21:30:00.000,Levante UD,Getafe,3,0,La Liga,2015/2016,Estadio Ciudad de Valencia,José Luis González González
+3825740,2016-01-18,21:30:00.000,Eibar,Granada,5,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,José María Sánchez Martínez
+3825875,2016-04-24,20:30:00.000,Villarreal,Real Sociedad,0,0,La Liga,2015/2016,Estadio de la Cerámica,David Fernández Borbalan
+3825884,2016-04-24,16:00:00.000,Sevilla,Real Betis,2,0,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Carlos Velasco Carballo
+3825842,2016-04-24,12:00:00.000,Levante UD,Athletic Club,2,2,La Liga,2015/2016,Estadio Ciudad de Valencia,Ignacio Iglesias Villanueva
+3825890,2016-04-23,18:15:00.000,Atlético Madrid,Málaga,1,0,La Liga,2015/2016,Estadio Vicente Calderón,Antonio Miguel Mateu Lahoz
+3825871,2016-04-22,21:00:00.000,Las Palmas,Espanyol,4,0,La Liga,2015/2016,Estadio de Gran Canaria,Mario Melero López
+3825896,2016-04-21,21:00:00.000,Granada,Levante UD,5,1,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Santiago Jaime Latre
+3825841,2016-04-21,20:30:00.000,Real Sociedad,Getafe,1,2,La Liga,2015/2016,Reale Arena,José María Sánchez Martínez
+3825843,2016-04-20,20:45:00.000,Málaga,Rayo Vallecano,1,1,La Liga,2015/2016,Estadio La Rosaleda,Alberto Undiano Mallenco
+3825839,2016-04-20,20:45:00.000,Sporting Gijón,Sevilla,2,1,La Liga,2015/2016,Estadio Municipal El Molinón,José Luis González González
+3825838,2016-04-20,20:45:00.000,Athletic Club,Atlético Madrid,0,1,La Liga,2015/2016,San Mamés Barria,Juan Martínez Munuera
+3825840,2016-04-20,20:45:00.000,Valencia,Eibar,4,0,La Liga,2015/2016,Estadio de Mestalla,Xavier Estrada Fernández
+3825837,2016-04-19,21:00:00.000,Real Betis,Las Palmas,1,0,La Liga,2015/2016,Estadio Benito Villamarín,
+3825836,2016-04-17,18:15:00.000,Rayo Vallecano,Villarreal,2,1,La Liga,2015/2016,Estadio de Vallecas,Ignacio Iglesias Villanueva
+3825835,2016-04-17,12:00:00.000,Málaga,Athletic Club,0,1,La Liga,2015/2016,Estadio La Rosaleda,José María Sánchez Martínez
+3825834,2016-04-17,18:15:00.000,Atlético Madrid,Granada,3,0,La Liga,2015/2016,Estadio Vicente Calderón,Eduardo Prieto Iglesias
+3825906,2016-04-17,16:00:00.000,Sevilla,RC Deportivo La Coruña,1,1,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Santiago Jaime Latre
+3825897,2016-04-16,20:30:00.000,Eibar,Real Sociedad,2,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,Mario Melero López
+3825889,2016-04-16,22:05:00.000,Celta Vigo,Real Betis,1,1,La Liga,2015/2016,Abanca-Balaídos,Ricardo De Burgos Bengoetxea
+3825833,2016-04-16,16:00:00.000,Getafe,Real Madrid,1,5,La Liga,2015/2016,Coliseum Alfonso Pérez,José Luis González González
+3825857,2016-04-15,20:30:00.000,Levante UD,Espanyol,2,1,La Liga,2015/2016,Estadio Ciudad de Valencia,Alejandro José Hernández Hernández
+3825863,2016-04-11,20:30:00.000,RC Deportivo La Coruña,Las Palmas,1,3,La Liga,2015/2016,Estadio Abanca-Riazor,Alfonso Álvarez Izquierdo
+3825829,2016-04-10,20:30:00.000,Athletic Club,Rayo Vallecano,1,0,La Liga,2015/2016,San Mamés Barria,Jesús Gil Manzano
+3825830,2016-04-10,18:15:00.000,Villarreal,Getafe,2,0,La Liga,2015/2016,Estadio de la Cerámica,Alberto Undiano Mallenco
+3825832,2016-04-10,12:00:00.000,Sporting Gijón,Celta Vigo,0,1,La Liga,2015/2016,Estadio Municipal El Molinón,Antonio Miguel Mateu Lahoz
+3825831,2016-04-10,16:00:00.000,Valencia,Sevilla,2,1,La Liga,2015/2016,Estadio de Mestalla,Iñaki Bikandi Garrido
+3825828,2016-04-09,18:15:00.000,Espanyol,Atlético Madrid,1,3,La Liga,2015/2016,Stage Front Stadium,Ricardo De Burgos Bengoetxea
+3825827,2016-04-09,22:05:00.000,Real Betis,Levante UD,1,0,La Liga,2015/2016,Estadio Benito Villamarín,Eduardo Prieto Iglesias
+3825826,2016-04-08,20:30:00.000,Granada,Málaga,0,0,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Xavier Estrada Fernández
+3825825,2016-04-04,20:30:00.000,Levante UD,Sporting Gijón,0,0,La Liga,2015/2016,Estadio Ciudad de Valencia,Mario Melero López
+3825824,2016-04-03,18:15:00.000,Eibar,Villarreal,1,2,La Liga,2015/2016,Estadio Municipal de Ipurúa,Carlos del Cerro Grande
+3825823,2016-04-03,20:30:00.000,Sevilla,Real Sociedad,1,2,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Carlos Clos Gómez
+3825905,2016-04-03,16:00:00.000,Málaga,Espanyol,1,1,La Liga,2015/2016,Estadio La Rosaleda,Juan Martínez Munuera
+3825822,2016-04-02,18:15:00.000,Las Palmas,Valencia,2,1,La Liga,2015/2016,Estadio de Gran Canaria,Pedro Jesús Pérez Montero
+3825821,2016-03-20,13:00:00.000,Espanyol,Athletic Club,2,1,La Liga,2015/2016,Stage Front Stadium,Eduardo Prieto Iglesias
+3825820,2016-03-20,21:30:00.000,Real Madrid,Sevilla,4,0,La Liga,2015/2016,Bernabéu,Xavier Estrada Fernández
+3825819,2016-03-20,19:15:00.000,Valencia,Celta Vigo,0,2,La Liga,2015/2016,Estadio de Mestalla,Alberto Undiano Mallenco
+3825818,2016-03-19,19:15:00.000,Real Sociedad,Las Palmas,0,1,La Liga,2015/2016,Reale Arena,Antonio Miguel Mateu Lahoz
+3825887,2016-03-19,19:15:00.000,Granada,Rayo Vallecano,2,2,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Alejandro José Hernández Hernández
+3825907,2016-03-19,17:00:00.000,Sporting Gijón,Atlético Madrid,2,1,La Liga,2015/2016,Estadio Municipal El Molinón,Jesús Gil Manzano
+3825903,2016-03-19,23:05:00.000,Real Betis,Málaga,0,1,La Liga,2015/2016,Estadio Benito Villamarín,Carlos Clos Gómez
+3825816,2016-03-13,17:00:00.000,Sevilla,Villarreal,4,2,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Carlos Velasco Carballo
+3825815,2016-03-13,13:00:00.000,Levante UD,Valencia,1,0,La Liga,2015/2016,Estadio Ciudad de Valencia,Carlos del Cerro Grande
+3825858,2016-03-12,23:05:00.000,Rayo Vallecano,Eibar,1,1,La Liga,2015/2016,Estadio de Vallecas,Alfonso Álvarez Izquierdo
+3825813,2016-03-12,21:30:00.000,Atlético Madrid,RC Deportivo La Coruña,3,0,La Liga,2015/2016,Estadio Vicente Calderón,Mario Melero López
+3825814,2016-03-12,19:15:00.000,Celta Vigo,Real Sociedad,1,0,La Liga,2015/2016,Abanca-Balaídos,Juan Martínez Munuera
+3825812,2016-03-11,21:30:00.000,Málaga,Sporting Gijón,1,0,La Liga,2015/2016,Estadio La Rosaleda,Ricardo De Burgos Bengoetxea
+3825811,2016-03-07,21:30:00.000,Espanyol,Rayo Vallecano,2,1,La Liga,2015/2016,Stage Front Stadium,David Fernández Borbalan
+3825807,2016-03-06,21:30:00.000,Valencia,Atlético Madrid,1,3,La Liga,2015/2016,Estadio de Mestalla,Alfonso Álvarez Izquierdo
+3825809,2016-03-06,13:00:00.000,Real Betis,Granada,2,0,La Liga,2015/2016,Estadio Benito Villamarín,Ignacio Iglesias Villanueva
+3825810,2016-03-06,19:15:00.000,Real Sociedad,Levante UD,1,1,La Liga,2015/2016,Reale Arena,Pedro Jesús Pérez Montero
+3825808,2016-03-06,19:15:00.000,Sporting Gijón,Athletic Club,0,2,La Liga,2015/2016,Estadio Municipal El Molinón,Carlos del Cerro Grande
+3825804,2016-03-05,23:05:00.000,RC Deportivo La Coruña,Málaga,3,3,La Liga,2015/2016,Estadio Abanca-Riazor,Carlos Velasco Carballo
+3825867,2016-03-05,21:30:00.000,Getafe,Sevilla,1,1,La Liga,2015/2016,Coliseum Alfonso Pérez,Eduardo Prieto Iglesias
+3825805,2016-03-05,19:15:00.000,Villarreal,Las Palmas,0,1,La Liga,2015/2016,Estadio de la Cerámica,Carlos Clos Gómez
+3825784,2016-02-21,21:30:00.000,Atlético Madrid,Villarreal,0,0,La Liga,2015/2016,Estadio Vicente Calderón,Eduardo Prieto Iglesias
+3825782,2016-02-21,19:15:00.000,Granada,Valencia,1,2,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Iñaki Bikandi Garrido
+3825757,2016-01-31,21:30:00.000,Real Madrid,Espanyol,6,0,La Liga,2015/2016,Bernabéu,Alejandro José Hernández Hernández
+3825641,2015-10-26,21:30:00.000,Athletic Club,Sporting Gijón,3,0,La Liga,2015/2016,San Mamés Barria,Ignacio Iglesias Villanueva
+3825803,2016-03-03,21:00:00.000,Granada,Sporting Gijón,2,0,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Xavier Estrada Fernández
+3825800,2016-03-02,23:00:00.000,Celta Vigo,Villarreal,0,0,La Liga,2015/2016,Abanca-Balaídos,Santiago Jaime Latre
+3825801,2016-03-02,23:00:00.000,Sevilla,Eibar,1,0,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Juan Martínez Munuera
+3825799,2016-03-02,20:00:00.000,Málaga,Valencia,1,2,La Liga,2015/2016,Estadio La Rosaleda,José Luis González González
+3825797,2016-03-02,23:00:00.000,Athletic Club,RC Deportivo La Coruña,4,1,La Liga,2015/2016,San Mamés Barria,Antonio Miguel Mateu Lahoz
+3825798,2016-03-02,22:00:00.000,Levante UD,Real Madrid,1,3,La Liga,2015/2016,Estadio Ciudad de Valencia,Ricardo De Burgos Bengoetxea
+3825796,2016-03-01,23:00:00.000,Las Palmas,Getafe,4,0,La Liga,2015/2016,Estadio de Gran Canaria,
+3825795,2016-03-01,22:00:00.000,Atlético Madrid,Real Sociedad,3,0,La Liga,2015/2016,Estadio Vicente Calderón,Alejandro José Hernández Hernández
+3825793,2016-02-28,17:00:00.000,Valencia,Athletic Club,0,3,La Liga,2015/2016,Estadio de Mestalla,Jesús Gil Manzano
+3825792,2016-02-28,19:15:00.000,RC Deportivo La Coruña,Granada,0,1,La Liga,2015/2016,Estadio Abanca-Riazor,Juan Martínez Munuera
+3825794,2016-02-28,13:00:00.000,Villarreal,Levante UD,3,0,La Liga,2015/2016,Estadio de la Cerámica,Alejandro José Hernández Hernández
+3825788,2016-02-27,19:15:00.000,Getafe,Celta Vigo,0,1,La Liga,2015/2016,Coliseum Alfonso Pérez,David Fernández Borbalan
+3825791,2016-02-27,21:30:00.000,Real Betis,Rayo Vallecano,2,2,La Liga,2015/2016,Estadio Benito Villamarín,Antonio Miguel Mateu Lahoz
+3825790,2016-02-27,19:15:00.000,Sporting Gijón,Espanyol,2,4,La Liga,2015/2016,Estadio Municipal El Molinón,Carlos Velasco Carballo
+3825787,2016-02-27,17:00:00.000,Real Madrid,Atlético Madrid,0,1,La Liga,2015/2016,Bernabéu,Carlos Clos Gómez
+3825789,2016-02-27,23:05:00.000,Real Sociedad,Málaga,1,1,La Liga,2015/2016,Reale Arena,Alberto Undiano Mallenco
+3825786,2016-02-26,21:30:00.000,Eibar,Las Palmas,0,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,Pedro Jesús Pérez Montero
+3825781,2016-02-21,13:00:00.000,Rayo Vallecano,Sevilla,2,2,La Liga,2015/2016,Estadio de Vallecas,Xavier Estrada Fernández
+3825785,2016-02-21,17:00:00.000,Málaga,Real Madrid,1,1,La Liga,2015/2016,Estadio La Rosaleda,Ignacio Iglesias Villanueva
+3825783,2016-02-21,19:15:00.000,Athletic Club,Real Sociedad,0,1,La Liga,2015/2016,San Mamés Barria,José María Sánchez Martínez
+3825780,2016-02-20,19:15:00.000,Espanyol,RC Deportivo La Coruña,1,0,La Liga,2015/2016,Stage Front Stadium,Ricardo De Burgos Bengoetxea
+3825779,2016-02-20,23:05:00.000,Celta Vigo,Eibar,3,2,La Liga,2015/2016,Abanca-Balaídos,Mario Melero López
+3825773,2016-02-14,19:15:00.000,Eibar,Levante UD,2,0,La Liga,2015/2016,Estadio Municipal de Ipurúa,Xavier Estrada Fernández
+3825776,2016-02-14,17:00:00.000,Sevilla,Las Palmas,2,0,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Eduardo Prieto Iglesias
+3825775,2016-02-14,13:00:00.000,Real Sociedad,Granada,3,0,La Liga,2015/2016,Reale Arena,José Luis González González
+3825769,2016-02-13,19:15:00.000,Villarreal,Málaga,1,0,La Liga,2015/2016,Estadio de la Cerámica,
+3825770,2016-02-13,17:00:00.000,Real Madrid,Athletic Club,4,2,La Liga,2015/2016,Bernabéu,Alfonso Álvarez Izquierdo
+3825768,2016-02-12,21:30:00.000,Sporting Gijón,Rayo Vallecano,2,2,La Liga,2015/2016,Estadio Municipal El Molinón,Carlos Clos Gómez
+3825736,2016-01-17,13:00:00.000,Valencia,Rayo Vallecano,2,2,La Liga,2015/2016,Estadio de Mestalla,Eduardo Prieto Iglesias
+3825731,2016-01-10,19:15:00.000,Las Palmas,Málaga,1,1,La Liga,2015/2016,Estadio de Gran Canaria,Ignacio Iglesias Villanueva
+3825685,2015-12-06,19:15:00.000,Sporting Gijón,Las Palmas,3,1,La Liga,2015/2016,Estadio Municipal El Molinón,Alberto Undiano Mallenco
+3825678,2015-11-29,17:00:00.000,Eibar,Real Madrid,0,2,La Liga,2015/2016,Estadio Municipal de Ipurúa,Jesús Gil Manzano
+3825643,2015-10-31,17:00:00.000,Real Madrid,Las Palmas,3,1,La Liga,2015/2016,Bernabéu,Santiago Jaime Latre
+3825642,2015-10-30,21:30:00.000,RC Deportivo La Coruña,Atlético Madrid,1,1,La Liga,2015/2016,Estadio Abanca-Riazor,Pedro Jesús Pérez Montero
+3825638,2015-10-25,20:30:00.000,Atlético Madrid,Valencia,2,1,La Liga,2015/2016,Estadio Vicente Calderón,Jesús Gil Manzano
+3825614,2015-10-03,18:15:00.000,Granada,RC Deportivo La Coruña,1,1,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Iñaki Bikandi Garrido
+3825612,2015-09-27,18:15:00.000,Getafe,Levante UD,3,0,La Liga,2015/2016,Coliseum Alfonso Pérez,Santiago Jaime Latre
+3825607,2015-09-26,20:30:00.000,Villarreal,Atlético Madrid,1,0,La Liga,2015/2016,Estadio de la Cerámica,David Fernández Borbalan
+3825595,2015-09-20,18:15:00.000,Villarreal,Athletic Club,3,1,La Liga,2015/2016,Estadio de la Cerámica,Carlos Clos Gómez
+3825579,2015-08-30,20:30:00.000,Sevilla,Atlético Madrid,0,3,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Carlos Clos Gómez
+3825572,2015-08-29,22:30:00.000,Real Madrid,Real Betis,5,0,La Liga,2015/2016,Bernabéu,Alejandro José Hernández Hernández
+3825774,2016-02-14,19:15:00.000,Getafe,Atlético Madrid,0,1,La Liga,2015/2016,Coliseum Alfonso Pérez,Antonio Miguel Mateu Lahoz
+3825772,2016-02-13,21:30:00.000,Valencia,Espanyol,2,1,La Liga,2015/2016,Estadio de Mestalla,Carlos del Cerro Grande
+3825771,2016-02-13,23:05:00.000,RC Deportivo La Coruña,Real Betis,2,2,La Liga,2015/2016,Estadio Abanca-Riazor,Alberto Undiano Mallenco
+3825767,2016-02-08,21:30:00.000,Espanyol,Real Sociedad,0,5,La Liga,2015/2016,Stage Front Stadium,Santiago Jaime Latre
+3825706,2015-12-30,21:30:00.000,Celta Vigo,Athletic Club,0,1,La Liga,2015/2016,Abanca-Balaídos,Pedro Jesús Pérez Montero
+3825712,2015-12-30,21:30:00.000,Getafe,RC Deportivo La Coruña,0,0,La Liga,2015/2016,Coliseum Alfonso Pérez,Alberto Undiano Mallenco
+3825708,2015-12-30,17:00:00.000,Levante UD,Málaga,0,1,La Liga,2015/2016,Estadio Ciudad de Valencia,Jesús Gil Manzano
+3825707,2015-12-30,22:00:00.000,Las Palmas,Granada,4,1,La Liga,2015/2016,Estadio de Gran Canaria,Santiago Jaime Latre
+3825705,2015-12-30,19:30:00.000,Eibar,Sporting Gijón,2,0,La Liga,2015/2016,Estadio Municipal de Ipurúa,Carlos Velasco Carballo
+3825711,2015-12-30,19:15:00.000,Rayo Vallecano,Atlético Madrid,0,2,La Liga,2015/2016,Estadio de Vallecas,José María Sánchez Martínez
+3825703,2015-12-20,19:15:00.000,Athletic Club,Levante UD,2,0,La Liga,2015/2016,San Mamés Barria,Alejandro José Hernández Hernández
+3825700,2015-12-20,17:00:00.000,Real Madrid,Rayo Vallecano,10,2,La Liga,2015/2016,Bernabéu,Ignacio Iglesias Villanueva
+3825701,2015-12-20,21:30:00.000,Málaga,Atlético Madrid,1,0,La Liga,2015/2016,Estadio La Rosaleda,Antonio Miguel Mateu Lahoz
+3825702,2015-12-20,19:15:00.000,Real Sociedad,Villarreal,0,2,La Liga,2015/2016,Reale Arena,Carlos del Cerro Grande
+3825704,2015-12-20,19:15:00.000,Granada,Celta Vigo,0,2,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Juan Martínez Munuera
+3825891,2015-12-19,19:15:00.000,Espanyol,Las Palmas,1,0,La Liga,2015/2016,Stage Front Stadium,Mario Melero López
+3825699,2015-12-19,21:30:00.000,Real Betis,Sevilla,0,0,La Liga,2015/2016,Estadio Benito Villamarín,Carlos Clos Gómez
+3825697,2015-12-19,17:00:00.000,Valencia,Getafe,2,2,La Liga,2015/2016,Estadio de Mestalla,David Fernández Borbalan
+3825698,2015-12-19,23:05:00.000,RC Deportivo La Coruña,Eibar,2,0,La Liga,2015/2016,Estadio Abanca-Riazor,Xavier Estrada Fernández
+3825694,2015-12-13,17:00:00.000,Eibar,Valencia,1,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,José Luis González González
+3825693,2015-12-13,19:15:00.000,Atlético Madrid,Athletic Club,2,1,La Liga,2015/2016,Estadio Vicente Calderón,Juan Martínez Munuera
+3825696,2015-12-13,13:00:00.000,Rayo Vallecano,Málaga,1,2,La Liga,2015/2016,Estadio de Vallecas,Carlos Clos Gómez
+3825695,2015-12-13,21:30:00.000,Villarreal,Real Madrid,1,0,La Liga,2015/2016,Estadio de la Cerámica,Alberto Undiano Mallenco
+3825689,2015-12-12,19:15:00.000,Celta Vigo,Espanyol,1,0,La Liga,2015/2016,Abanca-Balaídos,David Fernández Borbalan
+3825690,2015-12-12,23:05:00.000,Las Palmas,Real Betis,1,0,La Liga,2015/2016,Estadio de Gran Canaria,Jesús Gil Manzano
+3825692,2015-12-12,21:30:00.000,Sevilla,Sporting Gijón,2,0,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Carlos del Cerro Grande
+3825691,2015-12-12,19:15:00.000,Levante UD,Granada,1,2,La Liga,2015/2016,Estadio Ciudad de Valencia,Iñaki Bikandi Garrido
+3825688,2015-12-11,21:30:00.000,Getafe,Real Sociedad,1,1,La Liga,2015/2016,Coliseum Alfonso Pérez,Pedro Jesús Pérez Montero
+3825687,2015-12-07,21:30:00.000,Espanyol,Levante UD,1,1,La Liga,2015/2016,Stage Front Stadium,Carlos Velasco Carballo
+3825683,2015-12-06,13:00:00.000,Real Sociedad,Eibar,2,1,La Liga,2015/2016,Reale Arena,Mario Melero López
+3825686,2015-12-06,21:30:00.000,Athletic Club,Málaga,0,0,La Liga,2015/2016,San Mamés Barria,Alfonso Álvarez Izquierdo
+3825684,2015-12-06,17:00:00.000,Villarreal,Rayo Vallecano,2,1,La Liga,2015/2016,Estadio de la Cerámica,Xavier Estrada Fernández
+3825681,2015-12-05,17:00:00.000,Real Madrid,Getafe,4,1,La Liga,2015/2016,Bernabéu,Antonio Miguel Mateu Lahoz
+3825682,2015-12-05,19:15:00.000,Granada,Atlético Madrid,0,2,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Eduardo Prieto Iglesias
+3825680,2015-12-05,23:00:00.000,RC Deportivo La Coruña,Sevilla,1,1,La Liga,2015/2016,Estadio Abanca-Riazor,Ricardo De Burgos Bengoetxea
+3825677,2015-11-29,21:30:00.000,Sevilla,Valencia,1,0,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Carlos Velasco Carballo
+3825675,2015-11-29,19:15:00.000,Rayo Vallecano,Athletic Club,0,3,La Liga,2015/2016,Estadio de Vallecas,Alejandro José Hernández Hernández
+3825676,2015-11-29,13:00:00.000,Getafe,Villarreal,2,0,La Liga,2015/2016,Coliseum Alfonso Pérez,José Luis González González
+3825674,2015-11-28,19:15:00.000,Atlético Madrid,Espanyol,1,0,La Liga,2015/2016,Estadio Vicente Calderón,Iñaki Bikandi Garrido
+3825673,2015-11-28,23:00:00.000,Las Palmas,RC Deportivo La Coruña,0,2,La Liga,2015/2016,Estadio de Gran Canaria,Carlos Clos Gómez
+3825671,2015-11-28,23:05:00.000,Celta Vigo,Sporting Gijón,2,1,La Liga,2015/2016,Abanca-Balaídos,Santiago Jaime Latre
+3825672,2015-11-28,21:30:00.000,Málaga,Granada,2,2,La Liga,2015/2016,Estadio La Rosaleda,Xavier Estrada Fernández
+3825670,2015-11-27,21:30:00.000,Levante UD,Real Betis,0,1,La Liga,2015/2016,Estadio Ciudad de Valencia,José María Sánchez Martínez
+3825669,2015-11-23,21:30:00.000,Getafe,Rayo Vallecano,1,1,La Liga,2015/2016,Coliseum Alfonso Pérez,Ricardo De Burgos Bengoetxea
+3825668,2015-11-22,13:00:00.000,Sporting Gijón,Levante UD,0,3,La Liga,2015/2016,Estadio Municipal El Molinón,Mario Melero López
+3825666,2015-11-22,21:30:00.000,Real Betis,Atlético Madrid,0,1,La Liga,2015/2016,Estadio Benito Villamarín,Santiago Jaime Latre
+3825665,2015-11-22,19:15:00.000,Granada,Athletic Club,2,0,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Carlos del Cerro Grande
+3825667,2015-11-22,17:00:00.000,Villarreal,Eibar,1,1,La Liga,2015/2016,Estadio de la Cerámica,Eduardo Prieto Iglesias
+3825664,2015-11-21,17:00:00.000,Real Sociedad,Sevilla,2,0,La Liga,2015/2016,Reale Arena,Antonio Miguel Mateu Lahoz
+3825662,2015-11-21,23:05:00.000,RC Deportivo La Coruña,Celta Vigo,2,0,La Liga,2015/2016,Estadio Abanca-Riazor,Alfonso Álvarez Izquierdo
+3825888,2015-11-21,23:00:00.000,Valencia,Las Palmas,1,1,La Liga,2015/2016,Estadio de Mestalla,Pedro Jesús Pérez Montero
+3825663,2015-11-21,21:30:00.000,Espanyol,Málaga,2,0,La Liga,2015/2016,Stage Front Stadium,Juan Martínez Munuera
+3825659,2015-11-08,13:00:00.000,Athletic Club,Espanyol,2,1,La Liga,2015/2016,San Mamés Barria,Alberto Undiano Mallenco
+3825658,2015-11-08,19:15:00.000,Atlético Madrid,Sporting Gijón,1,0,La Liga,2015/2016,Estadio Vicente Calderón,Xavier Estrada Fernández
+3825660,2015-11-08,17:00:00.000,Barcelona,Villarreal,3,0,La Liga,2015/2016,Spotify Camp Nou,Carlos Clos Gómez
+3825661,2015-11-08,21:30:00.000,Sevilla,Real Madrid,3,2,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,José Luis González González
+3825656,2015-11-07,19:15:00.000,Levante UD,RC Deportivo La Coruña,1,1,La Liga,2015/2016,Estadio Ciudad de Valencia,Carlos del Cerro Grande
+3825657,2015-11-07,23:05:00.000,Málaga,Real Betis,0,1,La Liga,2015/2016,Estadio La Rosaleda,Eduardo Prieto Iglesias
+3825652,2015-11-06,21:30:00.000,Las Palmas,Real Sociedad,2,0,La Liga,2015/2016,Estadio de Gran Canaria,Carlos Velasco Carballo
+3825623,2015-10-17,22:00:00.000,Valencia,Málaga,3,0,La Liga,2015/2016,Estadio de Mestalla,Alejandro José Hernández Hernández
+3825626,2015-10-17,22:05:00.000,Real Betis,Espanyol,1,3,La Liga,2015/2016,Estadio Benito Villamarín,Ricardo De Burgos Bengoetxea
+3825616,2015-10-03,22:05:00.000,Málaga,Real Sociedad,3,1,La Liga,2015/2016,Estadio La Rosaleda,Carlos del Cerro Grande
+3825608,2015-09-26,22:05:00.000,Eibar,Celta Vigo,1,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,Pedro Jesús Pérez Montero
+3825601,2015-09-23,20:00:00.000,Rayo Vallecano,Sporting Gijón,2,1,La Liga,2015/2016,Estadio de Vallecas,Iñaki Bikandi Garrido
+3825899,2016-04-24,18:15:00.000,Getafe,Valencia,2,2,La Liga,2015/2016,Coliseum Alfonso Pérez,Ricardo De Burgos Bengoetxea
+3825852,2016-04-16,18:15:00.000,Las Palmas,Sporting Gijón,1,1,La Liga,2015/2016,Estadio de Gran Canaria,Alberto Undiano Mallenco
+3825647,2015-10-31,19:15:00.000,Valencia,Levante UD,3,0,La Liga,2015/2016,Estadio de Mestalla,Ricardo De Burgos Bengoetxea
+3825637,2015-10-25,19:15:00.000,Barcelona,Eibar,3,1,La Liga,2015/2016,Spotify Camp Nou,Carlos del Cerro Grande
+3825628,2015-10-18,18:15:00.000,Getafe,Las Palmas,4,0,La Liga,2015/2016,Coliseum Alfonso Pérez,David Fernández Borbalan
+3825619,2015-10-04,18:15:00.000,Levante UD,Villarreal,1,0,La Liga,2015/2016,Estadio Ciudad de Valencia,Alfonso Álvarez Izquierdo
+3825618,2015-10-03,22:00:00.000,Las Palmas,Eibar,0,2,La Liga,2015/2016,Estadio de Gran Canaria,Antonio Miguel Mateu Lahoz
+3825611,2015-09-27,16:00:00.000,RC Deportivo La Coruña,Espanyol,3,0,La Liga,2015/2016,Estadio Abanca-Riazor,José María Sánchez Martínez
+3825609,2015-09-27,20:30:00.000,Real Sociedad,Athletic Club,0,0,La Liga,2015/2016,Reale Arena,Carlos Velasco Carballo
+3825598,2015-09-22,20:00:00.000,Atlético Madrid,Getafe,2,0,La Liga,2015/2016,Estadio Vicente Calderón,Alfonso Álvarez Izquierdo
+3825584,2015-09-13,12:00:00.000,Granada,Villarreal,1,3,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Jesús Gil Manzano
+3825570,2015-08-24,20:30:00.000,Granada,Eibar,1,3,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Ignacio Iglesias Villanueva
+3825562,2015-08-21,20:30:00.000,Málaga,Sevilla,0,0,La Liga,2015/2016,Estadio La Rosaleda,Alfonso Álvarez Izquierdo
+3825904,2016-05-08,17:00:00.000,Eibar,Real Betis,1,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,Juan Martínez Munuera
+3825901,2016-05-08,17:00:00.000,Real Madrid,Valencia,3,2,La Liga,2015/2016,Bernabéu,David Fernández Borbalan
+3825898,2016-04-02,22:05:00.000,Celta Vigo,RC Deportivo La Coruña,1,1,La Liga,2015/2016,Abanca-Balaídos,David Fernández Borbalan
+3825893,2016-04-20,22:00:00.000,Real Madrid,Villarreal,3,0,La Liga,2015/2016,Bernabéu,Carlos Clos Gómez
+3825892,2015-09-22,22:00:00.000,Granada,Real Sociedad,0,3,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Xavier Estrada Fernández
+3825886,2016-04-23,16:00:00.000,Rayo Vallecano,Real Madrid,2,3,La Liga,2015/2016,Estadio de Vallecas,Alejandro José Hernández Hernández
+3825885,2016-04-01,20:30:00.000,Rayo Vallecano,Getafe,2,0,La Liga,2015/2016,Estadio de Vallecas,Santiago Jaime Latre
+3825881,2016-03-14,21:30:00.000,Granada,Espanyol,1,1,La Liga,2015/2016,Estadio Nuevo Los Cármenes,José Luis González González
+3825880,2016-03-19,21:30:00.000,RC Deportivo La Coruña,Levante UD,2,1,La Liga,2015/2016,Estadio Abanca-Riazor,Iñaki Bikandi Garrido
+3825879,2016-03-13,21:30:00.000,Las Palmas,Real Madrid,1,2,La Liga,2015/2016,Estadio de Gran Canaria,David Fernández Borbalan
+3825878,2016-04-30,18:15:00.000,Atlético Madrid,Rayo Vallecano,1,0,La Liga,2015/2016,Estadio Vicente Calderón,José María Sánchez Martínez
+3825877,2016-04-03,12:00:00.000,Athletic Club,Granada,1,1,La Liga,2015/2016,San Mamés Barria,Carlos Velasco Carballo
+3825874,2015-10-24,20:30:00.000,Sevilla,Getafe,5,0,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Iñaki Bikandi Garrido
+3825873,2016-05-01,20:30:00.000,Valencia,Villarreal,0,2,La Liga,2015/2016,Estadio de Mestalla,Carlos del Cerro Grande
+3825872,2016-04-02,16:00:00.000,Atlético Madrid,Real Betis,5,1,La Liga,2015/2016,Estadio Vicente Calderón,José Luis González González
+3825870,2016-05-01,12:00:00.000,Athletic Club,Celta Vigo,2,1,La Liga,2015/2016,San Mamés Barria,Xavier Estrada Fernández
+3825868,2016-04-25,20:30:00.000,Celta Vigo,Granada,2,1,La Liga,2015/2016,Abanca-Balaídos,Jesús Gil Manzano
+3825866,2016-05-08,17:00:00.000,Las Palmas,Athletic Club,0,0,La Liga,2015/2016,Estadio de Gran Canaria,Pedro Jesús Pérez Montero
+3825865,2016-05-08,17:00:00.000,Getafe,Sporting Gijón,1,1,La Liga,2015/2016,Coliseum Alfonso Pérez,Alfonso Álvarez Izquierdo
+3825864,2016-04-30,16:00:00.000,Real Sociedad,Real Madrid,0,1,La Liga,2015/2016,Reale Arena,Alberto Undiano Mallenco
+3825862,2016-04-19,20:00:00.000,Espanyol,Celta Vigo,1,1,La Liga,2015/2016,Stage Front Stadium,Eduardo Prieto Iglesias
+3825861,2016-05-08,17:00:00.000,Real Sociedad,Rayo Vallecano,2,1,La Liga,2015/2016,Reale Arena,Santiago Jaime Latre
+3825859,2016-04-30,22:05:00.000,Granada,Las Palmas,3,2,La Liga,2015/2016,Estadio Nuevo Los Cármenes,José Luis González González
+3825856,2016-04-09,16:00:00.000,Real Madrid,Eibar,4,0,La Liga,2015/2016,Bernabéu,José María Sánchez Martínez
+3825854,2016-04-29,20:30:00.000,Sporting Gijón,Eibar,2,0,La Liga,2015/2016,Estadio Municipal El Molinón,Alejandro José Hernández Hernández
+3825853,2016-05-08,17:00:00.000,Sevilla,Granada,1,4,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Alberto Undiano Mallenco
+3825851,2016-05-08,17:00:00.000,Villarreal,RC Deportivo La Coruña,0,2,La Liga,2015/2016,Estadio de la Cerámica,Xavier Estrada Fernández
+3825850,2016-05-08,17:00:00.000,Celta Vigo,Málaga,1,0,La Liga,2015/2016,Abanca-Balaídos,Carlos del Cerro Grande
+3825845,2016-05-01,16:00:00.000,Espanyol,Sevilla,1,0,La Liga,2015/2016,Stage Front Stadium,Juan Martínez Munuera
+3825844,2016-03-13,19:15:00.000,Athletic Club,Real Betis,3,1,La Liga,2015/2016,San Mamés Barria,Santiago Jaime Latre
+3825806,2016-03-05,17:00:00.000,Real Madrid,Celta Vigo,7,1,La Liga,2015/2016,Bernabéu,Jesús Gil Manzano
+3825802,2016-03-03,23:30:00.000,Espanyol,Real Betis,0,3,La Liga,2015/2016,Stage Front Stadium,José María Sánchez Martínez
+3825679,2015-12-05,23:05:00.000,Real Betis,Celta Vigo,1,1,La Liga,2015/2016,Estadio Benito Villamarín,Alejandro José Hernández Hernández
+3825655,2015-11-07,21:30:00.000,Rayo Vallecano,Granada,2,1,La Liga,2015/2016,Estadio de Vallecas,Jesús Gil Manzano
+3825654,2015-11-07,17:00:00.000,Celta Vigo,Valencia,1,5,La Liga,2015/2016,Abanca-Balaídos,Iñaki Bikandi Garrido
+3825653,2015-11-07,21:30:00.000,Eibar,Getafe,3,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,Ignacio Iglesias Villanueva
+3825651,2015-11-01,17:00:00.000,Espanyol,Granada,1,1,La Liga,2015/2016,Stage Front Stadium,Alejandro José Hernández Hernández
+3825650,2015-11-01,23:30:00.000,Real Betis,Athletic Club,1,3,La Liga,2015/2016,Estadio Benito Villamarín,José Luis González González
+3825649,2015-11-01,19:15:00.000,Sporting Gijón,Málaga,1,0,La Liga,2015/2016,Estadio Municipal El Molinón,Antonio Miguel Mateu Lahoz
+3825648,2015-11-01,13:00:00.000,Eibar,Rayo Vallecano,1,0,La Liga,2015/2016,Estadio Municipal de Ipurúa,Alfonso Álvarez Izquierdo
+3825765,2016-02-07,19:15:00.000,Celta Vigo,Sevilla,1,1,La Liga,2015/2016,Abanca-Balaídos,Carlos Velasco Carballo
+3825766,2016-02-07,17:00:00.000,Real Betis,Valencia,1,0,La Liga,2015/2016,Estadio Benito Villamarín,José María Sánchez Martínez
+3825764,2016-02-07,21:30:00.000,Granada,Real Madrid,1,2,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Jesús Gil Manzano
+3825760,2016-02-06,17:00:00.000,Atlético Madrid,Eibar,3,1,La Liga,2015/2016,Estadio Vicente Calderón,David Fernández Borbalan
+3825763,2016-02-06,19:15:00.000,Rayo Vallecano,Las Palmas,2,0,La Liga,2015/2016,Estadio de Vallecas,Ignacio Iglesias Villanueva
+3825761,2016-02-06,21:30:00.000,Athletic Club,Villarreal,0,0,La Liga,2015/2016,San Mamés Barria,Mario Melero López
+3825762,2016-02-06,23:05:00.000,Sporting Gijón,RC Deportivo La Coruña,1,1,La Liga,2015/2016,Estadio Municipal El Molinón,Alejandro José Hernández Hernández
+3825759,2016-02-05,21:30:00.000,Málaga,Getafe,3,0,La Liga,2015/2016,Estadio La Rosaleda,Juan Martínez Munuera
+3825758,2016-02-01,21:30:00.000,RC Deportivo La Coruña,Rayo Vallecano,2,2,La Liga,2015/2016,Estadio Abanca-Riazor,Iñaki Bikandi Garrido
+3825756,2016-01-31,13:00:00.000,Sevilla,Levante UD,3,1,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Alfonso Álvarez Izquierdo
+3825755,2016-01-31,17:00:00.000,Valencia,Sporting Gijón,0,1,La Liga,2015/2016,Estadio de Mestalla,José Luis González González
+3825754,2016-01-31,19:15:00.000,Las Palmas,Celta Vigo,2,1,La Liga,2015/2016,Estadio de Gran Canaria,José María Sánchez Martínez
+3825750,2016-01-30,23:05:00.000,Real Sociedad,Real Betis,2,1,La Liga,2015/2016,Reale Arena,Eduardo Prieto Iglesias
+3825752,2016-01-30,19:15:00.000,Eibar,Málaga,1,2,La Liga,2015/2016,Estadio Municipal de Ipurúa,Antonio Miguel Mateu Lahoz
+3825751,2016-01-30,19:15:00.000,Getafe,Athletic Club,0,1,La Liga,2015/2016,Coliseum Alfonso Pérez,Xavier Estrada Fernández
+3825753,2016-01-30,21:30:00.000,Villarreal,Granada,1,0,La Liga,2015/2016,Estadio de la Cerámica,Carlos del Cerro Grande
+3825749,2016-01-25,23:30:00.000,Levante UD,Las Palmas,3,2,La Liga,2015/2016,Estadio Ciudad de Valencia,Carlos Velasco Carballo
+3825747,2016-01-24,13:00:00.000,Athletic Club,Eibar,5,2,La Liga,2015/2016,San Mamés Barria,Jesús Gil Manzano
+3825748,2016-01-24,17:00:00.000,Atlético Madrid,Sevilla,0,0,La Liga,2015/2016,Estadio Vicente Calderón,Ignacio Iglesias Villanueva
+3825745,2016-01-24,19:15:00.000,RC Deportivo La Coruña,Valencia,1,1,La Liga,2015/2016,Estadio Abanca-Riazor,Mario Melero López
+3825746,2016-01-24,21:30:00.000,Real Betis,Real Madrid,1,1,La Liga,2015/2016,Estadio Benito Villamarín,Juan Martínez Munuera
+3825743,2016-01-23,23:05:00.000,Rayo Vallecano,Celta Vigo,3,0,La Liga,2015/2016,Estadio de Vallecas,Santiago Jaime Latre
+3825744,2016-01-23,19:15:00.000,Espanyol,Villarreal,2,2,La Liga,2015/2016,Stage Front Stadium,Pedro Jesús Pérez Montero
+3825742,2016-01-23,21:30:00.000,Granada,Getafe,3,2,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Ricardo De Burgos Bengoetxea
+3825741,2016-01-22,21:30:00.000,Sporting Gijón,Real Sociedad,5,1,La Liga,2015/2016,Estadio Municipal El Molinón,David Fernández Borbalan
+3825738,2016-01-17,19:15:00.000,Las Palmas,Atlético Madrid,0,3,La Liga,2015/2016,Estadio de Gran Canaria,Iñaki Bikandi Garrido
+3825737,2016-01-17,19:15:00.000,Getafe,Espanyol,3,1,La Liga,2015/2016,Coliseum Alfonso Pérez,Carlos Clos Gómez
+3825734,2016-01-16,23:05:00.000,Real Sociedad,RC Deportivo La Coruña,1,1,La Liga,2015/2016,Reale Arena,Juan Martínez Munuera
+3825733,2016-01-16,17:00:00.000,Sevilla,Málaga,2,1,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Xavier Estrada Fernández
+3825732,2016-01-16,19:15:00.000,Celta Vigo,Levante UD,4,3,La Liga,2015/2016,Abanca-Balaídos,Carlos del Cerro Grande
+3825735,2016-01-16,21:30:00.000,Villarreal,Real Betis,0,0,La Liga,2015/2016,Estadio de la Cerámica,José Luis González González
+3825729,2016-01-10,13:00:00.000,Villarreal,Sporting Gijón,2,0,La Liga,2015/2016,Estadio de la Cerámica,Jesús Gil Manzano
+3825728,2016-01-10,21:30:00.000,Celta Vigo,Atlético Madrid,0,2,La Liga,2015/2016,Abanca-Balaídos,Ricardo De Burgos Bengoetxea
+3825730,2016-01-10,17:00:00.000,Real Sociedad,Valencia,2,0,La Liga,2015/2016,Reale Arena,Alejandro José Hernández Hernández
+3825727,2016-01-10,19:15:00.000,Eibar,Espanyol,2,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,Santiago Jaime Latre
+3825723,2016-01-09,23:05:00.000,Levante UD,Rayo Vallecano,2,1,La Liga,2015/2016,Estadio Ciudad de Valencia,Mario Melero López
+3825726,2016-01-09,19:15:00.000,Sevilla,Athletic Club,2,0,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Eduardo Prieto Iglesias
+3825725,2016-01-09,19:15:00.000,Getafe,Real Betis,1,0,La Liga,2015/2016,Coliseum Alfonso Pérez,Alfonso Álvarez Izquierdo
+3825724,2016-01-09,21:30:00.000,Real Madrid,RC Deportivo La Coruña,5,0,La Liga,2015/2016,Bernabéu,Pedro Jesús Pérez Montero
+3825722,2016-01-04,21:30:00.000,Sporting Gijón,Getafe,1,2,La Liga,2015/2016,Estadio Municipal El Molinón,Xavier Estrada Fernández
+3825716,2016-01-03,13:00:00.000,Rayo Vallecano,Real Sociedad,2,2,La Liga,2015/2016,Estadio de Vallecas,Antonio Miguel Mateu Lahoz
+3825719,2016-01-03,19:15:00.000,Athletic Club,Las Palmas,2,2,La Liga,2015/2016,San Mamés Barria,Carlos del Cerro Grande
+3825720,2016-01-03,17:00:00.000,Real Betis,Eibar,0,4,La Liga,2015/2016,Estadio Benito Villamarín,Eduardo Prieto Iglesias
+3825717,2016-01-03,17:00:00.000,Granada,Sevilla,2,1,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Alberto Undiano Mallenco
+3825721,2016-01-03,19:15:00.000,RC Deportivo La Coruña,Villarreal,1,2,La Liga,2015/2016,Estadio Abanca-Riazor,David Fernández Borbalan
+3825718,2016-01-03,21:30:00.000,Valencia,Real Madrid,2,2,La Liga,2015/2016,Estadio de Mestalla,José María Sánchez Martínez
+3825715,2016-01-02,23:05:00.000,Málaga,Celta Vigo,2,0,La Liga,2015/2016,Estadio La Rosaleda,Iñaki Bikandi Garrido
+3825714,2016-01-02,21:30:00.000,Atlético Madrid,Levante UD,1,0,La Liga,2015/2016,Estadio Vicente Calderón,Carlos Clos Gómez
+3825713,2015-12-31,17:00:00.000,Villarreal,Valencia,1,0,La Liga,2015/2016,Estadio de la Cerámica,Alfonso Álvarez Izquierdo
+3825710,2015-12-30,17:00:00.000,Real Madrid,Real Sociedad,3,1,La Liga,2015/2016,Bernabéu,José Luis González González
+3825709,2015-12-30,19:15:00.000,Sevilla,Espanyol,2,0,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Ignacio Iglesias Villanueva
+3825646,2015-10-31,19:15:00.000,Villarreal,Sevilla,2,1,La Liga,2015/2016,Estadio de la Cerámica,José María Sánchez Martínez
+3825645,2015-10-31,21:30:00.000,Getafe,Barcelona,0,2,La Liga,2015/2016,Coliseum Alfonso Pérez,Juan Martínez Munuera
+3825644,2015-10-31,23:05:00.000,Real Sociedad,Celta Vigo,2,3,La Liga,2015/2016,Reale Arena,David Fernández Borbalan
+3825640,2015-10-25,12:00:00.000,Levante UD,Real Sociedad,0,4,La Liga,2015/2016,Estadio Ciudad de Valencia,Alberto Undiano Mallenco
+3825639,2015-10-25,16:00:00.000,Las Palmas,Villarreal,0,0,La Liga,2015/2016,Estadio de Gran Canaria,Xavier Estrada Fernández
+3825636,2015-10-24,22:05:00.000,Málaga,RC Deportivo La Coruña,2,0,La Liga,2015/2016,Estadio La Rosaleda,Carlos Velasco Carballo
+3825635,2015-10-24,16:00:00.000,Celta Vigo,Real Madrid,1,3,La Liga,2015/2016,Abanca-Balaídos,Carlos Clos Gómez
+3825634,2015-10-24,18:15:00.000,Granada,Real Betis,1,1,La Liga,2015/2016,Estadio Nuevo Los Cármenes,Antonio Miguel Mateu Lahoz
+3825633,2015-10-23,20:30:00.000,Rayo Vallecano,Espanyol,3,0,La Liga,2015/2016,Estadio de Vallecas,Eduardo Prieto Iglesias
+3825632,2015-10-19,20:30:00.000,Sporting Gijón,Granada,3,3,La Liga,2015/2016,Estadio Municipal El Molinón,Alfonso Álvarez Izquierdo
+3825631,2015-10-18,16:00:00.000,Real Sociedad,Atlético Madrid,0,2,La Liga,2015/2016,Reale Arena,Ignacio Iglesias Villanueva
+3825630,2015-10-18,20:30:00.000,RC Deportivo La Coruña,Athletic Club,2,2,La Liga,2015/2016,Estadio Abanca-Riazor,Santiago Jaime Latre
+3825629,2015-10-18,12:00:00.000,Villarreal,Celta Vigo,1,2,La Liga,2015/2016,Estadio de la Cerámica,José Luis González González
+3825627,2015-10-17,20:30:00.000,Barcelona,Rayo Vallecano,5,2,La Liga,2015/2016,Spotify Camp Nou,Pedro Jesús Pérez Montero
+3825625,2015-10-17,16:00:00.000,Real Madrid,Levante UD,3,0,La Liga,2015/2016,Bernabéu,José María Sánchez Martínez
+3825624,2015-10-17,18:15:00.000,Eibar,Sevilla,1,1,La Liga,2015/2016,Estadio Municipal de Ipurúa,Juan Martínez Munuera
+3825622,2015-10-04,16:00:00.000,Athletic Club,Valencia,3,1,La Liga,2015/2016,San Mamés Barria,Xavier Estrada Fernández
+3825621,2015-10-04,20:30:00.000,Atlético Madrid,Real Madrid,1,1,La Liga,2015/2016,Estadio Vicente Calderón,Alberto Undiano Mallenco
+3825620,2015-10-04,12:00:00.000,Rayo Vallecano,Real Betis,0,2,La Liga,2015/2016,Estadio de Vallecas,Ignacio Iglesias Villanueva
+3825617,2015-10-03,16:00:00.000,Sevilla,Barcelona,2,1,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Jesús Gil Manzano
+3825615,2015-10-03,20:30:00.000,Espanyol,Sporting Gijón,1,2,La Liga,2015/2016,Stage Front Stadium,Carlos Clos Gómez
+3825613,2015-10-02,20:30:00.000,Celta Vigo,Getafe,0,0,La Liga,2015/2016,Abanca-Balaídos,Eduardo Prieto Iglesias
+3825610,2015-09-27,12:00:00.000,Sporting Gijón,Real Betis,1,2,La Liga,2015/2016,Estadio Municipal El Molinón,Juan Martínez Munuera
+3825606,2015-09-26,18:15:00.000,Real Madrid,Málaga,0,0,La Liga,2015/2016,Bernabéu,José Luis González González
+3825605,2015-09-26,20:30:00.000,Sevilla,Rayo Vallecano,3,2,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Alejandro José Hernández Hernández
+3825604,2015-09-25,20:30:00.000,Valencia,Granada,1,0,La Liga,2015/2016,Estadio de Mestalla,Carlos Clos Gómez
+3825603,2015-09-24,22:05:00.000,Real Betis,RC Deportivo La Coruña,1,2,La Liga,2015/2016,Estadio Benito Villamarín,Jesús Gil Manzano
+3825602,2015-09-23,21:00:00.000,Athletic Club,Real Madrid,1,2,La Liga,2015/2016,San Mamés Barria,Antonio Miguel Mateu Lahoz
+3825600,2015-09-23,22:00:00.000,Málaga,Villarreal,0,1,La Liga,2015/2016,Estadio La Rosaleda,Ricardo De Burgos Bengoetxea
+3825599,2015-09-22,20:00:00.000,Espanyol,Valencia,1,0,La Liga,2015/2016,Stage Front Stadium,Ignacio Iglesias Villanueva
+3825597,2015-09-20,20:30:00.000,Las Palmas,Rayo Vallecano,0,1,La Liga,2015/2016,Estadio de Gran Canaria,José Luis González González
+3825596,2015-09-20,14:00:00.000,RC Deportivo La Coruña,Sporting Gijón,2,3,La Liga,2015/2016,Estadio Abanca-Riazor,Eduardo Prieto Iglesias
+3825594,2015-09-20,12:00:00.000,Sevilla,Celta Vigo,1,2,La Liga,2015/2016,Estadio Ramón Sánchez Pizjuán,Santiago Jaime Latre
+3825593,2015-09-19,20:30:00.000,Eibar,Atlético Madrid,0,2,La Liga,2015/2016,Estadio Municipal de Ipurúa,Alejandro José Hernández Hernández
+3825592,2015-09-19,22:00:00.000,Real Sociedad,Espanyol,2,3,La Liga,2015/2016,Reale Arena,Pedro Jesús Pérez Montero
+3825591,2015-09-19,18:15:00.000,Valencia,Real Betis,0,0,La Liga,2015/2016,Estadio de Mestalla,Carlos Velasco Carballo
+3825590,2015-09-19,16:00:00.000,Real Madrid,Granada,1,0,La Liga,2015/2016,Bernabéu,Juan Martínez Munuera
+3825589,2015-09-18,20:30:00.000,Getafe,Málaga,1,0,La Liga,2015/2016,Coliseum Alfonso Pérez,José María Sánchez Martínez
+3825588,2015-09-14,20:30:00.000,Rayo Vallecano,RC Deportivo La Coruña,1,3,La Liga,2015/2016,Estadio de Vallecas,Ricardo De Burgos Bengoetxea
+3825587,2015-09-13,16:00:00.000,Athletic Club,Getafe,3,1,La Liga,2015/2016,San Mamés Barria,Pedro Jesús Pérez Montero
+3825586,2015-09-13,20:30:00.000,Málaga,Eibar,0,0,La Liga,2015/2016,Estadio La Rosaleda,Alberto Undiano Mallenco
+3825585,2015-09-13,18:15:00.000,Celta Vigo,Las Palmas,3,3,La Liga,2015/2016,Abanca-Balaídos,Xavier Estrada Fernández
+3825583,2015-09-12,18:15:00.000,Sporting Gijón,Valencia,0,1,La Liga,2015/2016,Estadio Municipal El Molinón,Carlos del Cerro Grande
+3825582,2015-09-12,22:00:00.000,Real Betis,Real Sociedad,1,0,La Liga,2015/2016,Estadio Benito Villamarín,Alfonso Álvarez Izquierdo
+3825581,2015-09-12,16:00:00.000,Espanyol,Real Madrid,0,6,La Liga,2015/2016,Stage Front Stadium,Iñaki Bikandi Garrido
+3825580,2015-09-11,20:30:00.000,Levante UD,Sevilla,1,1,La Liga,2015/2016,Estadio Ciudad de Valencia,Ignacio Iglesias Villanueva
+3825578,2015-08-30,18:30:00.000,Eibar,Athletic Club,2,0,La Liga,2015/2016,Estadio Municipal de Ipurúa,David Fernández Borbalan
+3825577,2015-08-30,22:30:00.000,Getafe,Granada,1,2,La Liga,2015/2016,Coliseum Alfonso Pérez,Eduardo Prieto Iglesias
+3825576,2015-08-30,20:30:00.000,Valencia,RC Deportivo La Coruña,1,1,La Liga,2015/2016,Estadio de Mestalla,José Luis González González
+3825575,2015-08-30,22:30:00.000,Las Palmas,Levante UD,0,0,La Liga,2015/2016,Estadio de Gran Canaria,Pedro Jesús Pérez Montero
+3825574,2015-08-29,22:00:00.000,Celta Vigo,Rayo Vallecano,3,0,La Liga,2015/2016,Abanca-Balaídos,Juan Martínez Munuera
+3825573,2015-08-29,18:30:00.000,Real Sociedad,Sporting Gijón,0,0,La Liga,2015/2016,Reale Arena,José María Sánchez Martínez
+3825571,2015-08-28,20:30:00.000,Villarreal,Espanyol,3,1,La Liga,2015/2016,Estadio de la Cerámica,Carlos Velasco Carballo
+3825569,2015-08-23,22:00:00.000,Levante UD,Celta Vigo,1,2,La Liga,2015/2016,Estadio Ciudad de Valencia,Ricardo De Burgos Bengoetxea
+3825568,2015-08-23,22:30:00.000,Real Betis,Villarreal,1,1,La Liga,2015/2016,Estadio Benito Villamarín,Iñaki Bikandi Garrido
+3825567,2015-08-23,20:30:00.000,Sporting Gijón,Real Madrid,0,0,La Liga,2015/2016,Estadio Municipal El Molinón,Xavier Estrada Fernández
+3825566,2015-08-22,22:30:00.000,Rayo Vallecano,Valencia,0,0,La Liga,2015/2016,Estadio de Vallecas,Alberto Undiano Mallenco
+3825565,2015-08-22,18:30:00.000,Espanyol,Getafe,1,0,La Liga,2015/2016,Stage Front Stadium,Jesús Gil Manzano
+3825564,2015-08-22,18:30:00.000,RC Deportivo La Coruña,Real Sociedad,0,0,La Liga,2015/2016,Estadio Abanca-Riazor,Antonio Miguel Mateu Lahoz
+3825563,2015-08-22,20:30:00.000,Atlético Madrid,Las Palmas,1,0,La Liga,2015/2016,Estadio Vicente Calderón,Eduardo Prieto Iglesias
+266498,2016-03-12,17:00:00.000,Barcelona,Getafe,6,0,La Liga,2015/2016,Spotify Camp Nou,Pedro Jesús Pérez Montero
+266986,2016-04-30,20:30:00.000,Real Betis,Barcelona,0,2,La Liga,2015/2016,Estadio Benito Villamarín,Antonio Miguel Mateu Lahoz
+267533,2016-04-02,20:30:00.000,Barcelona,Real Madrid,1,2,La Liga,2015/2016,Spotify Camp Nou,
+266310,2016-04-20,20:00:00.000,RC Deportivo La Coruña,Barcelona,0,8,La Liga,2015/2016,Estadio Abanca-Riazor,
+267576,2016-01-30,17:00:00.000,Barcelona,Atlético Madrid,2,1,La Liga,2015/2016,Spotify Camp Nou,Alberto Undiano Mallenco
+266653,2016-03-03,22:00:00.000,Rayo Vallecano,Barcelona,1,5,La Liga,2015/2016,Estadio de Vallecas,
+265944,2016-04-23,20:30:00.000,Barcelona,Sporting Gijón,6,0,La Liga,2015/2016,Spotify Camp Nou,Carlos Clos Gómez
+265894,2016-01-23,17:00:00.000,Málaga,Barcelona,1,2,La Liga,2015/2016,Estadio La Rosaleda,Carlos Clos Gómez
+265958,2016-05-08,17:00:00.000,Barcelona,Espanyol,5,0,La Liga,2015/2016,Spotify Camp Nou,Jesús Gil Manzano
+267611,2015-09-26,16:00:00.000,Barcelona,Las Palmas,2,1,La Liga,2015/2016,Spotify Camp Nou,
+267422,2015-08-29,20:30:00.000,Barcelona,Málaga,1,0,La Liga,2015/2016,Spotify Camp Nou,
+266236,2015-08-23,18:30:00.000,Athletic Club,Barcelona,0,1,La Liga,2015/2016,San Mamés Barria,
+267274,2015-12-05,20:30:00.000,Valencia,Barcelona,1,1,La Liga,2015/2016,Estadio de Mestalla,
+266961,2015-12-12,16:00:00.000,Barcelona,RC Deportivo La Coruña,2,2,La Liga,2015/2016,Spotify Camp Nou,
+266885,2015-11-28,16:00:00.000,Barcelona,Real Sociedad,4,0,La Liga,2015/2016,Spotify Camp Nou,Ignacio Iglesias Villanueva
+266815,2016-02-17,18:30:00.000,Sporting Gijón,Barcelona,1,3,La Liga,2015/2016,Estadio Municipal El Molinón,
+267506,2016-05-14,17:00:00.000,Granada,Barcelona,0,3,La Liga,2015/2016,Estadio Nuevo Los Cármenes,
+266664,2016-04-09,20:30:00.000,Real Sociedad,Barcelona,1,0,La Liga,2015/2016,Reale Arena,Ignacio Iglesias Villanueva
+266106,2016-03-20,17:00:00.000,Villarreal,Barcelona,2,2,La Liga,2015/2016,Estadio de la Cerámica,
+266670,2016-01-02,16:00:00.000,Espanyol,Barcelona,0,0,La Liga,2015/2016,Stage Front Stadium,José Luis González González
+266149,2016-01-17,20:30:00.000,Barcelona,Athletic Club,6,0,La Liga,2015/2016,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+266620,2016-01-09,16:00:00.000,Barcelona,Granada,4,0,La Liga,2015/2016,Spotify Camp Nou,Carlos Velasco Carballo
+266056,2016-03-06,17:00:00.000,Eibar,Barcelona,0,4,La Liga,2015/2016,Estadio Municipal de Ipurúa,Alberto Undiano Mallenco
+267327,2015-12-30,20:30:00.000,Barcelona,Real Betis,4,0,La Liga,2015/2016,Spotify Camp Nou,
+266166,2015-09-12,20:30:00.000,Atlético Madrid,Barcelona,1,2,La Liga,2015/2016,Estadio Vicente Calderón,Antonio Miguel Mateu Lahoz
+266160,2016-02-07,13:00:00.000,Levante UD,Barcelona,0,2,La Liga,2015/2016,Estadio Ciudad de Valencia,Pedro Jesús Pérez Montero
+265839,2016-02-28,21:30:00.000,Barcelona,Sevilla,2,1,La Liga,2015/2016,Spotify Camp Nou,
+266424,2015-11-21,18:15:00.000,Real Madrid,Barcelona,0,4,La Liga,2015/2016,Bernabéu,David Fernández Borbalan
+266467,2015-09-23,20:00:00.000,Celta Vigo,Barcelona,4,1,La Liga,2015/2016,Abanca-Balaídos,Alberto Undiano Mallenco
+267273,2016-02-20,17:00:00.000,Las Palmas,Barcelona,1,2,La Liga,2015/2016,Estadio de Gran Canaria,
+266490,2015-09-20,20:30:00.000,Barcelona,Levante UD,4,1,La Liga,2015/2016,Spotify Camp Nou,David Fernández Borbalan
+266254,2016-02-14,21:30:00.000,Barcelona,Celta Vigo,6,1,La Liga,2015/2016,Spotify Camp Nou,
+266557,2016-04-17,20:30:00.000,Barcelona,Valencia,1,2,La Liga,2015/2016,Spotify Camp Nou,David Fernández Borbalan

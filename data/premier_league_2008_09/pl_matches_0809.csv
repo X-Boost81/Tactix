@@ -1,0 +1,381 @@
+match_id,season_id,competition_code,competition_name,stage,group_name,league_name,matchday,leg,tie_id,kickoff_utc,kickoff_precision,local_date,home_team_id,away_team_id,neutral_venue,venue_id,attendance,status,home_goals,away_goals,home_goals_on_pitch,away_goals_on_pitch,home_goals_half_time,away_goals_half_time,home_goals_regular_time,away_goals_regular_time,extra_time_played,shootout_home_goals,shootout_away_goals,winner_team_id,home_team,away_team,home,away,fixture_id,date,score
+51246,252,PL,Premier League,,,,1.0,,,2008-08-16T11:45:00Z,minute,2008-08-16,82,713,0,129,60071.0,played,1,0,,,1,0,,,0,,,82.0,Arsenal,West Bromwich Albion,Arsenal,West Brom,51246,2008-08-16,1 - 0
+51247,252,PL,Premier League,,,,1.0,,,2008-08-16T14:00:00Z,minute,2008-08-16,709,721,0,915,22717.0,played,3,1,,,3,0,,,0,,,709.0,Bolton Wanderers,Stoke City,Bolton,Stoke,51247,2008-08-16,3 - 1
+51248,252,PL,Premier League,,,,1.0,,,2008-08-16T14:00:00Z,minute,2008-08-16,559,707,0,661,38675.0,played,2,3,,,1,1,,,0,,,707.0,Everton,Blackburn Rovers,Everton,Blackburn,51248,2008-08-16,2 - 3
+51249,252,PL,Premier League,,,,1.0,,,2008-08-16T14:00:00Z,minute,2008-08-16,545,712,0,933,24525.0,played,2,1,,,1,1,,,0,,,545.0,Hull City,Fulham,Hull,Fulham,51249,2008-08-16,2 - 1
+51250,252,PL,Premier League,,,,1.0,,,2008-08-16T14:00:00Z,minute,2008-08-16,710,159,0,914,32623.0,played,2,1,,,0,0,,,0,,,710.0,Middlesbrough,Tottenham Hotspur,Middlesbrough,Tottenham,51250,2008-08-16,2 - 1
+51251,252,PL,Premier League,,,,1.0,,,2008-08-16T14:00:00Z,minute,2008-08-16,309,717,0,677,32758.0,played,2,1,,,2,0,,,0,,,309.0,West Ham United,Wigan Athletic,West Ham,Wigan,51251,2008-08-16,2 - 1
+51252,252,PL,Premier League,,,,1.0,,,2008-08-16T16:30:00Z,minute,2008-08-16,649,93,0,777,43259.0,played,0,1,,,0,0,,,0,,,93.0,Sunderland,Liverpool,Sunderland,Liverpool,51252,2008-08-16,0 - 1
+51253,252,PL,Premier League,,,,1.0,,,2008-08-17T12:30:00Z,minute,2008-08-17,99,715,0,140,41468.0,played,4,0,,,3,0,,,0,,,99.0,Chelsea,Portsmouth,Chelsea,Portsmouth,51253,2008-08-17,4 - 0
+51254,252,PL,Premier League,,,,1.0,,,2008-08-17T14:00:00Z,minute,2008-08-17,213,100,0,299,39955.0,played,4,2,,,0,0,,,0,,,213.0,Aston Villa,Manchester City,Aston Villa,Man City,51254,2008-08-17,4 - 2
+51255,252,PL,Premier League,,,,1.0,,,2008-08-17T15:00:00Z,minute,2008-08-17,133,207,0,188,75512.0,played,1,1,,,1,1,,,0,,,,Manchester United,Newcastle United,Man United,Newcastle,51255,2008-08-17,1 - 1
+51256,252,PL,Premier League,,,,2.0,,,2008-08-23T14:00:00Z,minute,2008-08-23,707,545,0,919,23439.0,played,1,1,,,1,1,,,0,,,,Blackburn Rovers,Hull City,Blackburn,Hull,51256,2008-08-23,1 - 1
+51257,252,PL,Premier League,,,,2.0,,,2008-08-23T14:00:00Z,minute,2008-08-23,93,710,0,135,43168.0,played,2,1,,,0,0,,,0,,,93.0,Liverpool,Middlesbrough,Liverpool,Middlesbrough,51257,2008-08-23,2 - 1
+51258,252,PL,Premier League,,,,2.0,,,2008-08-23T14:00:00Z,minute,2008-08-23,207,709,0,293,47711.0,played,1,0,,,0,0,,,0,,,207.0,Newcastle United,Bolton Wanderers,Newcastle,Bolton,51258,2008-08-23,1 - 0
+51259,252,PL,Premier League,,,,2.0,,,2008-08-23T14:00:00Z,minute,2008-08-23,721,213,0,934,27500.0,played,3,2,,,1,0,,,0,,,721.0,Stoke City,Aston Villa,Stoke,Aston Villa,51259,2008-08-23,3 - 2
+51260,252,PL,Premier League,,,,2.0,,,2008-08-23T14:00:00Z,minute,2008-08-23,159,649,0,659,36064.0,played,1,2,,,0,0,,,0,,,649.0,Tottenham Hotspur,Sunderland,Tottenham,Sunderland,51260,2008-08-23,1 - 2
+51261,252,PL,Premier League,,,,2.0,,,2008-08-23T14:00:00Z,minute,2008-08-23,713,559,0,922,26190.0,played,1,2,,,0,0,,,0,,,559.0,West Bromwich Albion,Everton,West Brom,Everton,51261,2008-08-23,1 - 2
+51262,252,PL,Premier League,,,,2.0,,,2008-08-23T16:30:00Z,minute,2008-08-23,712,82,0,918,25276.0,played,1,0,,,1,0,,,0,,,712.0,Fulham,Arsenal,Fulham,Arsenal,51262,2008-08-23,1 - 0
+51263,252,PL,Premier League,,,,2.0,,,2008-08-24T12:30:00Z,minute,2008-08-24,717,99,0,935,18139.0,played,0,1,,,0,1,,,0,,,99.0,Wigan Athletic,Chelsea,Wigan,Chelsea,51263,2008-08-24,0 - 1
+51264,252,PL,Premier League,,,,2.0,,,2008-08-24T15:00:00Z,minute,2008-08-24,100,309,0,149,36635.0,played,3,0,,,0,0,,,0,,,100.0,Manchester City,West Ham United,Man City,West Ham,51264,2008-08-24,3 - 0
+51265,252,PL,Premier League,,,,2.0,,,2008-08-25T19:00:00Z,minute,2008-08-25,715,133,0,924,20540.0,played,0,1,,,0,1,,,0,,,133.0,Portsmouth,Manchester United,Portsmouth,Man United,51265,2008-08-25,0 - 1
+51266,252,PL,Premier League,,,,3.0,,,2008-08-30T14:00:00Z,minute,2008-08-30,709,713,0,915,20387.0,played,0,0,,,0,0,,,0,,,,Bolton Wanderers,West Bromwich Albion,Bolton,West Brom,51266,2008-08-30,0 - 0
+51267,252,PL,Premier League,,,,3.0,,,2008-08-30T14:00:00Z,minute,2008-08-30,559,715,0,661,34418.0,played,0,3,,,0,2,,,0,,,715.0,Everton,Portsmouth,Everton,Portsmouth,51267,2008-08-30,0 - 3
+51268,252,PL,Premier League,,,,3.0,,,2008-08-30T14:00:00Z,minute,2008-08-30,545,717,0,933,24282.0,played,0,5,,,0,2,,,0,,,717.0,Hull City,Wigan Athletic,Hull,Wigan,51268,2008-08-30,0 - 5
+51269,252,PL,Premier League,,,,3.0,,,2008-08-30T14:00:00Z,minute,2008-08-30,710,721,0,914,27627.0,played,2,1,,,1,0,,,0,,,710.0,Middlesbrough,Stoke City,Middlesbrough,Stoke,51269,2008-08-30,2 - 1
+51270,252,PL,Premier League,,,,3.0,,,2008-08-30T14:00:00Z,minute,2008-08-30,309,707,0,677,32905.0,played,4,1,,,2,1,,,0,,,309.0,West Ham United,Blackburn Rovers,West Ham,Blackburn,51270,2008-08-30,4 - 1
+51271,252,PL,Premier League,,,,3.0,,,2008-08-30T16:30:00Z,minute,2008-08-30,82,207,0,129,60067.0,played,3,0,,,2,0,,,0,,,82.0,Arsenal,Newcastle United,Arsenal,Newcastle,51271,2008-08-30,3 - 0
+51272,252,PL,Premier League,,,,3.0,,,2008-08-31T12:30:00Z,minute,2008-08-31,99,159,0,140,41790.0,played,1,1,,,1,1,,,0,,,,Chelsea,Tottenham Hotspur,Chelsea,Tottenham,51272,2008-08-31,1 - 1
+51273,252,PL,Premier League,,,,3.0,,,2008-08-31T14:00:00Z,minute,2008-08-31,649,100,0,777,39622.0,played,0,3,,,0,1,,,0,,,100.0,Sunderland,Manchester City,Sunderland,Man City,51273,2008-08-31,0 - 3
+51274,252,PL,Premier League,,,,3.0,,,2008-08-31T15:00:00Z,minute,2008-08-31,213,93,0,299,41647.0,played,0,0,,,0,0,,,0,,,,Aston Villa,Liverpool,Aston Villa,Liverpool,51274,2008-08-31,0 - 0
+51275,252,PL,Premier League,,,,,,,2008-09-13T11:45:00Z,minute,2008-09-13,93,133,0,135,44192.0,played,2,1,,,1,1,,,0,,,93.0,Liverpool,Manchester United,Liverpool,Man United,51275,2008-09-13,2 - 1
+51276,252,PL,Premier League,,,,4.0,,,2008-09-13T14:00:00Z,minute,2008-09-13,707,82,0,919,23041.0,played,0,4,,,0,2,,,0,,,82.0,Blackburn Rovers,Arsenal,Blackburn,Arsenal,51276,2008-09-13,0 - 4
+51277,252,PL,Premier League,,,,,,,2008-09-13T14:00:00Z,minute,2008-09-13,712,709,0,918,23656.0,played,2,1,,,2,0,,,0,,,712.0,Fulham,Bolton Wanderers,Fulham,Bolton,51277,2008-09-13,2 - 1
+51278,252,PL,Premier League,,,,4.0,,,2008-09-13T14:00:00Z,minute,2008-09-13,207,545,0,293,50242.0,played,1,2,,,0,1,,,0,,,545.0,Newcastle United,Hull City,Newcastle,Hull,51278,2008-09-13,1 - 2
+51279,252,PL,Premier League,,,,4.0,,,2008-09-13T14:00:00Z,minute,2008-09-13,715,710,0,924,19425.0,played,2,1,,,0,1,,,0,,,715.0,Portsmouth,Middlesbrough,Portsmouth,Middlesbrough,51279,2008-09-13,2 - 1
+51280,252,PL,Premier League,,,,4.0,,,2008-09-13T14:00:00Z,minute,2008-09-13,713,309,0,922,26213.0,played,3,2,,,2,2,,,0,,,713.0,West Bromwich Albion,West Ham United,West Brom,West Ham,51280,2008-09-13,3 - 2
+51281,252,PL,Premier League,,,,4.0,,,2008-09-13T14:00:00Z,minute,2008-09-13,717,649,0,935,18015.0,played,1,1,,,0,1,,,0,,,,Wigan Athletic,Sunderland,Wigan,Sunderland,51281,2008-09-13,1 - 1
+51282,252,PL,Premier League,,,,4.0,,,2008-09-13T16:30:00Z,minute,2008-09-13,100,99,0,149,47331.0,played,1,3,,,1,1,,,0,,,99.0,Manchester City,Chelsea,Man City,Chelsea,51282,2008-09-13,1 - 3
+51283,252,PL,Premier League,,,,4.0,,,2008-09-14T12:30:00Z,minute,2008-09-14,721,559,0,934,27415.0,played,2,3,,,0,1,,,0,,,559.0,Stoke City,Everton,Stoke,Everton,51283,2008-09-14,2 - 3
+51284,252,PL,Premier League,,,,4.0,,,2008-09-15T19:00:00Z,minute,2008-09-15,159,213,0,659,36075.0,played,1,2,,,0,1,,,0,,,213.0,Tottenham Hotspur,Aston Villa,Tottenham,Aston Villa,51284,2008-09-15,1 - 2
+51285,252,PL,Premier League,,,,5.0,,,2008-09-20T11:45:00Z,minute,2008-09-20,649,710,0,777,38388.0,played,2,0,,,0,0,,,0,,,649.0,Sunderland,Middlesbrough,Sunderland,Middlesbrough,51285,2008-09-20,2 - 0
+51286,252,PL,Premier League,,,,,,,2008-09-20T14:00:00Z,minute,2008-09-20,707,712,0,919,19398.0,played,1,0,,,0,0,,,0,,,707.0,Blackburn Rovers,Fulham,Blackburn,Fulham,51286,2008-09-20,1 - 0
+51287,252,PL,Premier League,,,,5.0,,,2008-09-20T14:00:00Z,minute,2008-09-20,93,721,0,135,43931.0,played,0,0,,,0,0,,,0,,,,Liverpool,Stoke City,Liverpool,Stoke,51287,2008-09-20,0 - 0
+51288,252,PL,Premier League,,,,5.0,,,2008-09-20T14:00:00Z,minute,2008-09-20,309,207,0,677,34743.0,played,3,1,,,2,0,,,0,,,309.0,West Ham United,Newcastle United,West Ham,Newcastle,51288,2008-09-20,3 - 1
+51289,252,PL,Premier League,,,,5.0,,,2008-09-20T16:30:00Z,minute,2008-09-20,709,82,0,915,22694.0,played,1,3,,,1,2,,,0,,,82.0,Bolton Wanderers,Arsenal,Bolton,Arsenal,51289,2008-09-20,1 - 3
+51290,252,PL,Premier League,,,,5.0,,,2008-09-21T11:00:00Z,minute,2008-09-21,713,213,0,922,26011.0,played,1,2,,,1,2,,,0,,,213.0,West Bromwich Albion,Aston Villa,West Brom,Aston Villa,51290,2008-09-21,1 - 2
+51291,252,PL,Premier League,,,,,,,2008-09-21T13:00:00Z,minute,2008-09-21,99,133,0,140,41760.0,played,1,1,,,0,1,,,0,,,,Chelsea,Manchester United,Chelsea,Man United,51291,2008-09-21,1 - 1
+51292,252,PL,Premier League,,,,5.0,,,2008-09-21T14:00:00Z,minute,2008-09-21,545,559,0,933,24845.0,played,2,2,,,1,0,,,0,,,,Hull City,Everton,Hull,Everton,51292,2008-09-21,2 - 2
+51293,252,PL,Premier League,,,,5.0,,,2008-09-21T14:00:00Z,minute,2008-09-21,100,715,0,149,40238.0,played,6,0,,,2,0,,,0,,,100.0,Manchester City,Portsmouth,Man City,Portsmouth,51293,2008-09-21,6 - 0
+51294,252,PL,Premier League,,,,5.0,,,2008-09-21T14:00:00Z,minute,2008-09-21,159,717,0,659,35808.0,played,0,0,,,0,0,,,0,,,,Tottenham Hotspur,Wigan Athletic,Tottenham,Wigan,51294,2008-09-21,0 - 0
+51295,252,PL,Premier League,,,,6.0,,,2008-09-27T11:45:00Z,minute,2008-09-27,559,93,0,661,39574.0,played,0,2,,,0,0,,,0,,,93.0,Everton,Liverpool,Everton,Liverpool,51295,2008-09-27,0 - 2
+51296,252,PL,Premier League,,,,6.0,,,2008-09-27T14:00:00Z,minute,2008-09-27,213,649,0,299,38706.0,played,2,1,,,2,1,,,0,,,213.0,Aston Villa,Sunderland,Aston Villa,Sunderland,51296,2008-09-27,2 - 1
+51297,252,PL,Premier League,,,,,,,2008-09-27T14:00:00Z,minute,2008-09-27,712,309,0,918,23946.0,played,1,2,,,0,2,,,0,,,309.0,Fulham,West Ham United,Fulham,West Ham,51297,2008-09-27,1 - 2
+51298,252,PL,Premier League,,,,,,,2008-09-27T14:00:00Z,minute,2008-09-27,133,709,0,188,75484.0,played,2,0,,,0,0,,,0,,,133.0,Manchester United,Bolton Wanderers,Man United,Bolton,51298,2008-09-27,2 - 0
+51299,252,PL,Premier League,,,,6.0,,,2008-09-27T14:00:00Z,minute,2008-09-27,710,713,0,914,26248.0,played,0,1,,,0,0,,,0,,,713.0,Middlesbrough,West Bromwich Albion,Middlesbrough,West Brom,51299,2008-09-27,0 - 1
+51300,252,PL,Premier League,,,,6.0,,,2008-09-27T14:00:00Z,minute,2008-09-27,207,707,0,293,44935.0,played,1,2,,,0,2,,,0,,,707.0,Newcastle United,Blackburn Rovers,Newcastle,Blackburn,51300,2008-09-27,1 - 2
+51301,252,PL,Premier League,,,,6.0,,,2008-09-27T14:00:00Z,minute,2008-09-27,721,99,0,934,27500.0,played,0,2,,,0,1,,,0,,,99.0,Stoke City,Chelsea,Stoke,Chelsea,51301,2008-09-27,0 - 2
+51302,252,PL,Premier League,,,,6.0,,,2008-09-27T16:30:00Z,minute,2008-09-27,82,545,0,129,60037.0,played,1,2,,,0,0,,,0,,,545.0,Arsenal,Hull City,Arsenal,Hull,51302,2008-09-27,1 - 2
+51303,252,PL,Premier League,,,,6.0,,,2008-09-28T12:30:00Z,minute,2008-09-28,715,159,0,924,20352.0,played,2,0,,,1,0,,,0,,,715.0,Portsmouth,Tottenham Hotspur,Portsmouth,Tottenham,51303,2008-09-28,2 - 0
+51304,252,PL,Premier League,,,,6.0,,,2008-09-28T15:00:00Z,minute,2008-09-28,717,100,0,935,18214.0,played,2,1,,,2,1,,,0,,,717.0,Wigan Athletic,Manchester City,Wigan,Man City,51304,2008-09-28,2 - 1
+51305,252,PL,Premier League,,,,7.0,,,2008-10-04T14:00:00Z,minute,2008-10-04,649,82,0,777,40199.0,played,1,1,,,0,0,,,0,,,,Sunderland,Arsenal,Sunderland,Arsenal,51305,2008-10-04,1 - 1
+51306,252,PL,Premier League,,,,,,,2008-10-04T14:00:00Z,minute,2008-10-04,713,712,0,922,25708.0,played,1,0,,,0,0,,,0,,,713.0,West Bromwich Albion,Fulham,West Brom,Fulham,51306,2008-10-04,1 - 0
+51307,252,PL,Premier League,,,,7.0,,,2008-10-04T14:00:00Z,minute,2008-10-04,717,710,0,935,16806.0,played,0,1,,,0,0,,,0,,,710.0,Wigan Athletic,Middlesbrough,Wigan,Middlesbrough,51307,2008-10-04,0 - 1
+51308,252,PL,Premier League,,,,,,,2008-10-04T16:30:00Z,minute,2008-10-04,707,133,0,919,27321.0,played,0,2,,,0,1,,,0,,,133.0,Blackburn Rovers,Manchester United,Blackburn,Man United,51308,2008-10-04,0 - 2
+51309,252,PL,Premier League,,,,7.0,,,2008-10-05T12:30:00Z,minute,2008-10-05,309,709,0,677,33715.0,played,1,3,,,0,2,,,0,,,709.0,West Ham United,Bolton Wanderers,West Ham,Bolton,51309,2008-10-05,1 - 3
+51310,252,PL,Premier League,,,,7.0,,,2008-10-05T14:00:00Z,minute,2008-10-05,99,213,0,140,41593.0,played,2,0,,,2,0,,,0,,,99.0,Chelsea,Aston Villa,Chelsea,Aston Villa,51310,2008-10-05,2 - 0
+51311,252,PL,Premier League,,,,7.0,,,2008-10-05T14:00:00Z,minute,2008-10-05,100,93,0,149,47280.0,played,2,3,,,2,0,,,0,,,93.0,Manchester City,Liverpool,Man City,Liverpool,51311,2008-10-05,2 - 3
+51312,252,PL,Premier League,,,,7.0,,,2008-10-05T14:00:00Z,minute,2008-10-05,715,721,0,924,19248.0,played,2,1,,,1,0,,,0,,,715.0,Portsmouth,Stoke City,Portsmouth,Stoke,51312,2008-10-05,2 - 1
+51313,252,PL,Premier League,,,,7.0,,,2008-10-05T14:00:00Z,minute,2008-10-05,159,545,0,659,36062.0,played,0,1,,,0,1,,,0,,,545.0,Tottenham Hotspur,Hull City,Tottenham,Hull,51313,2008-10-05,0 - 1
+51314,252,PL,Premier League,,,,7.0,,,2008-10-05T15:00:00Z,minute,2008-10-05,559,207,0,661,33805.0,played,2,2,,,2,1,,,0,,,,Everton,Newcastle United,Everton,Newcastle,51314,2008-10-05,2 - 2
+51315,252,PL,Premier League,,,,8.0,,,2008-10-18T11:45:00Z,minute,2008-10-18,710,99,0,914,29221.0,played,0,5,,,0,1,,,0,,,99.0,Middlesbrough,Chelsea,Middlesbrough,Chelsea,51315,2008-10-18,0 - 5
+51316,252,PL,Premier League,,,,8.0,,,2008-10-18T14:00:00Z,minute,2008-10-18,82,559,0,129,60064.0,played,3,1,,,0,1,,,0,,,82.0,Arsenal,Everton,Arsenal,Everton,51316,2008-10-18,3 - 1
+51317,252,PL,Premier League,,,,8.0,,,2008-10-18T14:00:00Z,minute,2008-10-18,213,715,0,299,37660.0,played,0,0,,,0,0,,,0,,,,Aston Villa,Portsmouth,Aston Villa,Portsmouth,51317,2008-10-18,0 - 0
+51318,252,PL,Premier League,,,,8.0,,,2008-10-18T14:00:00Z,minute,2008-10-18,709,707,0,915,24778.0,played,0,0,,,0,0,,,0,,,,Bolton Wanderers,Blackburn Rovers,Bolton,Blackburn,51318,2008-10-18,0 - 0
+51319,252,PL,Premier League,,,,,,,2008-10-18T14:00:00Z,minute,2008-10-18,712,649,0,918,25116.0,played,0,0,,,0,0,,,0,,,,Fulham,Sunderland,Fulham,Sunderland,51319,2008-10-18,0 - 0
+51320,252,PL,Premier League,,,,8.0,,,2008-10-18T14:00:00Z,minute,2008-10-18,93,717,0,135,43868.0,played,3,2,,,1,2,,,0,,,93.0,Liverpool,Wigan Athletic,Liverpool,Wigan,51320,2008-10-18,3 - 2
+51321,252,PL,Premier League,,,,,,,2008-10-18T16:30:00Z,minute,2008-10-18,133,713,0,188,75451.0,played,4,0,,,0,0,,,0,,,133.0,Manchester United,West Bromwich Albion,Man United,West Brom,51321,2008-10-18,4 - 0
+51322,252,PL,Premier League,,,,8.0,,,2008-10-19T14:00:00Z,minute,2008-10-19,545,309,0,933,24896.0,played,1,0,,,0,0,,,0,,,545.0,Hull City,West Ham United,Hull,West Ham,51322,2008-10-19,1 - 0
+51323,252,PL,Premier League,,,,8.0,,,2008-10-19T15:00:00Z,minute,2008-10-19,721,159,0,934,27500.0,played,2,1,,,1,1,,,0,,,721.0,Stoke City,Tottenham Hotspur,Stoke,Tottenham,51323,2008-10-19,2 - 1
+51324,252,PL,Premier League,,,,8.0,,,2008-10-20T19:00:00Z,minute,2008-10-20,207,100,0,293,45908.0,played,2,2,,,1,1,,,0,,,,Newcastle United,Manchester City,Newcastle,Man City,51324,2008-10-20,2 - 2
+51325,252,PL,Premier League,,,,,,,2008-10-25T11:00:00Z,minute,2008-10-25,559,133,0,661,36069.0,played,1,1,,,0,1,,,0,,,,Everton,Manchester United,Everton,Man United,51325,2008-10-25,1 - 1
+51326,252,PL,Premier League,,,,9.0,,,2008-10-25T11:45:00Z,minute,2008-10-25,649,207,0,777,47936.0,played,2,1,,,1,1,,,0,,,649.0,Sunderland,Newcastle United,Sunderland,Newcastle,51326,2008-10-25,2 - 1
+51327,252,PL,Premier League,,,,9.0,,,2008-10-25T14:00:00Z,minute,2008-10-25,713,545,0,922,26323.0,played,0,3,,,0,0,,,0,,,545.0,West Bromwich Albion,Hull City,West Brom,Hull,51327,2008-10-25,0 - 3
+51328,252,PL,Premier League,,,,9.0,,,2008-10-25T16:30:00Z,minute,2008-10-25,707,710,0,919,17606.0,played,1,1,,,0,0,,,0,,,,Blackburn Rovers,Middlesbrough,Blackburn,Middlesbrough,51328,2008-10-25,1 - 1
+51329,252,PL,Premier League,,,,9.0,,,2008-10-26T13:30:00Z,minute,2008-10-26,99,93,0,140,41705.0,played,0,1,,,0,1,,,0,,,93.0,Chelsea,Liverpool,Chelsea,Liverpool,51329,2008-10-26,0 - 1
+51330,252,PL,Premier League,,,,9.0,,,2008-10-26T15:00:00Z,minute,2008-10-26,100,721,0,149,44624.0,played,3,0,,,1,0,,,0,,,100.0,Manchester City,Stoke City,Man City,Stoke,51330,2008-10-26,3 - 0
+51331,252,PL,Premier League,,,,9.0,,,2008-10-26T15:00:00Z,minute,2008-10-26,159,709,0,659,35507.0,played,2,0,,,1,0,,,0,,,159.0,Tottenham Hotspur,Bolton Wanderers,Tottenham,Bolton,51331,2008-10-26,2 - 0
+51332,252,PL,Premier League,,,,9.0,,,2008-10-26T15:00:00Z,minute,2008-10-26,717,213,0,935,20249.0,played,0,4,,,0,1,,,0,,,213.0,Wigan Athletic,Aston Villa,Wigan,Aston Villa,51332,2008-10-26,0 - 4
+51333,252,PL,Premier League,,,,9.0,,,2008-10-26T16:00:00Z,minute,2008-10-26,309,82,0,677,34802.0,played,0,2,,,0,0,,,0,,,82.0,West Ham United,Arsenal,West Ham,Arsenal,51333,2008-10-26,0 - 2
+51334,252,PL,Premier League,,,,,,,2008-10-26T17:00:00Z,minute,2008-10-26,715,712,0,924,19233.0,played,1,1,,,0,0,,,0,,,,Portsmouth,Fulham,Portsmouth,Fulham,51334,2008-10-26,1 - 1
+51335,252,PL,Premier League,,,,10.0,,,2008-10-28T19:45:00Z,minute,2008-10-28,207,713,0,293,45801.0,played,2,1,,,2,0,,,0,,,207.0,Newcastle United,West Bromwich Albion,Newcastle,West Brom,51335,2008-10-28,2 - 1
+51336,252,PL,Premier League,,,,10.0,,,2008-10-29T19:45:00Z,minute,2008-10-29,721,649,0,934,26731.0,played,1,0,,,0,0,,,0,,,721.0,Stoke City,Sunderland,Stoke,Sunderland,51336,2008-10-29,1 - 0
+51337,252,PL,Premier League,,,,10.0,,,2008-10-29T19:45:00Z,minute,2008-10-29,213,707,0,299,35985.0,played,3,2,,,1,1,,,0,,,213.0,Aston Villa,Blackburn Rovers,Aston Villa,Blackburn,51337,2008-10-29,3 - 2
+51338,252,PL,Premier League,,,,,,,2008-10-29T19:45:00Z,minute,2008-10-29,712,717,0,918,22500.0,played,2,0,,,1,0,,,0,,,712.0,Fulham,Wigan Athletic,Fulham,Wigan,51338,2008-10-29,2 - 0
+51339,252,PL,Premier League,,,,10.0,,,2008-10-29T19:45:00Z,minute,2008-10-29,545,99,0,933,24906.0,played,0,3,,,0,1,,,0,,,99.0,Hull City,Chelsea,Hull,Chelsea,51339,2008-10-29,0 - 3
+51340,252,PL,Premier League,,,,10.0,,,2008-10-29T20:00:00Z,minute,2008-10-29,709,559,0,915,21692.0,played,0,1,,,0,0,,,0,,,559.0,Bolton Wanderers,Everton,Bolton,Everton,51340,2008-10-29,0 - 1
+51341,252,PL,Premier League,,,,10.0,,,2008-10-29T20:00:00Z,minute,2008-10-29,710,100,0,914,25731.0,played,2,0,,,0,0,,,0,,,710.0,Middlesbrough,Manchester City,Middlesbrough,Man City,51341,2008-10-29,2 - 0
+51342,252,PL,Premier League,,,,10.0,,,2008-10-29T20:00:00Z,minute,2008-10-29,93,715,0,135,43378.0,played,1,0,,,0,0,,,0,,,93.0,Liverpool,Portsmouth,Liverpool,Portsmouth,51342,2008-10-29,1 - 0
+51343,252,PL,Premier League,,,,10.0,,,2008-10-29T20:00:00Z,minute,2008-10-29,82,159,0,129,60043.0,played,4,4,,,1,1,,,0,,,,Arsenal,Tottenham Hotspur,Arsenal,Tottenham,51343,2008-10-29,4 - 4
+51344,252,PL,Premier League,,,,,,,2008-10-29T20:00:00Z,minute,2008-10-29,133,309,0,188,75397.0,played,2,0,,,2,0,,,0,,,133.0,Manchester United,West Ham United,Man United,West Ham,51344,2008-10-29,2 - 0
+51345,252,PL,Premier League,,,,,,,2008-11-01T12:45:00Z,minute,2008-11-01,559,712,0,661,31278.0,played,1,0,,,0,0,,,0,,,559.0,Everton,Fulham,Everton,Fulham,51345,2008-11-01,1 - 0
+51346,252,PL,Premier League,,,,11.0,,,2008-11-01T15:00:00Z,minute,2008-11-01,99,649,0,140,41693.0,played,5,0,,,3,0,,,0,,,99.0,Chelsea,Sunderland,Chelsea,Sunderland,51346,2008-11-01,5 - 0
+51347,252,PL,Premier League,,,,,,,2008-11-01T15:00:00Z,minute,2008-11-01,133,545,0,188,75398.0,played,4,3,,,3,1,,,0,,,133.0,Manchester United,Hull City,Man United,Hull,51347,2008-11-01,4 - 3
+51348,252,PL,Premier League,,,,11.0,,,2008-11-01T15:00:00Z,minute,2008-11-01,710,309,0,914,25164.0,played,1,1,,,0,1,,,0,,,,Middlesbrough,West Ham United,Middlesbrough,West Ham,51348,2008-11-01,1 - 1
+51349,252,PL,Premier League,,,,11.0,,,2008-11-01T15:00:00Z,minute,2008-11-01,715,717,0,924,18416.0,played,1,2,,,0,1,,,0,,,717.0,Portsmouth,Wigan Athletic,Portsmouth,Wigan,51349,2008-11-01,1 - 2
+51350,252,PL,Premier League,,,,11.0,,,2008-11-01T15:00:00Z,minute,2008-11-01,721,82,0,934,26704.0,played,2,1,,,1,0,,,0,,,721.0,Stoke City,Arsenal,Stoke,Arsenal,51350,2008-11-01,2 - 1
+51351,252,PL,Premier League,,,,11.0,,,2008-11-01T15:00:00Z,minute,2008-11-01,713,707,0,922,24976.0,played,2,2,,,0,1,,,0,,,,West Bromwich Albion,Blackburn Rovers,West Brom,Blackburn,51351,2008-11-01,2 - 2
+51352,252,PL,Premier League,,,,11.0,,,2008-11-01T17:30:00Z,minute,2008-11-01,159,93,0,659,36183.0,played,2,1,,,0,1,,,0,,,159.0,Tottenham Hotspur,Liverpool,Tottenham,Liverpool,51352,2008-11-01,2 - 1
+51353,252,PL,Premier League,,,,11.0,,,2008-11-02T16:00:00Z,minute,2008-11-02,709,100,0,915,21095.0,played,2,0,,,0,0,,,0,,,709.0,Bolton Wanderers,Manchester City,Bolton,Man City,51353,2008-11-02,2 - 0
+51354,252,PL,Premier League,,,,11.0,,,2008-11-03T20:00:00Z,minute,2008-11-03,207,213,0,293,44567.0,played,2,0,,,0,0,,,0,,,207.0,Newcastle United,Aston Villa,Newcastle,Aston Villa,51354,2008-11-03,2 - 0
+51355,252,PL,Premier League,,,,,,,2008-11-08T12:45:00Z,minute,2008-11-08,82,133,0,129,60106.0,played,2,1,,,1,0,,,0,,,82.0,Arsenal,Manchester United,Arsenal,Man United,51355,2008-11-08,2 - 1
+51356,252,PL,Premier League,,,,12.0,,,2008-11-08T12:45:00Z,minute,2008-11-08,717,721,0,935,15881.0,played,0,0,,,0,0,,,0,,,,Wigan Athletic,Stoke City,Wigan,Stoke,51356,2008-11-08,0 - 0
+51357,252,PL,Premier League,,,,12.0,,,2008-11-08T15:00:00Z,minute,2008-11-08,545,709,0,933,24903.0,played,0,1,,,0,0,,,0,,,709.0,Hull City,Bolton Wanderers,Hull,Bolton,51357,2008-11-08,0 - 1
+51358,252,PL,Premier League,,,,12.0,,,2008-11-08T15:00:00Z,minute,2008-11-08,649,715,0,777,37712.0,played,1,2,,,1,0,,,0,,,715.0,Sunderland,Portsmouth,Sunderland,Portsmouth,51358,2008-11-08,1 - 2
+51359,252,PL,Premier League,,,,12.0,,,2008-11-08T15:00:00Z,minute,2008-11-08,309,559,0,677,33961.0,played,1,3,,,0,0,,,0,,,559.0,West Ham United,Everton,West Ham,Everton,51359,2008-11-08,1 - 3
+51360,252,PL,Premier League,,,,12.0,,,2008-11-08T17:30:00Z,minute,2008-11-08,93,713,0,135,43451.0,played,3,0,,,2,0,,,0,,,93.0,Liverpool,West Bromwich Albion,Liverpool,West Brom,51360,2008-11-08,3 - 0
+51361,252,PL,Premier League,,,,12.0,,,2008-11-09T13:30:00Z,minute,2008-11-09,707,99,0,919,20670.0,played,0,2,,,0,1,,,0,,,99.0,Blackburn Rovers,Chelsea,Blackburn,Chelsea,51361,2008-11-09,0 - 2
+51362,252,PL,Premier League,,,,12.0,,,2008-11-09T15:00:00Z,minute,2008-11-09,213,710,0,299,36672.0,played,1,2,,,1,1,,,0,,,710.0,Aston Villa,Middlesbrough,Aston Villa,Middlesbrough,51362,2008-11-09,1 - 2
+51363,252,PL,Premier League,,,,12.0,,,2008-11-09T15:00:00Z,minute,2008-11-09,100,159,0,149,41893.0,played,1,2,,,1,1,,,0,,,159.0,Manchester City,Tottenham Hotspur,Man City,Tottenham,51363,2008-11-09,1 - 2
+51364,252,PL,Premier League,,,,,,,2008-11-09T16:00:00Z,minute,2008-11-09,712,207,0,918,24740.0,played,2,1,,,1,0,,,0,,,712.0,Fulham,Newcastle United,Fulham,Newcastle,51364,2008-11-09,2 - 1
+51365,252,PL,Premier League,,,,13.0,,,2008-11-15T12:45:00Z,minute,2008-11-15,709,93,0,915,24893.0,played,0,2,,,0,1,,,0,,,93.0,Bolton Wanderers,Liverpool,Bolton,Liverpool,51365,2008-11-15,0 - 2
+51366,252,PL,Premier League,,,,13.0,,,2008-11-15T15:00:00Z,minute,2008-11-15,82,213,0,129,60047.0,played,0,2,,,0,0,,,0,,,213.0,Arsenal,Aston Villa,Arsenal,Aston Villa,51366,2008-11-15,0 - 2
+51367,252,PL,Premier League,,,,13.0,,,2008-11-15T15:00:00Z,minute,2008-11-15,707,649,0,919,21798.0,played,1,2,,,1,0,,,0,,,649.0,Blackburn Rovers,Sunderland,Blackburn,Sunderland,51367,2008-11-15,1 - 2
+51368,252,PL,Premier League,,,,,,,2008-11-15T15:00:00Z,minute,2008-11-15,712,159,0,918,25139.0,played,2,1,,,1,0,,,0,,,712.0,Fulham,Tottenham Hotspur,Fulham,Tottenham,51368,2008-11-15,2 - 1
+51369,252,PL,Premier League,,,,,,,2008-11-15T15:00:00Z,minute,2008-11-15,133,721,0,188,75369.0,played,5,0,,,2,0,,,0,,,133.0,Manchester United,Stoke City,Man United,Stoke,51369,2008-11-15,5 - 0
+51370,252,PL,Premier League,,,,13.0,,,2008-11-15T15:00:00Z,minute,2008-11-15,207,717,0,293,47657.0,played,2,2,,,0,1,,,0,,,,Newcastle United,Wigan Athletic,Newcastle,Wigan,51370,2008-11-15,2 - 2
+51371,252,PL,Premier League,,,,13.0,,,2008-11-15T15:00:00Z,minute,2008-11-15,309,715,0,677,32328.0,played,0,0,,,0,0,,,0,,,,West Ham United,Portsmouth,West Ham,Portsmouth,51371,2008-11-15,0 - 0
+51372,252,PL,Premier League,,,,13.0,,,2008-11-15T17:30:00Z,minute,2008-11-15,713,99,0,922,26322.0,played,0,3,,,0,3,,,0,,,99.0,West Bromwich Albion,Chelsea,West Brom,Chelsea,51372,2008-11-15,0 - 3
+51373,252,PL,Premier League,,,,13.0,,,2008-11-16T13:30:00Z,minute,2008-11-16,559,710,0,661,31063.0,played,1,1,,,0,1,,,0,,,,Everton,Middlesbrough,Everton,Middlesbrough,51373,2008-11-16,1 - 1
+51374,252,PL,Premier League,,,,13.0,,,2008-11-16T16:00:00Z,minute,2008-11-16,545,100,0,933,24902.0,played,2,2,,,1,2,,,0,,,,Hull City,Manchester City,Hull,Man City,51374,2008-11-16,2 - 2
+51375,252,PL,Premier League,,,,14.0,,,2008-11-22T15:00:00Z,minute,2008-11-22,99,207,0,140,41660.0,played,0,0,,,0,0,,,0,,,,Chelsea,Newcastle United,Chelsea,Newcastle,51375,2008-11-22,0 - 0
+51376,252,PL,Premier League,,,,,,,2008-11-22T15:00:00Z,minute,2008-11-22,93,712,0,135,43589.0,played,0,0,,,0,0,,,0,,,,Liverpool,Fulham,Liverpool,Fulham,51376,2008-11-22,0 - 0
+51377,252,PL,Premier League,,,,14.0,,,2008-11-22T15:00:00Z,minute,2008-11-22,100,82,0,149,44878.0,played,3,0,,,1,0,,,0,,,100.0,Manchester City,Arsenal,Man City,Arsenal,51377,2008-11-22,3 - 0
+51378,252,PL,Premier League,,,,14.0,,,2008-11-22T15:00:00Z,minute,2008-11-22,710,709,0,914,24487.0,played,1,3,,,0,2,,,0,,,709.0,Middlesbrough,Bolton Wanderers,Middlesbrough,Bolton,51378,2008-11-22,1 - 3
+51379,252,PL,Premier League,,,,14.0,,,2008-11-22T15:00:00Z,minute,2008-11-22,715,545,0,924,20240.0,played,2,2,,,1,0,,,0,,,,Portsmouth,Hull City,Portsmouth,Hull,51379,2008-11-22,2 - 2
+51380,252,PL,Premier League,,,,14.0,,,2008-11-22T15:00:00Z,minute,2008-11-22,721,713,0,934,26613.0,played,1,0,,,0,0,,,0,,,721.0,Stoke City,West Bromwich Albion,Stoke,West Brom,51380,2008-11-22,1 - 0
+51381,252,PL,Premier League,,,,,,,2008-11-22T17:30:00Z,minute,2008-11-22,213,133,0,299,42585.0,played,0,0,,,0,0,,,0,,,,Aston Villa,Manchester United,Aston Villa,Man United,51381,2008-11-22,0 - 0
+51382,252,PL,Premier League,,,,14.0,,,2008-11-23T13:30:00Z,minute,2008-11-23,159,707,0,659,35903.0,played,1,0,,,1,0,,,0,,,159.0,Tottenham Hotspur,Blackburn Rovers,Tottenham,Blackburn,51382,2008-11-23,1 - 0
+51383,252,PL,Premier League,,,,14.0,,,2008-11-23T16:00:00Z,minute,2008-11-23,649,309,0,777,35222.0,played,0,1,,,0,1,,,0,,,309.0,Sunderland,West Ham United,Sunderland,West Ham,51383,2008-11-23,0 - 1
+51384,252,PL,Premier League,,,,14.0,,,2008-11-24T20:00:00Z,minute,2008-11-24,717,559,0,935,18344.0,played,1,0,,,0,0,,,0,,,717.0,Wigan Athletic,Everton,Wigan,Everton,51384,2008-11-24,1 - 0
+51385,252,PL,Premier League,,,,,,,2008-11-29T15:00:00Z,minute,2008-11-29,213,712,0,299,36625.0,played,0,0,,,0,0,,,0,,,,Aston Villa,Fulham,Aston Villa,Fulham,51385,2008-11-29,0 - 0
+51386,252,PL,Premier League,,,,15.0,,,2008-11-29T15:00:00Z,minute,2008-11-29,710,207,0,914,32160.0,played,0,0,,,0,0,,,0,,,,Middlesbrough,Newcastle United,Middlesbrough,Newcastle,51386,2008-11-29,0 - 0
+51387,252,PL,Premier League,,,,15.0,,,2008-11-29T15:00:00Z,minute,2008-11-29,721,545,0,934,27500.0,played,1,1,,,0,1,,,0,,,,Stoke City,Hull City,Stoke,Hull,51387,2008-11-29,1 - 1
+51388,252,PL,Premier League,,,,15.0,,,2008-11-29T15:00:00Z,minute,2008-11-29,649,709,0,777,35457.0,played,1,4,,,1,3,,,0,,,709.0,Sunderland,Bolton Wanderers,Sunderland,Bolton,51388,2008-11-29,1 - 4
+51389,252,PL,Premier League,,,,15.0,,,2008-11-29T15:00:00Z,minute,2008-11-29,717,713,0,935,17054.0,played,2,1,,,0,0,,,0,,,717.0,Wigan Athletic,West Bromwich Albion,Wigan,West Brom,51389,2008-11-29,2 - 1
+51390,252,PL,Premier League,,,,,,,2008-11-30T13:30:00Z,minute,2008-11-30,100,133,0,149,47320.0,played,0,1,,,0,1,,,0,,,133.0,Manchester City,Manchester United,Man City,Man United,51390,2008-11-30,0 - 1
+51391,252,PL,Premier League,,,,15.0,,,2008-11-30T15:00:00Z,minute,2008-11-30,715,707,0,924,18111.0,played,3,2,,,0,0,,,0,,,715.0,Portsmouth,Blackburn Rovers,Portsmouth,Blackburn,51391,2008-11-30,3 - 2
+51392,252,PL,Premier League,,,,15.0,,,2008-11-30T15:00:00Z,minute,2008-11-30,159,559,0,659,35742.0,played,0,1,,,0,0,,,0,,,559.0,Tottenham Hotspur,Everton,Tottenham,Everton,51392,2008-11-30,0 - 1
+51393,252,PL,Premier League,,,,15.0,,,2008-11-30T16:00:00Z,minute,2008-11-30,99,82,0,140,41760.0,played,1,2,,,1,0,,,0,,,82.0,Chelsea,Arsenal,Chelsea,Arsenal,51393,2008-11-30,1 - 2
+51394,252,PL,Premier League,,,,15.0,,,2008-12-01T20:00:00Z,minute,2008-12-01,93,309,0,135,41169.0,played,0,0,,,0,0,,,0,,,,Liverpool,West Ham United,Liverpool,West Ham,51394,2008-12-01,0 - 0
+51395,252,PL,Premier League,,,,,,,2008-12-06T12:45:00Z,minute,2008-12-06,712,100,0,918,24012.0,played,1,1,,,1,1,,,0,,,,Fulham,Manchester City,Fulham,Man City,51395,2008-12-06,1 - 1
+51396,252,PL,Premier League,,,,16.0,,,2008-12-06T15:00:00Z,minute,2008-12-06,82,717,0,129,59317.0,played,1,0,,,1,0,,,0,,,82.0,Arsenal,Wigan Athletic,Arsenal,Wigan,51396,2008-12-06,1 - 0
+51397,252,PL,Premier League,,,,16.0,,,2008-12-06T15:00:00Z,minute,2008-12-06,707,93,0,919,26920.0,played,1,3,,,0,0,,,0,,,93.0,Blackburn Rovers,Liverpool,Blackburn,Liverpool,51397,2008-12-06,1 - 3
+51398,252,PL,Premier League,,,,16.0,,,2008-12-06T15:00:00Z,minute,2008-12-06,709,99,0,915,22023.0,played,0,2,,,0,2,,,0,,,99.0,Bolton Wanderers,Chelsea,Bolton,Chelsea,51398,2008-12-06,0 - 2
+51399,252,PL,Premier League,,,,16.0,,,2008-12-06T15:00:00Z,minute,2008-12-06,545,710,0,933,24912.0,played,2,1,,,0,0,,,0,,,545.0,Hull City,Middlesbrough,Hull,Middlesbrough,51399,2008-12-06,2 - 1
+51400,252,PL,Premier League,,,,16.0,,,2008-12-06T15:00:00Z,minute,2008-12-06,207,721,0,293,47422.0,played,2,2,,,2,0,,,0,,,,Newcastle United,Stoke City,Newcastle,Stoke,51400,2008-12-06,2 - 2
+51401,252,PL,Premier League,,,,,,,2008-12-06T17:30:00Z,minute,2008-12-06,133,649,0,188,75400.0,played,1,0,,,0,0,,,0,,,133.0,Manchester United,Sunderland,Man United,Sunderland,51401,2008-12-06,1 - 0
+51402,252,PL,Premier League,,,,16.0,,,2008-12-07T15:00:00Z,minute,2008-12-07,713,715,0,922,24964.0,played,1,1,,,1,0,,,0,,,,West Bromwich Albion,Portsmouth,West Brom,Portsmouth,51402,2008-12-07,1 - 1
+51403,252,PL,Premier League,,,,16.0,,,2008-12-07T16:00:00Z,minute,2008-12-07,559,213,0,661,31922.0,played,2,3,,,1,1,,,0,,,213.0,Everton,Aston Villa,Everton,Aston Villa,51403,2008-12-07,2 - 3
+51404,252,PL,Premier League,,,,16.0,,,2008-12-08T20:00:00Z,minute,2008-12-08,309,159,0,677,34277.0,played,0,2,,,0,0,,,0,,,159.0,West Ham United,Tottenham Hotspur,West Ham,Tottenham,51404,2008-12-08,0 - 2
+51405,252,PL,Premier League,,,,17.0,,,2008-12-13T12:45:00Z,minute,2008-12-13,710,82,0,914,27320.0,played,1,1,,,1,1,,,0,,,,Middlesbrough,Arsenal,Middlesbrough,Arsenal,51405,2008-12-13,1 - 1
+51406,252,PL,Premier League,,,,17.0,,,2008-12-13T15:00:00Z,minute,2008-12-13,213,709,0,299,35134.0,played,4,2,,,2,1,,,0,,,213.0,Aston Villa,Bolton Wanderers,Aston Villa,Bolton,51406,2008-12-13,4 - 2
+51407,252,PL,Premier League,,,,17.0,,,2008-12-13T15:00:00Z,minute,2008-12-13,93,545,0,135,43835.0,played,2,2,,,2,2,,,0,,,,Liverpool,Hull City,Liverpool,Hull,51407,2008-12-13,2 - 2
+51408,252,PL,Premier League,,,,17.0,,,2008-12-13T15:00:00Z,minute,2008-12-13,100,559,0,149,41344.0,played,0,1,,,0,0,,,0,,,559.0,Manchester City,Everton,Man City,Everton,51408,2008-12-13,0 - 1
+51409,252,PL,Premier League,,,,,,,2008-12-13T15:00:00Z,minute,2008-12-13,721,712,0,934,25287.0,played,0,0,,,0,0,,,0,,,,Stoke City,Fulham,Stoke,Fulham,51409,2008-12-13,0 - 0
+51410,252,PL,Premier League,,,,17.0,,,2008-12-13T15:00:00Z,minute,2008-12-13,649,713,0,777,36280.0,played,4,0,,,3,0,,,0,,,649.0,Sunderland,West Bromwich Albion,Sunderland,West Brom,51410,2008-12-13,4 - 0
+51411,252,PL,Premier League,,,,17.0,,,2008-12-13T15:00:00Z,minute,2008-12-13,717,707,0,935,18003.0,played,3,0,,,2,0,,,0,,,717.0,Wigan Athletic,Blackburn Rovers,Wigan,Blackburn,51411,2008-12-13,3 - 0
+51412,252,PL,Premier League,,,,,,,2008-12-13T17:30:00Z,minute,2008-12-13,159,133,0,659,35882.0,played,0,0,,,0,0,,,0,,,,Tottenham Hotspur,Manchester United,Tottenham,Man United,51412,2008-12-13,0 - 0
+51413,252,PL,Premier League,,,,17.0,,,2008-12-14T13:30:00Z,minute,2008-12-14,715,207,0,924,19416.0,played,0,3,,,0,0,,,0,,,207.0,Portsmouth,Newcastle United,Portsmouth,Newcastle,51413,2008-12-14,0 - 3
+51414,252,PL,Premier League,,,,17.0,,,2008-12-14T16:00:00Z,minute,2008-12-14,99,309,0,140,41675.0,played,1,1,,,0,1,,,0,,,,Chelsea,West Ham United,Chelsea,West Ham,51414,2008-12-14,1 - 1
+51415,252,PL,Premier League,,,,18.0,,,2008-12-20T15:00:00Z,minute,2008-12-20,707,721,0,919,23004.0,played,3,0,,,3,0,,,0,,,707.0,Blackburn Rovers,Stoke City,Blackburn,Stoke,51415,2008-12-20,3 - 0
+51416,252,PL,Premier League,,,,18.0,,,2008-12-20T15:00:00Z,minute,2008-12-20,709,715,0,915,19884.0,played,2,1,,,2,1,,,0,,,709.0,Bolton Wanderers,Portsmouth,Bolton,Portsmouth,51416,2008-12-20,2 - 1
+51417,252,PL,Premier League,,,,,,,2008-12-20T15:00:00Z,minute,2008-12-20,712,710,0,918,23722.0,played,3,0,,,1,0,,,0,,,712.0,Fulham,Middlesbrough,Fulham,Middlesbrough,51417,2008-12-20,3 - 0
+51418,252,PL,Premier League,,,,18.0,,,2008-12-20T15:00:00Z,minute,2008-12-20,545,649,0,933,24917.0,played,1,4,,,1,1,,,0,,,649.0,Hull City,Sunderland,Hull,Sunderland,51418,2008-12-20,1 - 4
+51419,252,PL,Premier League,,,,18.0,,,2008-12-20T17:30:00Z,minute,2008-12-20,309,213,0,677,31353.0,played,0,1,,,0,0,,,0,,,213.0,West Ham United,Aston Villa,West Ham,Aston Villa,51419,2008-12-20,0 - 1
+51420,252,PL,Premier League,,,,18.0,,,2008-12-21T13:30:00Z,minute,2008-12-21,713,100,0,922,25010.0,played,2,1,,,0,0,,,0,,,713.0,West Bromwich Albion,Manchester City,West Brom,Man City,51420,2008-12-21,2 - 1
+51421,252,PL,Premier League,,,,18.0,,,2008-12-21T15:00:00Z,minute,2008-12-21,207,159,0,293,47982.0,played,2,1,,,1,1,,,0,,,207.0,Newcastle United,Tottenham Hotspur,Newcastle,Tottenham,51421,2008-12-21,2 - 1
+51422,252,PL,Premier League,,,,18.0,,,2008-12-21T16:00:00Z,minute,2008-12-21,82,93,0,129,60094.0,played,1,1,,,1,1,,,0,,,,Arsenal,Liverpool,Arsenal,Liverpool,51422,2008-12-21,1 - 1
+51423,252,PL,Premier League,,,,18.0,,,2008-12-22T20:00:00Z,minute,2008-12-22,559,99,0,661,35655.0,played,0,0,,,0,0,,,0,,,,Everton,Chelsea,Everton,Chelsea,51423,2008-12-22,0 - 0
+51424,252,PL,Premier League,,,,,,,2008-12-26T12:45:00Z,minute,2008-12-26,721,133,0,934,27500.0,played,0,1,,,0,0,,,0,,,133.0,Stoke City,Manchester United,Stoke,Man United,51424,2008-12-26,0 - 1
+51425,252,PL,Premier League,,,,19.0,,,2008-12-26T13:00:00Z,minute,2008-12-26,99,713,0,140,43417.0,played,2,0,,,2,0,,,0,,,99.0,Chelsea,West Bromwich Albion,Chelsea,West Brom,51425,2008-12-26,2 - 0
+51426,252,PL,Premier League,,,,19.0,,,2008-12-26T13:00:00Z,minute,2008-12-26,715,309,0,924,20102.0,played,1,4,,,1,1,,,0,,,309.0,Portsmouth,West Ham United,Portsmouth,West Ham,51426,2008-12-26,1 - 4
+51427,252,PL,Premier League,,,,,,,2008-12-26T13:00:00Z,minute,2008-12-26,159,712,0,659,35866.0,played,0,0,,,0,0,,,0,,,,Tottenham Hotspur,Fulham,Tottenham,Fulham,51427,2008-12-26,0 - 0
+51428,252,PL,Premier League,,,,19.0,,,2008-12-26T15:00:00Z,minute,2008-12-26,93,709,0,135,43548.0,played,3,0,,,1,0,,,0,,,93.0,Liverpool,Bolton Wanderers,Liverpool,Bolton,51428,2008-12-26,3 - 0
+51429,252,PL,Premier League,,,,19.0,,,2008-12-26T15:00:00Z,minute,2008-12-26,100,545,0,149,45196.0,played,5,1,,,4,0,,,0,,,100.0,Manchester City,Hull City,Man City,Hull,51429,2008-12-26,5 - 1
+51430,252,PL,Premier League,,,,19.0,,,2008-12-26T15:00:00Z,minute,2008-12-26,710,559,0,914,30253.0,played,0,1,,,0,0,,,0,,,559.0,Middlesbrough,Everton,Middlesbrough,Everton,51430,2008-12-26,0 - 1
+51431,252,PL,Premier League,,,,19.0,,,2008-12-26T15:00:00Z,minute,2008-12-26,649,707,0,777,44680.0,played,0,0,,,0,0,,,0,,,,Sunderland,Blackburn Rovers,Sunderland,Blackburn,51431,2008-12-26,0 - 0
+51432,252,PL,Premier League,,,,,,,2008-12-26T15:00:00Z,minute,2008-12-26,717,207,0,935,20266.0,played,2,1,,,1,0,,,0,,,717.0,Wigan Athletic,Newcastle United,Wigan,Newcastle,51432,2008-12-26,2 - 1
+51433,252,PL,Premier League,,,,19.0,,,2008-12-26T17:15:00Z,minute,2008-12-26,213,82,0,299,42585.0,played,2,2,,,0,1,,,0,,,,Aston Villa,Arsenal,Aston Villa,Arsenal,51433,2008-12-26,2 - 2
+51434,252,PL,Premier League,,,,20.0,,,2008-12-28T12:00:00Z,minute,2008-12-28,207,93,0,293,52114.0,played,1,5,,,1,2,,,0,,,93.0,Newcastle United,Liverpool,Newcastle,Liverpool,51434,2008-12-28,1 - 5
+51435,252,PL,Premier League,,,,20.0,,,2008-12-28T14:00:00Z,minute,2008-12-28,82,715,0,129,60092.0,played,1,0,,,0,0,,,0,,,82.0,Arsenal,Portsmouth,Arsenal,Portsmouth,51435,2008-12-28,1 - 0
+51436,252,PL,Premier League,,,,,,,2008-12-28T14:00:00Z,minute,2008-12-28,709,717,0,915,23726.0,played,0,1,,,0,1,,,0,,,717.0,Bolton Wanderers,Wigan Athletic,Bolton,Wigan,51436,2008-12-28,0 - 1
+51437,252,PL,Premier League,,,,20.0,,,2008-12-28T14:00:00Z,minute,2008-12-28,559,649,0,661,39146.0,played,3,0,,,2,0,,,0,,,559.0,Everton,Sunderland,Everton,Sunderland,51437,2008-12-28,3 - 0
+51438,252,PL,Premier League,,,,,,,2008-12-28T14:00:00Z,minute,2008-12-28,712,99,0,918,25462.0,played,2,2,,,1,0,,,0,,,,Fulham,Chelsea,Fulham,Chelsea,51438,2008-12-28,2 - 2
+51439,252,PL,Premier League,,,,20.0,,,2008-12-28T14:00:00Z,minute,2008-12-28,713,159,0,922,26344.0,played,2,0,,,0,0,,,0,,,713.0,West Bromwich Albion,Tottenham Hotspur,West Brom,Tottenham,51439,2008-12-28,2 - 0
+51440,252,PL,Premier League,,,,20.0,,,2008-12-28T14:00:00Z,minute,2008-12-28,309,721,0,677,34477.0,played,2,1,,,0,1,,,0,,,309.0,West Ham United,Stoke City,West Ham,Stoke,51440,2008-12-28,2 - 1
+51441,252,PL,Premier League,,,,20.0,,,2008-12-28T16:15:00Z,minute,2008-12-28,707,100,0,919,25200.0,played,2,2,,,1,0,,,0,,,,Blackburn Rovers,Manchester City,Blackburn,Man City,51441,2008-12-28,2 - 2
+51442,252,PL,Premier League,,,,,,,2008-12-29T20:00:00Z,minute,2008-12-29,133,710,0,188,75294.0,played,1,0,,,0,0,,,0,,,133.0,Manchester United,Middlesbrough,Man United,Middlesbrough,51442,2008-12-29,1 - 0
+51443,252,PL,Premier League,,,,20.0,,,2008-12-30T20:00:00Z,minute,2008-12-30,545,213,0,933,24727.0,played,0,1,,,0,0,,,0,,,213.0,Hull City,Aston Villa,Hull,Aston Villa,51443,2008-12-30,0 - 1
+51444,252,PL,Premier League,,,,21.0,,,2009-01-10T12:45:00Z,minute,2009-01-10,213,713,0,299,41757.0,played,2,1,,,2,0,,,0,,,213.0,Aston Villa,West Bromwich Albion,Aston Villa,West Brom,51444,2009-01-10,2 - 1
+51445,252,PL,Premier League,,,,21.0,,,2009-01-10T15:00:00Z,minute,2009-01-10,82,709,0,129,60068.0,played,1,0,,,0,0,,,0,,,82.0,Arsenal,Bolton Wanderers,Arsenal,Bolton,51445,2009-01-10,1 - 0
+51446,252,PL,Premier League,,,,21.0,,,2009-01-10T15:00:00Z,minute,2009-01-10,559,545,0,661,37527.0,played,2,0,,,2,0,,,0,,,559.0,Everton,Hull City,Everton,Hull,51446,2009-01-10,2 - 0
+51447,252,PL,Premier League,,,,21.0,,,2009-01-10T15:00:00Z,minute,2009-01-10,710,649,0,914,29310.0,played,1,1,,,1,0,,,0,,,,Middlesbrough,Sunderland,Middlesbrough,Sunderland,51447,2009-01-10,1 - 1
+51448,252,PL,Premier League,,,,21.0,,,2009-01-10T15:00:00Z,minute,2009-01-10,207,309,0,293,47571.0,played,2,2,,,1,1,,,0,,,,Newcastle United,West Ham United,Newcastle,West Ham,51448,2009-01-10,2 - 2
+51449,252,PL,Premier League,,,,21.0,,,2009-01-10T17:30:00Z,minute,2009-01-10,721,93,0,934,27500.0,played,0,0,,,0,0,,,0,,,,Stoke City,Liverpool,Stoke,Liverpool,51449,2009-01-10,0 - 0
+51450,252,PL,Premier League,,,,,,,2009-01-11T13:30:00Z,minute,2009-01-11,717,159,0,935,17500.0,played,1,0,,,0,0,,,0,,,717.0,Wigan Athletic,Tottenham Hotspur,Wigan,Tottenham,51450,2009-01-11,1 - 0
+51451,252,PL,Premier League,,,,,,,2009-01-11T16:00:00Z,minute,2009-01-11,133,99,0,188,75455.0,played,3,0,,,1,0,,,0,,,133.0,Manchester United,Chelsea,Man United,Chelsea,51451,2009-01-11,3 - 0
+51452,252,PL,Premier League,,,,,,,2009-01-14T20:00:00Z,minute,2009-01-14,133,717,0,188,73917.0,played,1,0,,,1,0,,,0,,,133.0,Manchester United,Wigan Athletic,Man United,Wigan,51452,2009-01-14,1 - 0
+51453,252,PL,Premier League,,,,,,,2009-01-17T15:00:00Z,minute,2009-01-17,707,207,0,919,25583.0,played,3,0,,,0,0,,,0,,,707.0,Blackburn Rovers,Newcastle United,Blackburn,Newcastle,51453,2009-01-17,3 - 0
+51454,252,PL,Premier League,,,,,,,2009-01-17T15:00:00Z,minute,2009-01-17,709,133,0,915,26021.0,played,0,1,,,0,0,,,0,,,133.0,Bolton Wanderers,Manchester United,Bolton,Man United,51454,2009-01-17,0 - 1
+51455,252,PL,Premier League,,,,22.0,,,2009-01-17T15:00:00Z,minute,2009-01-17,99,721,0,140,41788.0,played,2,1,,,0,0,,,0,,,99.0,Chelsea,Stoke City,Chelsea,Stoke,51455,2009-01-17,2 - 1
+51456,252,PL,Premier League,,,,,,,2009-01-17T15:00:00Z,minute,2009-01-17,100,717,0,149,41262.0,played,1,0,,,0,0,,,0,,,100.0,Manchester City,Wigan Athletic,Man City,Wigan,51456,2009-01-17,1 - 0
+51457,252,PL,Premier League,,,,22.0,,,2009-01-17T15:00:00Z,minute,2009-01-17,649,213,0,777,40350.0,played,1,2,,,1,0,,,0,,,213.0,Sunderland,Aston Villa,Sunderland,Aston Villa,51457,2009-01-17,1 - 2
+51458,252,PL,Premier League,,,,22.0,,,2009-01-17T15:00:00Z,minute,2009-01-17,713,710,0,922,25557.0,played,3,0,,,1,0,,,0,,,713.0,West Bromwich Albion,Middlesbrough,West Brom,Middlesbrough,51458,2009-01-17,3 - 0
+51459,252,PL,Premier League,,,,22.0,,,2009-01-17T17:30:00Z,minute,2009-01-17,545,82,0,933,24924.0,played,1,3,,,0,1,,,0,,,82.0,Hull City,Arsenal,Hull,Arsenal,51459,2009-01-17,1 - 3
+51460,252,PL,Premier League,,,,,,,2009-01-18T13:30:00Z,minute,2009-01-18,309,712,0,677,31818.0,played,3,1,,,1,1,,,0,,,309.0,West Ham United,Fulham,West Ham,Fulham,51460,2009-01-18,3 - 1
+51461,252,PL,Premier League,,,,,,,2009-01-18T16:00:00Z,minute,2009-01-18,159,715,0,659,36011.0,played,1,1,,,0,0,,,0,,,,Tottenham Hotspur,Portsmouth,Tottenham,Portsmouth,51461,2009-01-18,1 - 1
+51462,252,PL,Premier League,,,,22.0,,,2009-01-19T20:00:00Z,minute,2009-01-19,93,559,0,135,44382.0,played,1,1,,,0,0,,,0,,,,Liverpool,Everton,Liverpool,Everton,51462,2009-01-19,1 - 1
+51463,252,PL,Premier League,,,,,,,2009-01-27T19:45:00Z,minute,2009-01-27,649,712,0,777,36539.0,played,1,0,,,0,0,,,0,,,649.0,Sunderland,Fulham,Sunderland,Fulham,51463,2009-01-27,1 - 0
+51464,252,PL,Premier League,,,,,,,2009-01-27T19:45:00Z,minute,2009-01-27,713,133,0,922,26105.0,played,0,5,,,0,2,,,0,,,133.0,West Bromwich Albion,Manchester United,West Brom,Man United,51464,2009-01-27,0 - 5
+51465,252,PL,Premier League,,,,,,,2009-01-27T20:00:00Z,minute,2009-01-27,715,213,0,924,19073.0,played,0,1,,,0,1,,,0,,,213.0,Portsmouth,Aston Villa,Portsmouth,Aston Villa,51465,2009-01-27,0 - 1
+51466,252,PL,Premier League,,,,23.0,,,2009-01-27T20:00:00Z,minute,2009-01-27,159,721,0,659,36072.0,played,3,1,,,3,0,,,0,,,159.0,Tottenham Hotspur,Stoke City,Tottenham,Stoke,51466,2009-01-27,3 - 1
+51467,252,PL,Premier League,,,,23.0,,,2009-01-28T19:45:00Z,minute,2009-01-28,717,93,0,935,21237.0,played,1,1,,,0,1,,,0,,,,Wigan Athletic,Liverpool,Wigan,Liverpool,51467,2009-01-28,1 - 1
+51468,252,PL,Premier League,,,,23.0,,,2009-01-28T19:45:00Z,minute,2009-01-28,99,710,0,140,40280.0,played,2,0,,,0,0,,,0,,,99.0,Chelsea,Middlesbrough,Chelsea,Middlesbrough,51468,2009-01-28,2 - 0
+51469,252,PL,Premier League,,,,,,,2009-01-28T19:45:00Z,minute,2009-01-28,100,207,0,149,42280.0,played,2,1,,,1,0,,,0,,,100.0,Manchester City,Newcastle United,Man City,Newcastle,51469,2009-01-28,2 - 1
+51470,252,PL,Premier League,,,,23.0,,,2009-01-28T20:00:00Z,minute,2009-01-28,309,545,0,677,34340.0,played,2,0,,,1,0,,,0,,,309.0,West Ham United,Hull City,West Ham,Hull,51470,2009-01-28,2 - 0
+51471,252,PL,Premier League,,,,,,,2009-01-28T20:00:00Z,minute,2009-01-28,707,709,0,919,25205.0,played,2,2,,,0,2,,,0,,,,Blackburn Rovers,Bolton Wanderers,Blackburn,Bolton,51471,2009-01-28,2 - 2
+51472,252,PL,Premier League,,,,23.0,,,2009-01-28T20:00:00Z,minute,2009-01-28,559,82,0,661,37097.0,played,1,1,,,0,0,,,0,,,,Everton,Arsenal,Everton,Arsenal,51472,2009-01-28,1 - 1
+51473,252,PL,Premier League,,,,,,,2009-01-31T12:45:00Z,minute,2009-01-31,721,100,0,934,27236.0,played,1,0,,,1,0,,,0,,,721.0,Stoke City,Manchester City,Stoke,Man City,51473,2009-01-31,1 - 0
+51474,252,PL,Premier League,,,,24.0,,,2009-01-31T15:00:00Z,minute,2009-01-31,82,309,0,129,60109.0,played,0,0,,,0,0,,,0,,,,Arsenal,West Ham United,Arsenal,West Ham,51474,2009-01-31,0 - 0
+51475,252,PL,Premier League,,,,24.0,,,2009-01-31T15:00:00Z,minute,2009-01-31,213,717,0,299,41766.0,played,0,0,,,0,0,,,0,,,,Aston Villa,Wigan Athletic,Aston Villa,Wigan,51475,2009-01-31,0 - 0
+51476,252,PL,Premier League,,,,24.0,,,2009-01-31T15:00:00Z,minute,2009-01-31,709,159,0,915,21575.0,played,3,2,,,1,0,,,0,,,709.0,Bolton Wanderers,Tottenham Hotspur,Bolton,Tottenham,51476,2009-01-31,3 - 2
+51477,252,PL,Premier League,,,,,,,2009-01-31T15:00:00Z,minute,2009-01-31,712,715,0,918,23722.0,played,3,1,,,1,0,,,0,,,712.0,Fulham,Portsmouth,Fulham,Portsmouth,51477,2009-01-31,3 - 1
+51478,252,PL,Premier League,,,,24.0,,,2009-01-31T15:00:00Z,minute,2009-01-31,545,713,0,933,24879.0,played,2,2,,,1,0,,,0,,,,Hull City,West Bromwich Albion,Hull,West Brom,51478,2009-01-31,2 - 2
+51479,252,PL,Premier League,,,,,,,2009-01-31T15:00:00Z,minute,2009-01-31,710,707,0,914,24303.0,played,0,0,,,0,0,,,0,,,,Middlesbrough,Blackburn Rovers,Middlesbrough,Blackburn,51479,2009-01-31,0 - 0
+51480,252,PL,Premier League,,,,,,,2009-01-31T17:30:00Z,minute,2009-01-31,133,559,0,188,75399.0,played,1,0,,,1,0,,,0,,,133.0,Manchester United,Everton,Man United,Everton,51480,2009-01-31,1 - 0
+51481,252,PL,Premier League,,,,24.0,,,2009-02-01T13:30:00Z,minute,2009-02-01,207,649,0,293,52084.0,played,1,1,,,0,1,,,0,,,,Newcastle United,Sunderland,Newcastle,Sunderland,51481,2009-02-01,1 - 1
+51482,252,PL,Premier League,,,,24.0,,,2009-02-01T16:00:00Z,minute,2009-02-01,93,99,0,135,44174.0,played,2,0,,,0,0,,,0,,,93.0,Liverpool,Chelsea,Liverpool,Chelsea,51482,2009-02-01,2 - 0
+51483,252,PL,Premier League,,,,,,,2009-02-07T12:45:00Z,minute,2009-02-07,100,710,0,149,40588.0,played,1,0,,,0,0,,,0,,,100.0,Manchester City,Middlesbrough,Man City,Middlesbrough,51483,2009-02-07,1 - 0
+51484,252,PL,Premier League,,,,,,,2009-02-07T15:00:00Z,minute,2009-02-07,707,213,0,919,24267.0,played,0,2,,,0,1,,,0,,,213.0,Blackburn Rovers,Aston Villa,Blackburn,Aston Villa,51484,2009-02-07,0 - 2
+51485,252,PL,Premier League,,,,25.0,,,2009-02-07T15:00:00Z,minute,2009-02-07,99,545,0,140,41802.0,played,0,0,,,0,0,,,0,,,,Chelsea,Hull City,Chelsea,Hull,51485,2009-02-07,0 - 0
+51486,252,PL,Premier League,,,,25.0,,,2009-02-07T15:00:00Z,minute,2009-02-07,559,709,0,661,33791.0,played,3,0,,,1,0,,,0,,,559.0,Everton,Bolton Wanderers,Everton,Bolton,51486,2009-02-07,3 - 0
+51487,252,PL,Premier League,,,,25.0,,,2009-02-07T15:00:00Z,minute,2009-02-07,649,721,0,777,38350.0,played,2,0,,,0,0,,,0,,,649.0,Sunderland,Stoke City,Sunderland,Stoke,51487,2009-02-07,2 - 0
+51488,252,PL,Premier League,,,,25.0,,,2009-02-07T15:00:00Z,minute,2009-02-07,713,207,0,922,25817.0,played,2,3,,,1,3,,,0,,,207.0,West Bromwich Albion,Newcastle United,West Brom,Newcastle,51488,2009-02-07,2 - 3
+51489,252,PL,Premier League,,,,,,,2009-02-07T15:00:00Z,minute,2009-02-07,717,712,0,935,16499.0,played,0,0,,,0,0,,,0,,,,Wigan Athletic,Fulham,Wigan,Fulham,51489,2009-02-07,0 - 0
+51490,252,PL,Premier League,,,,,,,2009-02-07T17:30:00Z,minute,2009-02-07,715,93,0,924,20524.0,played,2,3,,,0,0,,,0,,,93.0,Portsmouth,Liverpool,Portsmouth,Liverpool,51490,2009-02-07,2 - 3
+51491,252,PL,Premier League,,,,25.0,,,2009-02-08T13:30:00Z,minute,2009-02-08,159,82,0,659,36021.0,played,0,0,,,0,0,,,0,,,,Tottenham Hotspur,Arsenal,Tottenham,Arsenal,51491,2009-02-08,0 - 0
+51492,252,PL,Premier League,,,,,,,2009-02-08T16:00:00Z,minute,2009-02-08,309,133,0,677,34958.0,played,0,1,,,0,0,,,0,,,133.0,West Ham United,Manchester United,West Ham,Man United,51492,2009-02-08,0 - 1
+51493,252,PL,Premier League,,,,25.0,,,2009-02-14T15:00:00Z,minute,2009-02-14,715,100,0,924,20018.0,played,2,0,,,0,0,,,0,,,715.0,Portsmouth,Manchester City,Portsmouth,Man City,51493,2009-02-14,2 - 0
+51494,252,PL,Premier League,,,,,,,2009-02-18T20:00:00Z,minute,2009-02-18,133,712,0,188,75437.0,played,3,0,,,2,0,,,0,,,133.0,Manchester United,Fulham,Man United,Fulham,51494,2009-02-18,3 - 0
+51495,252,PL,Premier League,,,,26.0,,,2009-02-21T12:45:00Z,minute,2009-02-21,213,99,0,299,42585.0,played,0,1,,,0,1,,,0,,,99.0,Aston Villa,Chelsea,Aston Villa,Chelsea,51495,2009-02-21,0 - 1
+51496,252,PL,Premier League,,,,26.0,,,2009-02-21T15:00:00Z,minute,2009-02-21,82,649,0,129,60104.0,played,0,0,,,0,0,,,0,,,,Arsenal,Sunderland,Arsenal,Sunderland,51496,2009-02-21,0 - 0
+51497,252,PL,Premier League,,,,26.0,,,2009-02-21T15:00:00Z,minute,2009-02-21,709,309,0,915,21245.0,played,2,1,,,2,0,,,0,,,709.0,Bolton Wanderers,West Ham United,Bolton,West Ham,51497,2009-02-21,2 - 1
+51498,252,PL,Premier League,,,,26.0,,,2009-02-21T15:00:00Z,minute,2009-02-21,710,717,0,914,24020.0,played,0,0,,,0,0,,,0,,,,Middlesbrough,Wigan Athletic,Middlesbrough,Wigan,51498,2009-02-21,0 - 0
+51499,252,PL,Premier League,,,,26.0,,,2009-02-21T15:00:00Z,minute,2009-02-21,721,715,0,934,,played,2,2,,,0,0,,,0,,,,Stoke City,Portsmouth,Stoke,Portsmouth,51499,2009-02-21,2 - 2
+51500,252,PL,Premier League,,,,,,,2009-02-21T17:30:00Z,minute,2009-02-21,133,707,0,188,75000.0,played,2,1,,,1,1,,,0,,,133.0,Manchester United,Blackburn Rovers,Man United,Blackburn,51500,2009-02-21,2 - 1
+51501,252,PL,Premier League,,,,,,,2009-02-22T13:30:00Z,minute,2009-02-22,712,713,0,918,22394.0,played,2,0,,,0,0,,,0,,,712.0,Fulham,West Bromwich Albion,Fulham,West Brom,51501,2009-02-22,2 - 0
+51502,252,PL,Premier League,,,,26.0,,,2009-02-22T15:00:00Z,minute,2009-02-22,93,100,0,135,44259.0,played,1,1,,,0,0,,,0,,,,Liverpool,Manchester City,Liverpool,Man City,51502,2009-02-22,1 - 1
+51503,252,PL,Premier League,,,,26.0,,,2009-02-22T16:00:00Z,minute,2009-02-22,207,559,0,293,47683.0,played,0,0,,,0,0,,,0,,,,Newcastle United,Everton,Newcastle,Everton,51503,2009-02-22,0 - 0
+51504,252,PL,Premier League,,,,26.0,,,2009-02-23T20:00:00Z,minute,2009-02-23,545,159,0,933,24742.0,played,1,2,,,1,1,,,0,,,159.0,Hull City,Tottenham Hotspur,Hull,Tottenham,51504,2009-02-23,1 - 2
+51505,252,PL,Premier League,,,,27.0,,,2009-02-28T12:45:00Z,minute,2009-02-28,559,713,0,661,33898.0,played,2,0,,,1,0,,,0,,,559.0,Everton,West Bromwich Albion,Everton,West Brom,51505,2009-02-28,2 - 0
+51506,252,PL,Premier League,,,,,,,2009-02-28T15:00:00Z,minute,2009-02-28,82,712,0,129,60102.0,played,0,0,,,0,0,,,0,,,,Arsenal,Fulham,Arsenal,Fulham,51506,2009-02-28,0 - 0
+51507,252,PL,Premier League,,,,27.0,,,2009-02-28T15:00:00Z,minute,2009-02-28,99,717,0,140,40714.0,played,2,1,,,1,0,,,0,,,99.0,Chelsea,Wigan Athletic,Chelsea,Wigan,51507,2009-02-28,2 - 1
+51508,252,PL,Premier League,,,,27.0,,,2009-02-28T15:00:00Z,minute,2009-02-28,710,93,0,914,33724.0,played,2,0,,,1,0,,,0,,,710.0,Middlesbrough,Liverpool,Middlesbrough,Liverpool,51508,2009-02-28,2 - 0
+51509,252,PL,Premier League,,,,,,,2009-03-01T12:30:00Z,minute,2009-03-01,545,707,0,933,24612.0,played,1,2,,,0,2,,,0,,,707.0,Hull City,Blackburn Rovers,Hull,Blackburn,51509,2009-03-01,1 - 2
+51510,252,PL,Premier League,,,,27.0,,,2009-03-01T12:30:00Z,minute,2009-03-01,309,100,0,677,34562.0,played,1,0,,,0,0,,,0,,,309.0,West Ham United,Manchester City,West Ham,Man City,51510,2009-03-01,1 - 0
+51511,252,PL,Premier League,,,,27.0,,,2009-03-01T13:00:00Z,minute,2009-03-01,709,207,0,915,20763.0,played,1,0,,,0,0,,,0,,,709.0,Bolton Wanderers,Newcastle United,Bolton,Newcastle,51511,2009-03-01,1 - 0
+51512,252,PL,Premier League,,,,27.0,,,2009-03-01T15:00:00Z,minute,2009-03-01,213,721,0,299,39641.0,played,2,2,,,1,0,,,0,,,,Aston Villa,Stoke City,Aston Villa,Stoke,51512,2009-03-01,2 - 2
+51513,252,PL,Premier League,,,,,,,2009-03-03T19:45:00Z,minute,2009-03-03,715,99,0,924,20326.0,played,0,1,,,0,0,,,0,,,99.0,Portsmouth,Chelsea,Portsmouth,Chelsea,51513,2009-03-03,0 - 1
+51514,252,PL,Premier League,,,,28.0,,,2009-03-03T19:45:00Z,minute,2009-03-03,713,82,0,922,26244.0,played,1,3,,,1,3,,,0,,,82.0,West Bromwich Albion,Arsenal,West Brom,Arsenal,51514,2009-03-03,1 - 3
+51515,252,PL,Premier League,,,,,,,2009-03-03T20:00:00Z,minute,2009-03-03,93,649,0,135,41587.0,played,2,0,,,0,0,,,0,,,93.0,Liverpool,Sunderland,Liverpool,Sunderland,51515,2009-03-03,2 - 0
+51516,252,PL,Premier League,,,,28.0,,,2009-03-04T19:45:00Z,minute,2009-03-04,721,709,0,934,26319.0,played,2,0,,,1,0,,,0,,,721.0,Stoke City,Bolton Wanderers,Stoke,Bolton,51516,2009-03-04,2 - 0
+51517,252,PL,Premier League,,,,28.0,,,2009-03-04T19:45:00Z,minute,2009-03-04,717,309,0,935,14169.0,played,0,1,,,0,1,,,0,,,309.0,Wigan Athletic,West Ham United,Wigan,West Ham,51517,2009-03-04,0 - 1
+51518,252,PL,Premier League,,,,28.0,,,2009-03-04T19:45:00Z,minute,2009-03-04,100,213,0,149,40137.0,played,2,0,,,1,0,,,0,,,100.0,Manchester City,Aston Villa,Man City,Aston Villa,51518,2009-03-04,2 - 0
+51519,252,PL,Premier League,,,,,,,2009-03-04T19:45:00Z,minute,2009-03-04,207,133,0,293,51636.0,played,1,2,,,1,1,,,0,,,133.0,Newcastle United,Manchester United,Newcastle,Man United,51519,2009-03-04,1 - 2
+51520,252,PL,Premier League,,,,,,,2009-03-04T20:00:00Z,minute,2009-03-04,159,710,0,659,35761.0,played,4,0,,,3,0,,,0,,,159.0,Tottenham Hotspur,Middlesbrough,Tottenham,Middlesbrough,51520,2009-03-04,4 - 0
+51521,252,PL,Premier League,,,,,,,2009-03-04T20:00:00Z,minute,2009-03-04,707,559,0,919,21445.0,played,0,0,,,0,0,,,0,,,,Blackburn Rovers,Everton,Blackburn,Everton,51521,2009-03-04,0 - 0
+51522,252,PL,Premier League,,,,,,,2009-03-04T20:00:00Z,minute,2009-03-04,712,545,0,918,23051.0,played,0,1,,,0,0,,,0,,,545.0,Fulham,Hull City,Fulham,Hull,51522,2009-03-04,0 - 1
+51523,252,PL,Premier League,,,,28.0,,,2009-03-07T15:00:00Z,minute,2009-03-07,649,159,0,777,37894.0,played,1,1,,,1,0,,,0,,,,Sunderland,Tottenham Hotspur,Sunderland,Tottenham,51523,2009-03-07,1 - 1
+51524,252,PL,Premier League,,,,28.0,,,2009-03-11T20:00:00Z,minute,2009-03-11,712,707,0,918,22259.0,played,1,2,,,1,0,,,0,,,707.0,Fulham,Blackburn Rovers,Fulham,Blackburn,51524,2009-03-11,1 - 2
+51525,252,PL,Premier League,,,,,,,2009-03-14T12:45:00Z,minute,2009-03-14,133,93,0,188,75569.0,played,1,4,,,1,2,,,0,,,93.0,Manchester United,Liverpool,Man United,Liverpool,51525,2009-03-14,1 - 4
+51526,252,PL,Premier League,,,,29.0,,,2009-03-14T15:00:00Z,minute,2009-03-14,82,707,0,129,60091.0,played,4,0,,,1,0,,,0,,,82.0,Arsenal,Blackburn Rovers,Arsenal,Blackburn,51526,2009-03-14,4 - 0
+51527,252,PL,Premier League,,,,29.0,,,2009-03-14T15:00:00Z,minute,2009-03-14,709,712,0,915,22117.0,played,1,3,,,1,1,,,0,,,712.0,Bolton Wanderers,Fulham,Bolton,Fulham,51527,2009-03-14,1 - 3
+51528,252,PL,Premier League,,,,29.0,,,2009-03-14T15:00:00Z,minute,2009-03-14,559,721,0,661,36396.0,played,3,1,,,2,0,,,0,,,559.0,Everton,Stoke City,Everton,Stoke,51528,2009-03-14,3 - 1
+51529,252,PL,Premier League,,,,29.0,,,2009-03-14T15:00:00Z,minute,2009-03-14,545,207,0,933,24914.0,played,1,1,,,1,1,,,0,,,,Hull City,Newcastle United,Hull,Newcastle,51529,2009-03-14,1 - 1
+51530,252,PL,Premier League,,,,,,,2009-03-14T15:00:00Z,minute,2009-03-14,710,715,0,914,24281.0,played,1,1,,,0,1,,,0,,,,Middlesbrough,Portsmouth,Middlesbrough,Portsmouth,51530,2009-03-14,1 - 1
+51531,252,PL,Premier League,,,,29.0,,,2009-03-14T15:00:00Z,minute,2009-03-14,649,717,0,777,39266.0,played,1,2,,,1,2,,,0,,,717.0,Sunderland,Wigan Athletic,Sunderland,Wigan,51531,2009-03-14,1 - 2
+51532,252,PL,Premier League,,,,29.0,,,2009-03-15T13:30:00Z,minute,2009-03-15,99,100,0,140,41810.0,played,1,0,,,1,0,,,0,,,99.0,Chelsea,Manchester City,Chelsea,Man City,51532,2009-03-15,1 - 0
+51533,252,PL,Premier League,,,,29.0,,,2009-03-15T16:00:00Z,minute,2009-03-15,213,159,0,299,41205.0,played,1,2,,,0,1,,,0,,,159.0,Aston Villa,Tottenham Hotspur,Aston Villa,Tottenham,51533,2009-03-15,1 - 2
+51534,252,PL,Premier League,,,,29.0,,,2009-03-16T20:00:00Z,minute,2009-03-16,309,713,0,677,40842.0,played,0,0,,,0,0,,,0,,,,West Ham United,West Bromwich Albion,West Ham,West Brom,51534,2009-03-16,0 - 0
+51535,252,PL,Premier League,,,,,,,2009-03-21T12:45:00Z,minute,2009-03-21,715,559,0,924,20388.0,played,2,1,,,1,1,,,0,,,715.0,Portsmouth,Everton,Portsmouth,Everton,51535,2009-03-21,2 - 1
+51536,252,PL,Premier League,,,,30.0,,,2009-03-21T15:00:00Z,minute,2009-03-21,707,309,0,919,21672.0,played,1,1,,,0,1,,,0,,,,Blackburn Rovers,West Ham United,Blackburn,West Ham,51536,2009-03-21,1 - 1
+51537,252,PL,Premier League,,,,,,,2009-03-21T15:00:00Z,minute,2009-03-21,712,133,0,918,25652.0,played,2,0,,,1,0,,,0,,,712.0,Fulham,Manchester United,Fulham,Man United,51537,2009-03-21,2 - 0
+51538,252,PL,Premier League,,,,30.0,,,2009-03-21T15:00:00Z,minute,2009-03-21,721,710,0,934,26442.0,played,1,0,,,0,0,,,0,,,721.0,Stoke City,Middlesbrough,Stoke,Middlesbrough,51538,2009-03-21,1 - 0
+51539,252,PL,Premier League,,,,30.0,,,2009-03-21T15:00:00Z,minute,2009-03-21,159,99,0,659,36034.0,played,1,0,,,0,0,,,0,,,159.0,Tottenham Hotspur,Chelsea,Tottenham,Chelsea,51539,2009-03-21,1 - 0
+51540,252,PL,Premier League,,,,30.0,,,2009-03-21T15:00:00Z,minute,2009-03-21,713,709,0,922,25530.0,played,1,1,,,0,0,,,0,,,,West Bromwich Albion,Bolton Wanderers,West Brom,Bolton,51540,2009-03-21,1 - 1
+51541,252,PL,Premier League,,,,30.0,,,2009-03-21T17:30:00Z,minute,2009-03-21,207,82,0,293,49972.0,played,1,3,,,0,0,,,0,,,82.0,Newcastle United,Arsenal,Newcastle,Arsenal,51541,2009-03-21,1 - 3
+51542,252,PL,Premier League,,,,30.0,,,2009-03-22T13:30:00Z,minute,2009-03-22,717,545,0,935,17689.0,played,1,0,,,0,0,,,0,,,717.0,Wigan Athletic,Hull City,Wigan,Hull,51542,2009-03-22,1 - 0
+51543,252,PL,Premier League,,,,30.0,,,2009-03-22T15:00:00Z,minute,2009-03-22,100,649,0,149,43017.0,played,1,0,,,0,0,,,0,,,100.0,Manchester City,Sunderland,Man City,Sunderland,51543,2009-03-22,1 - 0
+51544,252,PL,Premier League,,,,30.0,,,2009-03-22T16:00:00Z,minute,2009-03-22,93,213,0,135,44131.0,played,5,0,,,3,0,,,0,,,93.0,Liverpool,Aston Villa,Liverpool,Aston Villa,51544,2009-03-22,5 - 0
+51545,252,PL,Premier League,,,,31.0,,,2009-04-04T11:45:00Z,minute,2009-04-04,707,159,0,919,21891.0,played,2,1,,,0,1,,,0,,,707.0,Blackburn Rovers,Tottenham Hotspur,Blackburn,Tottenham,51545,2009-04-04,2 - 1
+51546,252,PL,Premier League,,,,31.0,,,2009-04-04T14:00:00Z,minute,2009-04-04,82,100,0,129,60097.0,played,2,0,,,1,0,,,0,,,82.0,Arsenal,Manchester City,Arsenal,Man City,51546,2009-04-04,2 - 0
+51547,252,PL,Premier League,,,,31.0,,,2009-04-04T14:00:00Z,minute,2009-04-04,709,710,0,915,20819.0,played,4,1,,,2,1,,,0,,,709.0,Bolton Wanderers,Middlesbrough,Bolton,Middlesbrough,51547,2009-04-04,4 - 1
+51548,252,PL,Premier League,,,,,,,2009-04-04T14:00:00Z,minute,2009-04-04,545,715,0,933,24802.0,played,0,0,,,0,0,,,0,,,,Hull City,Portsmouth,Hull,Portsmouth,51548,2009-04-04,0 - 0
+51549,252,PL,Premier League,,,,31.0,,,2009-04-04T14:00:00Z,minute,2009-04-04,207,99,0,293,52112.0,played,0,2,,,0,0,,,0,,,99.0,Newcastle United,Chelsea,Newcastle,Chelsea,51549,2009-04-04,0 - 2
+51550,252,PL,Premier League,,,,31.0,,,2009-04-04T14:00:00Z,minute,2009-04-04,713,721,0,922,26277.0,played,0,2,,,0,1,,,0,,,721.0,West Bromwich Albion,Stoke City,West Brom,Stoke,51550,2009-04-04,0 - 2
+51551,252,PL,Premier League,,,,31.0,,,2009-04-04T14:00:00Z,minute,2009-04-04,309,649,0,677,34761.0,played,2,0,,,1,0,,,0,,,309.0,West Ham United,Sunderland,West Ham,Sunderland,51551,2009-04-04,2 - 0
+51552,252,PL,Premier League,,,,31.0,,,2009-04-04T16:30:00Z,minute,2009-04-04,712,93,0,918,25661.0,played,0,1,,,0,0,,,0,,,93.0,Fulham,Liverpool,Fulham,Liverpool,51552,2009-04-04,0 - 1
+51553,252,PL,Premier League,,,,31.0,,,2009-04-05T14:00:00Z,minute,2009-04-05,559,717,0,661,34427.0,played,4,0,,,1,0,,,0,,,559.0,Everton,Wigan Athletic,Everton,Wigan,51553,2009-04-05,4 - 0
+51554,252,PL,Premier League,,,,,,,2009-04-05T15:00:00Z,minute,2009-04-05,133,213,0,188,75409.0,played,3,2,,,1,1,,,0,,,133.0,Manchester United,Aston Villa,Man United,Aston Villa,51554,2009-04-05,3 - 2
+51555,252,PL,Premier League,,,,32.0,,,2009-04-11T11:45:00Z,minute,2009-04-11,93,707,0,135,43466.0,played,4,0,,,2,0,,,0,,,93.0,Liverpool,Blackburn Rovers,Liverpool,Blackburn,51555,2009-04-11,4 - 0
+51556,252,PL,Premier League,,,,32.0,,,2009-04-11T14:00:00Z,minute,2009-04-11,99,709,0,140,41096.0,played,4,3,,,1,0,,,0,,,99.0,Chelsea,Bolton Wanderers,Chelsea,Bolton,51556,2009-04-11,4 - 3
+51557,252,PL,Premier League,,,,32.0,,,2009-04-11T14:00:00Z,minute,2009-04-11,710,545,0,914,32255.0,played,3,1,,,2,1,,,0,,,710.0,Middlesbrough,Hull City,Middlesbrough,Hull,51557,2009-04-11,3 - 1
+51558,252,PL,Premier League,,,,,,,2009-04-11T14:00:00Z,minute,2009-04-11,715,713,0,924,20376.0,played,2,2,,,1,0,,,0,,,,Portsmouth,West Bromwich Albion,Portsmouth,West Brom,51558,2009-04-11,2 - 2
+51559,252,PL,Premier League,,,,,,,2009-04-11T14:00:00Z,minute,2009-04-11,649,133,0,777,45408.0,played,1,2,,,0,1,,,0,,,133.0,Sunderland,Manchester United,Sunderland,Man United,51559,2009-04-11,1 - 2
+51560,252,PL,Premier League,,,,32.0,,,2009-04-11T14:00:00Z,minute,2009-04-11,159,309,0,659,35969.0,played,1,0,,,0,0,,,0,,,159.0,Tottenham Hotspur,West Ham United,Tottenham,West Ham,51560,2009-04-11,1 - 0
+51561,252,PL,Premier League,,,,32.0,,,2009-04-11T14:00:00Z,minute,2009-04-11,717,82,0,935,22954.0,played,1,4,,,1,0,,,0,,,82.0,Wigan Athletic,Arsenal,Wigan,Arsenal,51561,2009-04-11,1 - 4
+51562,252,PL,Premier League,,,,32.0,,,2009-04-11T16:30:00Z,minute,2009-04-11,721,207,0,934,27500.0,played,1,1,,,1,0,,,0,,,,Stoke City,Newcastle United,Stoke,Newcastle,51562,2009-04-11,1 - 1
+51563,252,PL,Premier League,,,,32.0,,,2009-04-12T13:00:00Z,minute,2009-04-12,213,559,0,299,40188.0,played,3,3,,,1,2,,,0,,,,Aston Villa,Everton,Aston Villa,Everton,51563,2009-04-12,3 - 3
+51564,252,PL,Premier League,,,,32.0,,,2009-04-12T15:10:00Z,minute,2009-04-12,100,712,0,149,39841.0,played,1,3,,,1,0,,,0,,,712.0,Manchester City,Fulham,Man City,Fulham,51564,2009-04-12,1 - 3
+51565,252,PL,Premier League,,,,33.0,,,2009-04-18T14:00:00Z,minute,2009-04-18,213,309,0,299,39534.0,played,1,1,,,1,0,,,0,,,,Aston Villa,West Ham United,Aston Villa,West Ham,51565,2009-04-18,1 - 1
+51566,252,PL,Premier League,,,,33.0,,,2009-04-18T14:00:00Z,minute,2009-04-18,710,712,0,914,30389.0,played,0,0,,,0,0,,,0,,,,Middlesbrough,Fulham,Middlesbrough,Fulham,51566,2009-04-18,0 - 0
+51567,252,PL,Premier League,,,,,,,2009-04-18T14:00:00Z,minute,2009-04-18,715,709,0,924,20158.0,played,1,0,,,0,0,,,0,,,715.0,Portsmouth,Bolton Wanderers,Portsmouth,Bolton,51567,2009-04-18,1 - 0
+51568,252,PL,Premier League,,,,33.0,,,2009-04-18T14:00:00Z,minute,2009-04-18,721,707,0,934,27500.0,played,1,0,,,0,0,,,0,,,721.0,Stoke City,Blackburn Rovers,Stoke,Blackburn,51568,2009-04-18,1 - 0
+51569,252,PL,Premier League,,,,33.0,,,2009-04-18T14:00:00Z,minute,2009-04-18,649,545,0,777,42855.0,played,1,0,,,1,0,,,0,,,649.0,Sunderland,Hull City,Sunderland,Hull,51569,2009-04-18,1 - 0
+51570,252,PL,Premier League,,,,33.0,,,2009-04-19T12:30:00Z,minute,2009-04-19,159,207,0,659,35850.0,played,1,0,,,1,0,,,0,,,159.0,Tottenham Hotspur,Newcastle United,Tottenham,Newcastle,51570,2009-04-19,1 - 0
+51571,252,PL,Premier League,,,,33.0,,,2009-04-19T14:00:00Z,minute,2009-04-19,100,713,0,149,40072.0,played,4,2,,,2,1,,,0,,,100.0,Manchester City,West Bromwich Albion,Man City,West Brom,51571,2009-04-19,4 - 2
+51572,252,PL,Premier League,,,,33.0,,,2009-04-21T19:00:00Z,minute,2009-04-21,93,82,0,135,44424.0,played,4,4,,,0,1,,,0,,,,Liverpool,Arsenal,Liverpool,Arsenal,51572,2009-04-21,4 - 4
+51573,252,PL,Premier League,,,,,,,2009-04-22T19:00:00Z,minute,2009-04-22,133,715,0,188,74895.0,played,2,0,,,1,0,,,0,,,133.0,Manchester United,Portsmouth,Man United,Portsmouth,51573,2009-04-22,2 - 0
+51574,252,PL,Premier League,,,,33.0,,,2009-04-22T19:00:00Z,minute,2009-04-22,99,559,0,140,41556.0,played,0,0,,,0,0,,,0,,,,Chelsea,Everton,Chelsea,Everton,51574,2009-04-22,0 - 0
+51575,252,PL,Premier League,,,,34.0,,,2009-04-25T14:00:00Z,minute,2009-04-25,709,213,0,915,21709.0,played,1,1,,,0,1,,,0,,,,Bolton Wanderers,Aston Villa,Bolton,Aston Villa,51575,2009-04-25,1 - 1
+51576,252,PL,Premier League,,,,34.0,,,2009-04-25T14:00:00Z,minute,2009-04-25,559,100,0,661,37791.0,played,1,2,,,0,1,,,0,,,100.0,Everton,Manchester City,Everton,Man City,51576,2009-04-25,1 - 2
+51577,252,PL,Premier League,,,,34.0,,,2009-04-25T14:00:00Z,minute,2009-04-25,712,721,0,918,24997.0,played,1,0,,,1,0,,,0,,,712.0,Fulham,Stoke City,Fulham,Stoke,51577,2009-04-25,1 - 0
+51578,252,PL,Premier League,,,,34.0,,,2009-04-25T14:00:00Z,minute,2009-04-25,545,93,0,933,24942.0,played,1,3,,,0,1,,,0,,,93.0,Hull City,Liverpool,Hull,Liverpool,51578,2009-04-25,1 - 3
+51579,252,PL,Premier League,,,,34.0,,,2009-04-25T14:00:00Z,minute,2009-04-25,713,649,0,922,26256.0,played,3,0,,,1,0,,,0,,,713.0,West Bromwich Albion,Sunderland,West Brom,Sunderland,51579,2009-04-25,3 - 0
+51580,252,PL,Premier League,,,,34.0,,,2009-04-25T14:00:00Z,minute,2009-04-25,309,99,0,677,34749.0,played,0,1,,,0,0,,,0,,,99.0,West Ham United,Chelsea,West Ham,Chelsea,51580,2009-04-25,0 - 1
+51581,252,PL,Premier League,,,,,,,2009-04-25T16:30:00Z,minute,2009-04-25,133,159,0,188,75458.0,played,5,2,,,0,2,,,0,,,133.0,Manchester United,Tottenham Hotspur,Man United,Tottenham,51581,2009-04-25,5 - 2
+51582,252,PL,Premier League,,,,34.0,,,2009-04-26T12:30:00Z,minute,2009-04-26,82,710,0,129,60089.0,played,2,0,,,1,0,,,0,,,82.0,Arsenal,Middlesbrough,Arsenal,Middlesbrough,51582,2009-04-26,2 - 0
+51583,252,PL,Premier League,,,,,,,2009-04-26T15:00:00Z,minute,2009-04-26,707,717,0,919,25019.0,played,2,0,,,1,0,,,0,,,707.0,Blackburn Rovers,Wigan Athletic,Blackburn,Wigan,51583,2009-04-26,2 - 0
+51584,252,PL,Premier League,,,,34.0,,,2009-04-27T19:00:00Z,minute,2009-04-27,207,715,0,293,47481.0,played,0,0,,,0,0,,,0,,,,Newcastle United,Portsmouth,Newcastle,Portsmouth,51584,2009-04-27,0 - 0
+51585,252,PL,Premier League,,,,,,,2009-05-02T11:45:00Z,minute,2009-05-02,710,133,0,914,33767.0,played,0,2,,,0,1,,,0,,,133.0,Middlesbrough,Manchester United,Middlesbrough,Man United,51585,2009-05-02,0 - 2
+51586,252,PL,Premier League,,,,35.0,,,2009-05-02T14:00:00Z,minute,2009-05-02,99,712,0,140,41801.0,played,3,1,,,2,1,,,0,,,99.0,Chelsea,Fulham,Chelsea,Fulham,51586,2009-05-02,3 - 1
+51587,252,PL,Premier League,,,,35.0,,,2009-05-02T14:00:00Z,minute,2009-05-02,100,707,0,149,43967.0,played,3,1,,,3,0,,,0,,,100.0,Manchester City,Blackburn Rovers,Man City,Blackburn,51587,2009-05-02,3 - 1
+51588,252,PL,Premier League,,,,35.0,,,2009-05-02T14:00:00Z,minute,2009-05-02,715,82,0,924,20418.0,played,0,3,,,0,2,,,0,,,82.0,Portsmouth,Arsenal,Portsmouth,Arsenal,51588,2009-05-02,0 - 3
+51589,252,PL,Premier League,,,,35.0,,,2009-05-02T14:00:00Z,minute,2009-05-02,721,309,0,934,27500.0,played,0,1,,,0,1,,,0,,,309.0,Stoke City,West Ham United,Stoke,West Ham,51589,2009-05-02,0 - 1
+51590,252,PL,Premier League,,,,35.0,,,2009-05-02T14:00:00Z,minute,2009-05-02,159,713,0,659,35836.0,played,1,0,,,1,0,,,0,,,159.0,Tottenham Hotspur,West Bromwich Albion,Tottenham,West Brom,51590,2009-05-02,1 - 0
+51591,252,PL,Premier League,,,,,,,2009-05-02T14:00:00Z,minute,2009-05-02,717,709,0,935,18655.0,played,0,0,,,0,0,,,0,,,,Wigan Athletic,Bolton Wanderers,Wigan,Bolton,51591,2009-05-02,0 - 0
+51592,252,PL,Premier League,,,,35.0,,,2009-05-03T12:30:00Z,minute,2009-05-03,93,207,0,135,44121.0,played,3,0,,,2,0,,,0,,,93.0,Liverpool,Newcastle United,Liverpool,Newcastle,51592,2009-05-03,3 - 0
+51593,252,PL,Premier League,,,,35.0,,,2009-05-03T15:00:00Z,minute,2009-05-03,649,559,0,777,41313.0,played,0,2,,,0,0,,,0,,,559.0,Sunderland,Everton,Sunderland,Everton,51593,2009-05-03,0 - 2
+51594,252,PL,Premier League,,,,35.0,,,2009-05-04T19:00:00Z,minute,2009-05-04,213,545,0,299,39607.0,played,1,0,,,1,0,,,0,,,213.0,Aston Villa,Hull City,Aston Villa,Hull,51594,2009-05-04,1 - 0
+51595,252,PL,Premier League,,,,36.0,,,2009-05-09T14:00:00Z,minute,2009-05-09,707,715,0,919,24234.0,played,2,0,,,1,0,,,0,,,707.0,Blackburn Rovers,Portsmouth,Blackburn,Portsmouth,51595,2009-05-09,2 - 0
+51596,252,PL,Premier League,,,,36.0,,,2009-05-09T14:00:00Z,minute,2009-05-09,709,649,0,915,24005.0,played,0,0,,,0,0,,,0,,,,Bolton Wanderers,Sunderland,Bolton,Sunderland,51596,2009-05-09,0 - 0
+51597,252,PL,Premier League,,,,36.0,,,2009-05-09T14:00:00Z,minute,2009-05-09,559,159,0,661,36646.0,played,0,0,,,0,0,,,0,,,,Everton,Tottenham Hotspur,Everton,Tottenham,51597,2009-05-09,0 - 0
+51598,252,PL,Premier League,,,,36.0,,,2009-05-09T14:00:00Z,minute,2009-05-09,712,213,0,918,25660.0,played,3,1,,,1,1,,,0,,,712.0,Fulham,Aston Villa,Fulham,Aston Villa,51598,2009-05-09,3 - 1
+51599,252,PL,Premier League,,,,36.0,,,2009-05-09T14:00:00Z,minute,2009-05-09,545,721,0,933,24932.0,played,1,2,,,0,1,,,0,,,721.0,Hull City,Stoke City,Hull,Stoke,51599,2009-05-09,1 - 2
+51600,252,PL,Premier League,,,,,,,2009-05-09T14:00:00Z,minute,2009-05-09,713,717,0,922,24741.0,played,3,1,,,1,1,,,0,,,713.0,West Bromwich Albion,Wigan Athletic,West Brom,Wigan,51600,2009-05-09,3 - 1
+51601,252,PL,Premier League,,,,36.0,,,2009-05-09T16:30:00Z,minute,2009-05-09,309,93,0,677,34951.0,played,0,3,,,0,2,,,0,,,93.0,West Ham United,Liverpool,West Ham,Liverpool,51601,2009-05-09,0 - 3
+51602,252,PL,Premier League,,,,,,,2009-05-10T12:30:00Z,minute,2009-05-10,133,100,0,188,75464.0,played,2,0,,,2,0,,,0,,,133.0,Manchester United,Manchester City,Man United,Man City,51602,2009-05-10,2 - 0
+51603,252,PL,Premier League,,,,36.0,,,2009-05-10T15:00:00Z,minute,2009-05-10,82,99,0,129,60075.0,played,1,4,,,0,2,,,0,,,99.0,Arsenal,Chelsea,Arsenal,Chelsea,51603,2009-05-10,1 - 4
+51604,252,PL,Premier League,,,,36.0,,,2009-05-11T19:00:00Z,minute,2009-05-11,207,710,0,293,51252.0,played,3,1,,,1,1,,,0,,,207.0,Newcastle United,Middlesbrough,Newcastle,Middlesbrough,51604,2009-05-11,3 - 1
+51605,252,PL,Premier League,,,,36.0,,,2009-05-13T19:00:00Z,minute,2009-05-13,717,133,0,935,21286.0,played,1,2,,,1,0,,,0,,,133.0,Wigan Athletic,Manchester United,Wigan,Man United,51605,2009-05-13,1 - 2
+51606,252,PL,Premier League,,,,37.0,,,2009-05-16T11:45:00Z,minute,2009-05-16,133,82,0,188,75468.0,played,0,0,,,0,0,,,0,,,,Manchester United,Arsenal,Man United,Arsenal,51606,2009-05-16,0 - 0
+51607,252,PL,Premier League,,,,37.0,,,2009-05-16T14:00:00Z,minute,2009-05-16,709,545,0,915,25085.0,played,1,1,,,1,0,,,0,,,,Bolton Wanderers,Hull City,Bolton,Hull,51607,2009-05-16,1 - 1
+51608,252,PL,Premier League,,,,37.0,,,2009-05-16T14:00:00Z,minute,2009-05-16,559,309,0,661,38501.0,played,3,1,,,1,1,,,0,,,559.0,Everton,West Ham United,Everton,West Ham,51608,2009-05-16,3 - 1
+51609,252,PL,Premier League,,,,37.0,,,2009-05-16T14:00:00Z,minute,2009-05-16,710,213,0,914,27261.0,played,1,1,,,1,0,,,0,,,,Middlesbrough,Aston Villa,Middlesbrough,Aston Villa,51609,2009-05-16,1 - 1
+51610,252,PL,Premier League,,,,37.0,,,2009-05-16T14:00:00Z,minute,2009-05-16,207,712,0,293,52114.0,played,0,1,,,0,1,,,0,,,712.0,Newcastle United,Fulham,Newcastle,Fulham,51610,2009-05-16,0 - 1
+51611,252,PL,Premier League,,,,37.0,,,2009-05-16T14:00:00Z,minute,2009-05-16,721,717,0,934,25641.0,played,2,0,,,0,0,,,0,,,721.0,Stoke City,Wigan Athletic,Stoke,Wigan,51611,2009-05-16,2 - 0
+51612,252,PL,Premier League,,,,37.0,,,2009-05-16T14:00:00Z,minute,2009-05-16,159,100,0,659,36000.0,played,2,1,,,1,0,,,0,,,159.0,Tottenham Hotspur,Manchester City,Tottenham,Man City,51612,2009-05-16,2 - 1
+51613,252,PL,Premier League,,,,37.0,,,2009-05-17T12:30:00Z,minute,2009-05-17,713,93,0,922,26138.0,played,0,2,,,0,1,,,0,,,93.0,West Bromwich Albion,Liverpool,West Brom,Liverpool,51613,2009-05-17,0 - 2
+51614,252,PL,Premier League,,,,37.0,,,2009-05-17T15:00:00Z,minute,2009-05-17,99,707,0,140,40804.0,played,2,0,,,1,0,,,0,,,99.0,Chelsea,Blackburn Rovers,Chelsea,Blackburn,51614,2009-05-17,2 - 0
+51615,252,PL,Premier League,,,,37.0,,,2009-05-18T19:00:00Z,minute,2009-05-18,715,649,0,924,20398.0,played,3,1,,,0,0,,,0,,,715.0,Portsmouth,Sunderland,Portsmouth,Sunderland,51615,2009-05-18,3 - 1
+51616,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,82,721,0,129,60082.0,played,4,1,,,4,1,,,0,,,82.0,Arsenal,Stoke City,Arsenal,Stoke,51616,2009-05-24,4 - 1
+51617,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,213,207,0,299,42585.0,played,1,0,,,1,0,,,0,,,213.0,Aston Villa,Newcastle United,Aston Villa,Newcastle,51617,2009-05-24,1 - 0
+51618,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,707,713,0,919,28389.0,played,0,0,,,0,0,,,0,,,,Blackburn Rovers,West Bromwich Albion,Blackburn,West Brom,51618,2009-05-24,0 - 0
+51619,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,712,559,0,918,25497.0,played,0,2,,,0,1,,,0,,,559.0,Fulham,Everton,Fulham,Everton,51619,2009-05-24,0 - 2
+51620,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,545,133,0,933,24945.0,played,0,1,,,0,1,,,0,,,133.0,Hull City,Manchester United,Hull,Man United,51620,2009-05-24,0 - 1
+51621,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,93,159,0,135,43937.0,played,3,1,,,1,0,,,0,,,93.0,Liverpool,Tottenham Hotspur,Liverpool,Tottenham,51621,2009-05-24,3 - 1
+51622,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,100,709,0,149,47202.0,played,1,0,,,1,0,,,0,,,100.0,Manchester City,Bolton Wanderers,Man City,Bolton,51622,2009-05-24,1 - 0
+51623,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,649,99,0,777,42468.0,played,2,3,,,0,0,,,0,,,99.0,Sunderland,Chelsea,Sunderland,Chelsea,51623,2009-05-24,2 - 3
+51624,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,309,710,0,677,34007.0,played,2,1,,,1,0,,,0,,,309.0,West Ham United,Middlesbrough,West Ham,Middlesbrough,51624,2009-05-24,2 - 1
+51625,252,PL,Premier League,,,,38.0,,,2009-05-24T15:00:00Z,minute,2009-05-24,717,715,0,935,17696.0,played,1,0,,,1,0,,,0,,,717.0,Wigan Athletic,Portsmouth,Wigan,Portsmouth,51625,2009-05-24,1 - 0
